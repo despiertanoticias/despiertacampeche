@@ -1,0 +1,170 @@
+# Panel de publicación de Despierta Campeche
+backend:
+  name: github
+  repo: despiertanoticias/despiertacampeche
+  branch: main
+  commit_messages:
+    create: "Nueva nota: {{slug}}"
+    update: "Edita nota: {{slug}}"
+    delete: "Borra nota: {{slug}}"
+
+site_url: https://despiertacampeche.com
+display_url: https://despiertacampeche.com
+logo_url: /assets/logo.webp
+locale: es
+
+media_folder: img/subidas
+public_folder: /img/subidas
+
+collections:
+  - name: notas
+    label: Notas
+    label_singular: Nota
+    folder: content/notas
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{titulo}} · {{seccion}} · {{fecha}}"
+    sortable_fields: [fecha, titulo, seccion]
+    view_filters:
+      - { label: Destacadas, field: destacada, pattern: true }
+      - { label: Campeche, field: seccion, pattern: campeche }
+      - { label: Carmen, field: seccion, pattern: carmen }
+      - { label: Nacional, field: seccion, pattern: nacional }
+      - { label: Política, field: seccion, pattern: politica }
+    fields:
+      - { label: Titular, name: titulo, widget: string }
+      - label: Sección
+        name: seccion
+        widget: select
+        options:
+          - { label: Campeche, value: campeche }
+          - { label: Carmen, value: carmen }
+          - { label: Nacional, value: nacional }
+          - { label: Política, value: politica }
+          - { label: Economía, value: economia }
+          - { label: Internacional, value: internacional }
+          - { label: Entretenimiento, value: entretenimiento }
+          - { label: Tecnología, value: tecnologia }
+          - { label: Educación, value: educacion }
+          - { label: Deportes, value: deportes }
+      - { label: Fecha y hora, name: fecha, widget: datetime, format: "YYYY-MM-DDTHH:mm", date_format: "DD/MM/YYYY", time_format: "HH:mm" }
+      - { label: Resumen (aparece en la portada), name: resumen, widget: text }
+      - { label: Texto completo (opcional), name: cuerpo, widget: markdown, required: false, buttons: [bold, link, heading-two, bulleted-list], editor_components: [] }
+      - { label: Foto propia (opcional), name: imagen, widget: image, required: false }
+      - { label: Crédito de la foto, name: credito, widget: string, required: false }
+      - label: Foto de archivo (si no subes una propia)
+        name: imagen_tema
+        widget: select
+        required: false
+        options:
+          - { label: "Plaza principal y Catedral de Campeche", value: "catedral" }
+          - { label: "Catedral de Campeche vista desde el Parque de la Independencia", value: "catedral2" }
+          - { label: "Palacio de Gobierno de Campeche", value: "gobierno" }
+          - { label: "Sede del Poder Legislativo de Campeche", value: "congreso" }
+          - { label: "Puerta de Tierra, San Francisco de Campeche", value: "puerta" }
+          - { label: "Murallas de San Francisco de Campeche", value: "murallas" }
+          - { label: "Malecón de Campeche", value: "malecon" }
+          - { label: "Letras monumentales en el malecón de Campeche", value: "letras" }
+          - { label: "Malecón de Ciudad del Carmen", value: "carmen" }
+          - { label: "Vista aérea de Ciudad del Carmen", value: "carmen2" }
+          - { label: "Puente El Zacatal, Ciudad del Carmen", value: "zacatal" }
+          - { label: "Embarcaciones de servicio petrolero en Ciudad del Carmen", value: "barcos" }
+          - { label: "Delfines en la Laguna de Términos", value: "laguna" }
+          - { label: "Malecón del río Champotón", value: "champoton" }
+          - { label: "Zona arqueológica de Calakmul", value: "calakmul" }
+          - { label: "Acrópolis de la zona arqueológica de Edzná", value: "edzna" }
+          - { label: "Tren Maya en Escárcega, Campeche", value: "trenmaya" }
+          - { label: "Carretera en el estado de Campeche", value: "carretera" }
+          - { label: "Plataforma petrolera en la Sonda de Campeche", value: "pemex" }
+          - { label: "Palacio Nacional visto desde el Zócalo", value: "palacio" }
+          - { label: "Plaza de la Constitución, Ciudad de México", value: "zocalo" }
+          - { label: "Sede del Senado de la República", value: "senado" }
+          - { label: "Sede central del INE", value: "ine" }
+          - { label: "Bolsa Mexicana de Valores", value: "bolsa" }
+          - { label: "Centro Médico Nacional Siglo XXI", value: "imss" }
+          - { label: "Ganado en un potrero", value: "ganado" }
+          - { label: "Calle inundada", value: "lluvia" }
+          - { label: "Imagen satelital de un huracán", value: "huracan" }
+          - { label: "Persona con teléfono y computadora portátil", value: "tech" }
+          - { label: "Computadora portátil en un escritorio", value: "tech2" }
+          - { label: "Palacio de Bellas Artes", value: "bellas" }
+          - { label: "Interior de un estadio de futbol", value: "estadio" }
+          - { label: "Campo de beisbol", value: "beisbol" }
+          - { label: "París de noche", value: "paris" }
+          - { label: "Biblioteca Central de la UNAM", value: "unam" }
+          - { label: "Plaza de San Pedro, Vaticano", value: "vaticano" }
+          - { label: "Capitolio de Texas", value: "texas" }
+      - label: Fuentes
+        name: fuentes
+        widget: list
+        required: false
+        summary: "{{medio}}"
+        fields:
+          - { label: Medio, name: medio, widget: string }
+          - { label: Enlace, name: enlace, widget: string }
+      - { label: Destacada en portada, name: destacada, widget: boolean, default: false }
+      - { label: Contenido patrocinado (muestra la etiqueta y marca los enlaces como rel="sponsored"), name: patrocinado, widget: boolean, default: false, required: false }
+      - { label: Fecha de modificación (opcional), name: modificado, widget: datetime, format: "YYYY-MM-DDTHH:mm", date_format: "DD/MM/YYYY", time_format: "HH:mm", required: false }
+      - { label: Autor, name: autor, widget: string, default: Redacción }
+      - { label: Guardar como borrador (no se publica), name: borrador, widget: boolean, default: false, required: false }
+
+  - name: dia
+    label: Datos del día
+    files:
+      - name: hoy
+        label: Clima, carreteras, precios y agenda
+        file: content/hoy.json
+        format: json
+        fields:
+          - { label: Fecha (texto de la barra superior), name: fecha, widget: string }
+          - { label: Hora de actualización, name: actualizado, widget: string }
+          - label: Clima
+            name: clima
+            widget: object
+            fields:
+              - { label: Temperatura actual (opcional), name: ahora, widget: string, required: false }
+              - { label: Máxima (Campeche), name: max, widget: number }
+              - { label: Mínima (Campeche), name: min, widget: number }
+              - { label: Pronóstico, name: texto, widget: text }
+              - { label: Máxima Ciudad del Carmen, name: carmen_max, widget: string, required: false }
+              - { label: Mínima Ciudad del Carmen, name: carmen_min, widget: string, required: false }
+              - label: Filas (lluvia, viento, mar, frentes fríos)
+                name: filas
+                widget: list
+                required: false
+                summary: "{{nombre}}: {{valor}}"
+                fields:
+                  - { label: Dato, name: nombre, widget: string }
+                  - { label: Valor, name: valor, widget: string }
+                  - { label: Color, name: nivel, widget: select, options: [{label: Verde, value: ok}, {label: Amarillo, value: warn}, {label: Rojo, value: bad}] }
+          - label: Carreteras y puentes (solo con reporte del día)
+            name: carreteras
+            widget: list
+            required: false
+            summary: "{{nombre}}: {{estado}}"
+            fields:
+              - { label: Tramo o puente, name: nombre, widget: string }
+              - { label: Abreviatura, name: icono, widget: string }
+              - { label: Color, name: color, widget: color, required: false }
+              - { label: Estado, name: estado, widget: string }
+              - { label: Nivel, name: nivel, widget: select, options: [{label: Normal, value: ok}, {label: Con precaución, value: warn}, {label: Cerrado o grave, value: bad}] }
+          - label: Precios del día
+            name: indicadores
+            widget: list
+            required: false
+            summary: "{{nombre}}: {{valor}}"
+            fields:
+              - { label: Nombre, name: nombre, widget: string }
+              - { label: Valor, name: valor, widget: string }
+              - { label: Nota o fuente, name: nota, widget: string, required: false }
+          - label: Agenda
+            name: agenda
+            widget: list
+            required: false
+            summary: "{{hora}} {{texto}}"
+            fields:
+              - { label: Cuándo, name: hora, widget: string }
+              - { label: Descripción, name: texto, widget: string }
