@@ -1,78 +1,37 @@
 {
-  "fecha": "Viernes 27 de noviembre de 2026",
-  "actualizado": "19:00 h",
+  "fecha": "Sábado 28 de noviembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
     "ahora": "",
-    "max": 30,
-    "min": 16,
-    "texto": "Noche fresca en la capital por la masa de aire frío del Frente Frío 8. Para el sábado 28 se prevé cielo nublado, sin lluvia, con máxima cercana a 30 °C y mínima de 16.5 °C, y viento del este (La Silla Rota, con datos del SMN). Las madrugadas seguirán frescas, de 10 a 15 °C; el domingo 29 vuelve a subir la probabilidad de lluvia por una vaguada (Por Esto!).",
-    "carmen_max": "",
-    "carmen_min": "",
+    "max": 29,
+    "min": 18,
+    "texto": "Sábado nublado y sin lluvia en la capital, con máxima de 29 °C y mínima de 18 °C y viento ligero del este y norte (Meteored); otros pronósticos dan entre 27 y 30 °C. El domingo 29 sube a 40% la probabilidad de chubascos por una vaguada. En Ciudad del Carmen, nubes y claros, 27 °C de máxima y viento del sureste de 13 a 32 km/h.",
+    "carmen_max": 27,
+    "carmen_min": 23,
     "filas": [
       {
-        "nombre": "Madrugadas",
-        "valor": "10 a 15 °C hasta el sábado",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Viento",
-        "valor": "Rachas de 40 a 60 km/h, a la baja",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Sábado 28",
-        "valor": "Nublado, sin lluvia; 30 °C máx.",
+        "nombre": "Lluvia hoy",
+        "valor": "0 a 5 mm, aislada",
         "nivel": "ok"
       },
       {
-        "nombre": "Costa",
-        "valor": "Marea alta y agua de mar en Carmen y Atasta",
-        "nivel": "bad"
+        "nombre": "Viento",
+        "valor": "E/N 6–21 km/h en la capital; SE hasta 32 km/h en Carmen",
+        "nivel": "ok"
       },
       {
         "nombre": "Domingo 29",
-        "valor": "Vuelve la lluvia por vaguada",
+        "valor": "Chubascos, 40%; 30 °C máx.",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Lunes 30",
+        "valor": "Lluvia probable en Carmen (90%) con viento del norte",
         "nivel": "warn"
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Fed. 180 (zona de Carmen)",
-      "icono": "180",
-      "color": "#c32c27",
-      "estado": "Daños severos por el frente frío; circulación en un solo carril (Tribuna)",
-      "nivel": "bad"
-    },
-    {
-      "nombre": "Acceso a Isla Arena (Calkiní)",
-      "icono": "IA",
-      "color": "#c32c27",
-      "estado": "Casi 1 km bajo 20–30 cm de agua; solo vehículos grandes",
-      "nivel": "bad"
-    },
-    {
-      "nombre": "Fed. 180 Zacatal–Puerto Rico",
-      "icono": "180",
-      "color": "#0b2255",
-      "estado": "Agua de mar y restos de arena y troncos; SICT limpió km 160–163",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Carmen–Puerto Real",
-      "icono": "180",
-      "color": "#0b2255",
-      "estado": "SICT retiró arena del km 32–33",
-      "nivel": "ok"
-    },
-    {
-      "nombre": "Carmen–Isla Aguada",
-      "icono": "180",
-      "color": "#0b2255",
-      "estado": "Sin daños al asfalto ni cierres (Protección Civil)",
-      "nivel": "ok"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -82,20 +41,24 @@
   ],
   "agenda": [
     {
-      "hora": "27–29 nov",
-      "texto": "Feria del Pan 2026 en el Parque Moch Couoh, con unos 50 expositores"
+      "hora": "Hasta 29 nov",
+      "texto": "Feria del Pan 2026 en el Parque Moch Couoh"
+    },
+    {
+      "hora": "Inscripciones abiertas",
+      "texto": "IX Medio Maratón Carmen: registro en las unidades deportivas 20 de Noviembre, Chechén, Laguna de Términos, Maderas y Manigua"
+    },
+    {
+      "hora": "Diciembre",
+      "texto": "Primer pago de la beca Gertrudis Bocanegra a universitarios; requiere registro y CURP"
     },
     {
       "hora": "20 dic",
-      "texto": "Plazo para que esté lista la subestación eléctrica de Atasta; se advierte posible bloqueo carretero si no se cumple"
-    },
-    {
-      "hora": "Próxima semana",
-      "texto": "Colocación de 724 unidades con mosquitos Wolbachia en 63 colonias de Ciudad del Carmen"
+      "texto": "Plazo para que esté lista la subestación eléctrica de Atasta"
     },
     {
       "hora": "Hasta 31 dic",
-      "texto": "Renovación gratuita de las 33 mil credenciales del INE que vencen en 2026; citas al 800 433 2000"
+      "texto": "Renovación gratuita de las credenciales del INE que vencen en 2026; citas al 800 433 2000"
     }
   ]
 }
