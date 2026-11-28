@@ -1,35 +1,101 @@
 {
   "fecha": "Viernes 27 de noviembre de 2026",
-  "actualizado": "13:00 h",
+  "actualizado": "19:00 h",
   "clima": {
-    "ahora": 23,
-    "max": 28,
+    "ahora": "",
+    "max": 30,
     "min": 16,
-    "texto": "Viernes nublado y templado en la capital por la masa de aire frío del Frente Frío 8: máxima cercana a 28 °C y mínima de 16 °C (SMN, vía La Silla Rota). El SMN prevé lluvias aisladas en el sur del estado y cielo parcialmente nublado en el resto. Las madrugadas seguirán frescas, de 10 a 15 °C, sobre todo hasta el sábado 28; el domingo 29 vuelve a subir la probabilidad de lluvia por una vaguada (Por Esto!).",
+    "texto": "Noche fresca en la capital por la masa de aire frío del Frente Frío 8. Para el sábado 28 se prevé cielo nublado, sin lluvia, con máxima cercana a 30 °C y mínima de 16.5 °C, y viento del este (La Silla Rota, con datos del SMN). Las madrugadas seguirán frescas, de 10 a 15 °C; el domingo 29 vuelve a subir la probabilidad de lluvia por una vaguada (Por Esto!).",
     "carmen_max": "",
     "carmen_min": "",
     "filas": [
-      { "nombre": "Madrugadas", "valor": "10 a 15 °C hasta el sábado", "nivel": "warn" },
-      { "nombre": "Viento", "valor": "Rachas de 40 a 60 km/h, a la baja", "nivel": "warn" },
-      { "nombre": "Lluvia", "valor": "Aislada en el sur del estado", "nivel": "ok" },
-      { "nombre": "Costa", "valor": "Marea alta y agua de mar en Carmen y Atasta", "nivel": "bad" },
-      { "nombre": "Domingo 29", "valor": "Vuelve la lluvia por vaguada", "nivel": "warn" }
+      {
+        "nombre": "Madrugadas",
+        "valor": "10 a 15 °C hasta el sábado",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento",
+        "valor": "Rachas de 40 a 60 km/h, a la baja",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Sábado 28",
+        "valor": "Nublado, sin lluvia; 30 °C máx.",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Costa",
+        "valor": "Marea alta y agua de mar en Carmen y Atasta",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Domingo 29",
+        "valor": "Vuelve la lluvia por vaguada",
+        "nivel": "warn"
+      }
     ]
   },
   "carreteras": [
-    { "nombre": "Acceso a Isla Arena (Calkiní)", "icono": "IA", "color": "#c32c27", "estado": "Casi 1 km bajo 20–30 cm de agua; solo vehículos grandes", "nivel": "bad" },
-    { "nombre": "Fed. 180 Zacatal–Puerto Rico", "icono": "180", "color": "#0b2255", "estado": "Agua de mar y restos de arena y troncos; SICT limpió km 160–163", "nivel": "warn" },
-    { "nombre": "Carmen–Puerto Real", "icono": "180", "color": "#0b2255", "estado": "SICT retiró arena del km 32–33", "nivel": "ok" },
-    { "nombre": "Carmen–Isla Aguada", "icono": "180", "color": "#0b2255", "estado": "Sin daños al asfalto ni cierres (Protección Civil)", "nivel": "ok" }
+    {
+      "nombre": "Fed. 180 (zona de Carmen)",
+      "icono": "180",
+      "color": "#c32c27",
+      "estado": "Daños severos por el frente frío; circulación en un solo carril (Tribuna)",
+      "nivel": "bad"
+    },
+    {
+      "nombre": "Acceso a Isla Arena (Calkiní)",
+      "icono": "IA",
+      "color": "#c32c27",
+      "estado": "Casi 1 km bajo 20–30 cm de agua; solo vehículos grandes",
+      "nivel": "bad"
+    },
+    {
+      "nombre": "Fed. 180 Zacatal–Puerto Rico",
+      "icono": "180",
+      "color": "#0b2255",
+      "estado": "Agua de mar y restos de arena y troncos; SICT limpió km 160–163",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Carmen–Puerto Real",
+      "icono": "180",
+      "color": "#0b2255",
+      "estado": "SICT retiró arena del km 32–33",
+      "nivel": "ok"
+    },
+    {
+      "nombre": "Carmen–Isla Aguada",
+      "icono": "180",
+      "color": "#0b2255",
+      "estado": "Sin daños al asfalto ni cierres (Protección Civil)",
+      "nivel": "ok"
+    }
   ],
   "indicadores": [
-    { "nombre": "Dólar", "valor": "$19.59", "nota": "Cotización temprana del viernes 27 nov (vía Heraldo Binario); cierre previo 19.70" }
+    {
+      "nombre": "Dólar",
+      "valor": "$19.62",
+      "nota": "Cierre del viernes 27 nov (Bloomberg, vía El Financiero); en ventanilla Banamex se vende en $20.10"
+    }
   ],
   "agenda": [
-    { "hora": "27–29 nov", "texto": "Feria del Pan 2026 en el Parque Moch Couoh, con unos 50 expositores" },
-    { "hora": "Hoy, 16:00 h", "texto": "Reunión de usuarios inconformes con los cobros de la CFE en la Plaza Cívica 7 de Agosto, para reunir documentos y presentar quejas colectivas" },
-    { "hora": "Próxima semana", "texto": "Colocación de 724 unidades con mosquitos Wolbachia en 63 colonias de Ciudad del Carmen" },
-    { "hora": "Hasta 31 dic", "texto": "Renovación gratuita de las 33 mil credenciales del INE que vencen en 2026; citas al 800 433 2000" },
-    { "hora": "Hoy", "texto": "Sin clases en preescolar, primaria y secundaria por Consejo Técnico Escolar; se regresa el lunes 30" }
+    {
+      "hora": "27–29 nov",
+      "texto": "Feria del Pan 2026 en el Parque Moch Couoh, con unos 50 expositores"
+    },
+    {
+      "hora": "20 dic",
+      "texto": "Plazo para que esté lista la subestación eléctrica de Atasta; se advierte posible bloqueo carretero si no se cumple"
+    },
+    {
+      "hora": "Próxima semana",
+      "texto": "Colocación de 724 unidades con mosquitos Wolbachia en 63 colonias de Ciudad del Carmen"
+    },
+    {
+      "hora": "Hasta 31 dic",
+      "texto": "Renovación gratuita de las 33 mil credenciales del INE que vencen en 2026; citas al 800 433 2000"
+    }
   ]
 }
