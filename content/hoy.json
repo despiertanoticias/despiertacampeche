@@ -1,37 +1,45 @@
 {
   "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:50 h",
   "clima": {
     "ahora": "",
     "max": 29,
     "min": 18,
-    "texto": "Sábado nublado y sin lluvia en la capital, con máxima de 29 °C y mínima de 18 °C y viento ligero del este y norte (Meteored); otros pronósticos dan entre 27 y 30 °C. El domingo 29 sube a 40% la probabilidad de chubascos por una vaguada. En Ciudad del Carmen, nubes y claros, 27 °C de máxima y viento del sureste de 13 a 32 km/h.",
+    "texto": "Sábado nublado y cálido en la capital, con máxima de 27 a 29 °C y mínima cercana a 18-19 °C, sin lluvia relevante. Para el domingo 29 el SMN prevé hasta 32 °C, viento del noreste y 90% de probabilidad de lluvia por la tarde y noche. En Ciudad del Carmen, nubes y claros, 27 °C de máxima, 23 °C de mínima y viento del sureste de 23 a 33 km/h.",
     "carmen_max": 27,
     "carmen_min": 23,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "0 a 5 mm, aislada",
+        "valor": "Baja probabilidad",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "E/N 6–21 km/h en la capital; SE hasta 32 km/h en Carmen",
+        "valor": "SE 23–33 km/h en Carmen",
         "nivel": "ok"
       },
       {
         "nombre": "Domingo 29",
-        "valor": "Chubascos, 40%; 30 °C máx.",
+        "valor": "Lluvia 90% (SMN), máx. 32 °C, viento NE",
         "nivel": "warn"
       },
       {
         "nombre": "Lunes 30",
-        "valor": "Lluvia probable en Carmen (90%) con viento del norte",
+        "valor": "Lluvia probable en Carmen (90%) con viento del noroeste",
         "nivel": "warn"
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Campeche–Mérida (Pomuch)",
+      "icono": "180",
+      "color": "#c32c27",
+      "estado": "Un carril cerrado por volcadura de tráiler cerca del puente de Pomuch; filas de unos 30 min (Por Esto!)",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -43,6 +51,14 @@
     {
       "hora": "Hasta 29 nov",
       "texto": "Feria del Pan 2026 en el Parque Moch Couoh"
+    },
+    {
+      "hora": "Lun 30 nov",
+      "texto": "Marcha pacífica contra la CFE en Ciudad del Carmen"
+    },
+    {
+      "hora": "Mar 1 dic, 12:00",
+      "texto": "Audiencia en el tribunal agrario entre el ejido Pomuch y Mayakán"
     },
     {
       "hora": "Inscripciones abiertas",
