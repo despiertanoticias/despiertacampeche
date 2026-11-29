@@ -1,45 +1,32 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
     "ahora": "",
-    "max": 29,
-    "min": 18,
-    "texto": "Sábado nublado y cálido en la capital, con máxima de 27 a 29 °C y mínima cercana a 18-19 °C, sin lluvia relevante. Para el domingo 29 el SMN prevé hasta 32 °C, viento del noreste y 90% de probabilidad de lluvia por la tarde y noche. En Ciudad del Carmen, nubes y claros, 27 °C de máxima, 23 °C de mínima y viento del sureste de 23 a 33 km/h.",
-    "carmen_max": 27,
-    "carmen_min": 23,
+    "max": 32,
+    "min": 20,
+    "texto": "Domingo nublado y caluroso en la capital, con máxima cercana a 32 °C y mínima de unos 20 °C; el SMN prevé 90% de probabilidad de lluvia y viento del noreste. En el estado se esperan chubascos con lluvias puntuales fuertes de 25 a 50 mm y rachas de 30 a 50 km/h. El lunes el frente frío 9 cruzará la Península con más lluvias.",
+    "carmen_max": "",
+    "carmen_min": "",
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "Baja probabilidad",
-        "nivel": "ok"
+        "valor": "90% de probabilidad; puntuales fuertes de 25 a 50 mm (SMN)",
+        "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "SE 23–33 km/h en Carmen",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Domingo 29",
-        "valor": "Lluvia 90% (SMN), máx. 32 °C, viento NE",
+        "valor": "10–20 km/h con rachas de 30–50 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Lunes 30",
-        "valor": "Lluvia probable en Carmen (90%) con viento del noroeste",
+        "valor": "Frente frío 9 cruza la Península: chubascos y lluvias fuertes",
         "nivel": "warn"
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Campeche–Mérida (Pomuch)",
-      "icono": "180",
-      "color": "#c32c27",
-      "estado": "Un carril cerrado por volcadura de tráiler cerca del puente de Pomuch; filas de unos 30 min (Por Esto!)",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -49,7 +36,7 @@
   ],
   "agenda": [
     {
-      "hora": "Hasta 29 nov",
+      "hora": "Hoy, último día",
       "texto": "Feria del Pan 2026 en el Parque Moch Couoh"
     },
     {
