@@ -1,27 +1,27 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "07:10 h",
   "clima": {
     "ahora": "",
-    "max": 32,
+    "max": 28,
     "min": 20,
-    "texto": "Domingo nublado y caluroso en la capital, con máxima cercana a 32 °C y mínima de unos 20 °C, según el SMN. Protección Civil estatal alerta que el lunes 30 entra un nuevo frente frío con lluvias de moderadas a fuertes, norte en el litoral con rachas de más de 60 km/h, oleaje elevado y descenso de temperatura. El puerto de Isla del Carmen permanece cerrado por viento y oleaje.",
-    "carmen_max": "",
-    "carmen_min": "",
+    "texto": "Lunes nublado y más fresco en la capital, con máxima cercana a 28 °C y mínima de unos 20 °C. Entra el frente frío 9: el SMN prevé lluvias puntuales fuertes de 25 a 50 mm en Campeche y Protección Civil estatal anticipa evento de Norte moderado en el litoral, oleaje elevado y descenso de temperatura. Se pide respetar las restricciones a la navegación.",
+    "carmen_max": 27,
+    "carmen_min": 23,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "90% de probabilidad; puntuales fuertes de 25 a 50 mm (SMN)",
+        "valor": "Puntuales fuertes de 25 a 50 mm por el frente frío 9 (SMN)",
         "nivel": "warn"
       },
       {
-        "nombre": "Puerto Isla del Carmen",
-        "valor": "Cerrado por la Capitanía de Puerto: rachas de 20 nudos y olas de 5 a 7 pies",
-        "nivel": "bad"
+        "nombre": "Norte en el litoral",
+        "valor": "Viento de 30–50 km/h con rachas de más de 60 km/h; oleaje elevado (Seproci)",
+        "nivel": "warn"
       },
       {
-        "nombre": "Lunes 30",
-        "valor": "Nuevo frente frío: lluvias fuertes, norte de 30–50 km/h con rachas de más de 60 km/h (Seproci)",
+        "nombre": "Ciudad del Carmen",
+        "valor": "80% de probabilidad de lluvia, viento del noroeste de 16–24 km/h (Meteored)",
         "nivel": "warn"
       }
     ]
@@ -30,17 +30,32 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.62",
-      "nota": "Cierre del viernes 27 nov (Bloomberg, vía El Financiero); en ventanilla Banamex se vende en $20.10"
+      "valor": "$19.72",
+      "nota": "Apertura del lunes 30 nov (Infobae); cierre del viernes 27 en $19.67 (Banxico)"
+    },
+    {
+      "nombre": "Magna",
+      "valor": "$23.88",
+      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 30 nov)"
+    },
+    {
+      "nombre": "Premium",
+      "valor": "$28.01",
+      "nota": "Promedio en Campeche, datos de la CRE"
+    },
+    {
+      "nombre": "Diésel",
+      "valor": "$26.99",
+      "nota": "Promedio en Campeche, datos de la CRE"
     }
   ],
   "agenda": [
     {
-      "hora": "Desde hoy",
-      "texto": "Operativo Invierno 2026 de Héroes y Heroínas Paisanos: apoyo a viajeros en carreteras con Ángeles Verdes, Cruz Roja, Marina y Guardia Nacional"
+      "hora": "Hoy, 17:00",
+      "texto": "Encendido del Árbol de Navidad en la Plaza de la República, con ballet folclórico, marimba y la Banda de Música del Estado (programa del FICH 2026)"
     },
     {
-      "hora": "Lun 30 nov",
+      "hora": "Hoy",
       "texto": "Marcha pacífica contra la CFE en Ciudad del Carmen"
     },
     {
@@ -48,16 +63,20 @@
       "texto": "Audiencia en el tribunal agrario entre el ejido Pomuch y Mayakán"
     },
     {
-      "hora": "Inscripciones abiertas",
-      "texto": "IX Medio Maratón Carmen: registro en las unidades deportivas 20 de Noviembre, Chechén, Laguna de Términos, Maderas y Manigua"
+      "hora": "Mar 1 dic, 17:00",
+      "texto": "Exposiciones de Hidalgo en el Parque Principal y la Galería Manuel de la Cruz (FICH 2026)"
     },
     {
-      "hora": "Diciembre",
-      "texto": "Primer pago de la beca Gertrudis Bocanegra a universitarios; requiere registro y CURP"
+      "hora": "1 al 8 dic",
+      "texto": "Fiesta patronal de la Purísima Concepción en Champotón, dentro de la Expo Feria Champotón 2026"
     },
     {
-      "hora": "20 dic",
-      "texto": "Plazo para que esté lista la subestación eléctrica de Atasta"
+      "hora": "Desde 2 dic",
+      "texto": "Escultura monumental \"Crisol de Sueños\" en los pasajes del Centro Histórico"
+    },
+    {
+      "hora": "Hasta 26 dic",
+      "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras"
     },
     {
       "hora": "Hasta 31 dic",
