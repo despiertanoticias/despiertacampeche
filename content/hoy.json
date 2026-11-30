@@ -1,11 +1,11 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:55 h",
   "clima": {
     "ahora": "",
     "max": 32,
     "min": 20,
-    "texto": "Domingo nublado y caluroso en la capital, con máxima cercana a 32 °C y mínima de unos 20 °C; el SMN prevé 90% de probabilidad de lluvia y viento del noreste. En el estado se esperan chubascos con lluvias puntuales fuertes de 25 a 50 mm y rachas de 30 a 50 km/h. El lunes el frente frío 9 cruzará la Península con más lluvias.",
+    "texto": "Domingo nublado y caluroso en la capital, con máxima cercana a 32 °C y mínima de unos 20 °C, según el SMN. Protección Civil estatal alerta que el lunes 30 entra un nuevo frente frío con lluvias de moderadas a fuertes, norte en el litoral con rachas de más de 60 km/h, oleaje elevado y descenso de temperatura. El puerto de Isla del Carmen permanece cerrado por viento y oleaje.",
     "carmen_max": "",
     "carmen_min": "",
     "filas": [
@@ -15,13 +15,13 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Viento",
-        "valor": "10–20 km/h con rachas de 30–50 km/h",
-        "nivel": "warn"
+        "nombre": "Puerto Isla del Carmen",
+        "valor": "Cerrado por la Capitanía de Puerto: rachas de 20 nudos y olas de 5 a 7 pies",
+        "nivel": "bad"
       },
       {
         "nombre": "Lunes 30",
-        "valor": "Frente frío 9 cruza la Península: chubascos y lluvias fuertes",
+        "valor": "Nuevo frente frío: lluvias fuertes, norte de 30–50 km/h con rachas de más de 60 km/h (Seproci)",
         "nivel": "warn"
       }
     ]
@@ -36,8 +36,8 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, último día",
-      "texto": "Feria del Pan 2026 en el Parque Moch Couoh"
+      "hora": "Desde hoy",
+      "texto": "Operativo Invierno 2026 de Héroes y Heroínas Paisanos: apoyo a viajeros en carreteras con Ángeles Verdes, Cruz Roja, Marina y Guardia Nacional"
     },
     {
       "hora": "Lun 30 nov",
