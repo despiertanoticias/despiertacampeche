@@ -1,0 +1,22 @@
+{
+  "titulo": "Sismo de 6.8 con epicentro en Arriaga, Chiapas, se siente en el sur y sureste del país",
+  "seccion": "nacional",
+  "fecha": "2026-11-30T18:50",
+  "resumen": "Un temblor de magnitud preliminar 6.8 ocurrió a las 07:36 horas de este lunes con epicentro cerca de Arriaga, Chiapas, a unos 123 kilómetros de profundidad, según el Servicio Sismológico Nacional. Activó la alerta sísmica en la Ciudad de México y se percibió de forma ligera en varias zonas de Campeche.",
+  "cuerpo": "Las autoridades no reportaron daños mayores en las primeras horas; el SSN advirtió que magnitud y localización pueden ajustarse. El Cenapred pidió revisar las viviendas, estar atentos a réplicas e informarse solo por canales oficiales. En las últimas 48 horas también se registraron sismos fuertes en Kamchatka, las islas Aleutianas y cerca de Los Ángeles.",
+  "imagen_tema": "zocalo",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/11/30/sismo-de-68-de-magnitud-se-registra-en-chiapas/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/11/30/cinturon-de-fuego-del-pacifico-vuelve-a-despertar-registra-cuatro-sismos-fuertes-en-48-horas-incluido-el-de-mexico/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

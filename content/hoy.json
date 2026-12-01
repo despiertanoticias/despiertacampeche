@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "07:10 h",
+  "actualizado": "18:50 h",
   "clima": {
     "ahora": "",
     "max": 28,
@@ -26,12 +26,20 @@
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Carmen–Puerto Real (Xicalango)",
+      "icono": "180",
+      "color": "#c32c27",
+      "estado": "Un carril cerrado cerca del Faro de Xicalango por reparación de la SICT; paso intermitente y filas de 6 a 8 km entre 10:00 y 15:00 h (La Jornada Maya)",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
       "valor": "$19.72",
-      "nota": "Apertura del lunes 30 nov (Infobae); cierre del viernes 27 en $19.67 (Banxico)"
+      "nota": "Cierre aproximado del lunes 30 nov; el peso perdió 4.76% en noviembre (Diario de Yucatán)"
     },
     {
       "nombre": "Magna",
@@ -51,14 +59,6 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy, 17:00",
-      "texto": "Encendido del Árbol de Navidad en la Plaza de la República, con ballet folclórico, marimba y la Banda de Música del Estado (programa del FICH 2026)"
-    },
-    {
-      "hora": "Hoy",
-      "texto": "Marcha pacífica contra la CFE en Ciudad del Carmen"
-    },
-    {
       "hora": "Mar 1 dic, 12:00",
       "texto": "Audiencia en el tribunal agrario entre el ejido Pomuch y Mayakán"
     },
@@ -67,8 +67,16 @@
       "texto": "Exposiciones de Hidalgo en el Parque Principal y la Galería Manuel de la Cruz (FICH 2026)"
     },
     {
+      "hora": "Mié 2 dic, 20:00",
+      "texto": "Peregrinación de vendedores ambulantes poblanos al santuario de Guadalupe, en la capital (calles 47 y 45 B cerradas hasta el 12 dic)"
+    },
+    {
       "hora": "1 al 8 dic",
       "texto": "Fiesta patronal de la Purísima Concepción en Champotón, dentro de la Expo Feria Champotón 2026"
+    },
+    {
+      "hora": "Dom 6 dic, 19:00",
+      "texto": "Concierto mariano en el santuario de Guadalupe por los 495 años de las apariciones"
     },
     {
       "hora": "Desde 2 dic",
