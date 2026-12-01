@@ -1,54 +1,51 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "07:10 h",
   "clima": {
     "ahora": "",
-    "max": 28,
+    "max": 29,
     "min": 20,
-    "texto": "Lunes nublado y más fresco en la capital, con máxima cercana a 28 °C y mínima de unos 20 °C. Entra el frente frío 9: el SMN prevé lluvias puntuales fuertes de 25 a 50 mm en Campeche y Protección Civil estatal anticipa evento de Norte moderado en el litoral, oleaje elevado y descenso de temperatura. Se pide respetar las restricciones a la navegación.",
+    "texto": "Martes con nubosidad en aumento y chubascos en la capital, con máxima cercana a 29 °C y mínima de unos 20 °C. El frente frío 9 queda estacionario en el Golfo de México y su vaguada pasa sobre la Península; se prevén lluvias con tormentas eléctricas y rachas de viento, sobre todo por la tarde. No se espera frío intenso.",
     "carmen_max": 27,
     "carmen_min": 23,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "Puntuales fuertes de 25 a 50 mm por el frente frío 9 (SMN)",
+        "valor": "75% de probabilidad en la capital; intervalos de chubascos de 5 a 25 mm (SMN)",
         "nivel": "warn"
       },
       {
-        "nombre": "Norte en el litoral",
-        "valor": "Viento de 30–50 km/h con rachas de más de 60 km/h; oleaje elevado (Seproci)",
+        "nombre": "Tormentas",
+        "valor": "Eléctricas con rachas, más intensas por la tarde (Por Esto!)",
         "nivel": "warn"
       },
       {
         "nombre": "Ciudad del Carmen",
-        "valor": "80% de probabilidad de lluvia, viento del noroeste de 16–24 km/h (Meteored)",
+        "valor": "60% de probabilidad de lluvia, viento del noreste de 21–29 km/h (Meteored)",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Resto de la semana",
+        "valor": "Menos lluvia el miércoles, pausa el jueves; chubascos y precaución en la costa viernes y sábado",
+        "nivel": "ok"
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Carmen–Puerto Real (Xicalango)",
-      "icono": "180",
-      "color": "#c32c27",
-      "estado": "Un carril cerrado cerca del Faro de Xicalango por reparación de la SICT; paso intermitente y filas de 6 a 8 km entre 10:00 y 15:00 h (La Jornada Maya)",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.72",
-      "nota": "Cierre aproximado del lunes 30 nov; el peso perdió 4.76% en noviembre (Diario de Yucatán)"
+      "valor": "$19.59",
+      "nota": "Apertura del martes 1 dic (Infobae); cierre del lunes 30 en $19.68 y FIX de Banxico para hoy en $19.7268"
     },
     {
       "nombre": "Magna",
-      "valor": "$23.88",
-      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 30 nov)"
+      "valor": "$23.90",
+      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 1 dic)"
     },
     {
       "nombre": "Premium",
-      "valor": "$28.01",
+      "valor": "$28.03",
       "nota": "Promedio en Campeche, datos de la CRE"
     },
     {
@@ -59,28 +56,32 @@
   ],
   "agenda": [
     {
-      "hora": "Mar 1 dic, 12:00",
-      "texto": "Audiencia en el tribunal agrario entre el ejido Pomuch y Mayakán"
+      "hora": "Hoy, 20:00",
+      "texto": "Adybe Espósito presenta \"Entre Amores\" en el Teatro Francisco de Paula Toro (FICH 2026)"
     },
     {
-      "hora": "Mar 1 dic, 17:00",
-      "texto": "Exposiciones de Hidalgo en el Parque Principal y la Galería Manuel de la Cruz (FICH 2026)"
+      "hora": "Hoy",
+      "texto": "Caravana navideña y encendido del árbol monumental en la Plaza Ángel Castillo Lanz, Champotón"
     },
     {
       "hora": "Mié 2 dic, 20:00",
-      "texto": "Peregrinación de vendedores ambulantes poblanos al santuario de Guadalupe, en la capital (calles 47 y 45 B cerradas hasta el 12 dic)"
+      "texto": "Los Sagahón en la Plaza de la República (FICH 2026)"
     },
     {
-      "hora": "1 al 8 dic",
-      "texto": "Fiesta patronal de la Purísima Concepción en Champotón, dentro de la Expo Feria Champotón 2026"
+      "hora": "Jue 3 dic, 19:00",
+      "texto": "Los Tripulantes del OVNI en la Plaza de la República; a las 20:00, Alas Incesantes en el Teatro Juan de la Cabada"
     },
     {
-      "hora": "Dom 6 dic, 19:00",
-      "texto": "Concierto mariano en el santuario de Guadalupe por los 495 años de las apariciones"
+      "hora": "Sáb 5 dic, 17:00",
+      "texto": "Carpa Rockera con Juum, Proyectil, Laboratoria y más (FICH 2026)"
     },
     {
-      "hora": "Desde 2 dic",
-      "texto": "Escultura monumental \"Crisol de Sueños\" en los pasajes del Centro Histórico"
+      "hora": "Dom 6 dic",
+      "texto": "Marcha nacional \"Por un INE sin dueño\"; peregrinaciones y concierto mariano en el Santuario de Guadalupe"
+    },
+    {
+      "hora": "Hasta 8 dic",
+      "texto": "Fiesta de la Purísima Concepción y Expo Feria en Champotón"
     },
     {
       "hora": "Hasta 26 dic",
