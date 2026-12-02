@@ -1,11 +1,11 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "07:10 h",
+  "actualizado": "19:45 h",
   "clima": {
     "ahora": "",
     "max": 29,
     "min": 20,
-    "texto": "Martes con nubosidad en aumento y chubascos en la capital, con máxima cercana a 29 °C y mínima de unos 20 °C. El frente frío 9 queda estacionario en el Golfo de México y su vaguada pasa sobre la Península; se prevén lluvias con tormentas eléctricas y rachas de viento, sobre todo por la tarde. No se espera frío intenso.",
+    "texto": "Martes lluvioso en la capital por el frente frío 9, estacionario en el Golfo, y su vaguada sobre la Península, con máxima cercana a 29 °C y mínima de unos 20 °C. Para el miércoles 2 se esperan lluvias moderadas en la Península y en la capital una máxima de unos 30 °C con lluvia débil.",
     "carmen_max": 27,
     "carmen_min": 23,
     "filas": [
@@ -25,9 +25,19 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Resto de la semana",
-        "valor": "Menos lluvia el miércoles, pausa el jueves; chubascos y precaución en la costa viernes y sábado",
+        "nombre": "Mañana miércoles",
+        "valor": "Capital: 30 °C / 22 °C, 60% de lluvia débil, viento del sureste de 16–30 km/h (Meteored)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Carmen, miércoles",
+        "valor": "28 °C / 24 °C, baja probabilidad de lluvia, viento del este (Meteored)",
         "nivel": "ok"
+      },
+      {
+        "nombre": "Península",
+        "valor": "El frente 9 sigue estacionario: lluvias de 5 a 25 mm el miércoles; nuevas lluvias fuertes el viernes (SMN vía Meteored)",
+        "nivel": "warn"
       }
     ]
   },
@@ -35,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.59",
-      "nota": "Apertura del martes 1 dic (Infobae); cierre del lunes 30 en $19.68 y FIX de Banxico para hoy en $19.7268"
+      "valor": "$19.65",
+      "nota": "Cierre del martes 1 dic, baja de 0.23% frente al cierre previo de 19.69 (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
