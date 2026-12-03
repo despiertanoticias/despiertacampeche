@@ -1,38 +1,33 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "07:30 h",
+  "actualizado": "19:05 h",
   "clima": {
-    "ahora": "23",
+    "ahora": "",
     "max": 30,
     "min": 22,
-    "texto": "Miércoles parcialmente nublado en la capital, con 50% de probabilidad de lluvia débil, máxima de 30 °C y mínima de 22 °C. El frente frío 9 sigue estacionario en el Golfo y deja intervalos de chubascos de 5 a 25 mm en la Península. El jueves se espera menos lluvia y una máxima de hasta 32 °C.",
-    "carmen_max": 28,
+    "texto": "Miércoles parcialmente nublado en la capital, con 50% de probabilidad de lluvia débil, máxima de 30 °C y mínima de 22 °C. Para el jueves se esperan nubes y claros con máxima de 32 °C. En Ciudad del Carmen el termómetro marcaba 27 °C al caer la tarde y mañana se prevé un día soleado.",
+    "carmen_max": 27,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "50% de probabilidad de lluvia débil en la capital (Meteored)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Península",
-        "valor": "Intervalos de chubascos de 5 a 25 mm por el frente frío 9; máximas de 30 a 35 °C (SMN vía Uno TV)",
+        "valor": "50% de probabilidad de lluvia débil en la capital y en Carmen (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Capital: del sureste, 11–23 km/h. Carmen: del este, 27–40 km/h (Meteored)",
-        "nivel": "warn"
+        "valor": "Capital: del sureste, 11–23 km/h. Carmen: del este, 18 km/h con rachas de 26 km/h (Meteored)",
+        "nivel": "ok"
       },
       {
         "nombre": "Ciudad del Carmen",
-        "valor": "Nubes y claros, baja probabilidad de lluvia (Meteored)",
+        "valor": "27 °C a las 18:00, sensación de 29 °C (Meteored)",
         "nivel": "ok"
       },
       {
         "nombre": "Jueves 3",
-        "valor": "Capital: 32 °C / 22 °C, nubes y claros. Carmen: 29 °C / 24 °C (Meteored)",
-        "nivel": "ok"
+        "valor": "Capital: 32 °C / 22 °C, nubes y claros, viento del sureste de 16 a 31 km/h. Carmen: 29 °C / 25 °C, soleado, viento del sureste de 24 a 36 km/h (Meteored)",
+        "nivel": "warn"
       }
     ]
   },
@@ -40,8 +35,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.65",
-      "nota": "Cierre del martes 1 dic, baja de 0.23% frente a 19.69 (Infobae, datos de Dow Jones)"
+      "valor": "$19.52",
+      "nota": "Cierre del miércoles 2 dic, baja de 0.72% frente a 19.66 (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
