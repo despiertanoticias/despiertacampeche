@@ -1,37 +1,32 @@
 {
-  "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "19:08 h",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
     "ahora": "",
     "max": 33,
-    "min": 20,
-    "texto": "Jueves despejado y sin lluvia en la capital, con mínima de 20 °C y máxima de 33 °C (SMN). En Ciudad del Carmen, Protección Civil prevé máxima de 33 °C y mínima de 22 °C, con baja probabilidad de lluvia. Para el viernes, el SMN pronostica lluvias fuertes de 25 a 50 mm en el oriente del estado.",
-    "carmen_max": 33,
-    "carmen_min": 22,
+    "min": 24,
+    "texto": "Viernes caluroso en la capital, con máxima de 33 °C y mínima de 24 °C. El SMN prevé chubascos con lluvias fuertes de 25 a 50 mm en el este de Campeche por una vaguada en altura, con rachas de viento de 30 a 50 km/h. En Ciudad del Carmen se esperan entre 25 y 29 °C y 30% de probabilidad de lluvia débil por la noche (Meteored).",
+    "carmen_max": 29,
+    "carmen_min": 25,
     "filas": [
       {
-        "nombre": "Lluvia hoy",
-        "valor": "Capital: probabilidad nula (SMN vía La Silla Rota). Carmen: baja (Protección Civil)",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Viernes 4",
-        "valor": "Lluvias fuertes de 25 a 50 mm en el oriente de Campeche por una vaguada en altura; chubascos el fin de semana (SMN)",
+        "nombre": "Lluvias hoy",
+        "valor": "Fuertes, de 25 a 50 mm, en el este de Campeche por una vaguada en altura (SMN)",
         "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Del sureste en la capital; en Carmen, variable de 10 a 20 km/h con rachas en la costa",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Calor",
-        "valor": "Máximas de 33 °C en la capital y Carmen; Escárcega hasta 35.5 °C",
+        "valor": "De 10 a 20 km/h con rachas de 30 a 50 km/h en la Península (SMN); en Carmen, del sureste",
         "nivel": "warn"
       },
       {
-        "nombre": "Frente frío 11",
-        "valor": "Entra el viernes por el noroeste del país; sin efectos previstos en la Península (SMN)",
+        "nombre": "Calor",
+        "valor": "Máximas de 35 a 40 °C en zonas de Campeche y Yucatán (SMN)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Frentes fríos 10 y 11",
+        "valor": "Sin efecto directo en la Península; heladas en el norte del país (SMN)",
         "nivel": "ok"
       }
     ]
@@ -40,13 +35,13 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.70",
-      "nota": "Cierre del jueves 3 dic, +0.88% frente a 19.53 (Infobae, datos de Dow Jones)"
+      "valor": "$19.85",
+      "nota": "Apertura del viernes 4 dic, +0.87% frente al cierre de 19.68 (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.90",
-      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 3 dic)"
+      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, último dato del 3 dic)"
     },
     {
       "nombre": "Premium",
@@ -62,7 +57,11 @@
   "agenda": [
     {
       "hora": "Vie 4 dic",
-      "texto": "Audiencia en el tribunal laboral que decidirá si es válida la huelga del Cobacam"
+      "texto": "Se reanuda la negociación entre el Cobacam y su sindicato en huelga"
+    },
+    {
+      "hora": "Vie 4 dic, 12:00",
+      "texto": "Sorteo de El Buen Fin 2026 del SAT; resultados el 7 de diciembre en gob.mx/sorteoelbuenfin"
     },
     {
       "hora": "Vie 4 dic, 18:00",

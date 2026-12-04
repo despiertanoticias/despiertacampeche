@@ -1,0 +1,22 @@
+{
+  "titulo": "Incendio en el principal centro nuclear de Rusia, en Sarov, deja cinco trabajadores muertos",
+  "seccion": "internacional",
+  "fecha": "2026-12-04T07:38",
+  "resumen": "Cinco empleados murieron en un incendio ocurrido la noche del jueves en el Centro Nuclear Federal de Sarov, ciudad cerrada a unos 370 kilómetros al este de Moscú y parte del grupo estatal Rosatom. El Ministerio de Emergencias ruso informó del hecho el viernes.",
+  "cuerpo": "Según el centro, la emergencia se dio en una instalación industrial no vinculada al ciclo nuclear y no hay peligro para la población ni el medio ambiente; los servicios de emergencia reportaron niveles de radiación normales. Las causas se investigan.",
+  "imagen_tema": "zocalo",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Nación",
+      "enlace": "https://www.lanacion.com.ar/el-mundo/emergencia-e-incendio-en-el-principal-centro-de-investigacion-nuclear-de-rusia-cinco-muertos-nid04122026/"
+    },
+    {
+      "medio": "EFE vía Unitel",
+      "enlace": "https://unitel.bo/noticias/agencias/cinco-muertos-en-un-incendio-en-un-sitio-nuclear-en-rusia-ME25301827"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

@@ -1,0 +1,22 @@
+{
+  "titulo": "La OCDE prevé que México crezca 2% al año hasta 2028",
+  "seccion": "economia",
+  "fecha": "2026-12-04T07:33",
+  "resumen": "La OCDE estimó en su informe trimestral que la economía mexicana crecerá 2% anual en 2026, 2027 y 2028, y advirtió que la incertidumbre por la revisión del T-MEC frenará la inversión privada.",
+  "cuerpo": "Para la economía mundial, el organismo elevó su previsión de 2026 a 3.2% (desde 2.9% en septiembre) y anticipa 3.3% en 2027 y 2028. Entre los riesgos citó una nueva escalada en Oriente Medio, los aranceles de EU y una posible caída de los títulos ligados a la inteligencia artificial.",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Excélsior",
+      "enlace": "https://www.excelsior.com.mx/internacional/mexico-crecera-2-anual-hasta-2028-ocde-mundo-resiste-choque-energetico"
+    },
+    {
+      "medio": "Infobae (EFE)",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/04/la-ocde-preve-que-el-pib-mundial-crezca-en-2026-el-32-frente-al-34-de-2025/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
