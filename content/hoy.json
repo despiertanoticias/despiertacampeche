@@ -1,32 +1,37 @@
 {
   "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "07:40 h",
+  "actualizado": "19:08 h",
   "clima": {
     "ahora": "",
     "max": 33,
     "min": 20,
-    "texto": "Jueves de cielo mayormente despejado en la capital, con mínima de 20 °C al amanecer y máxima de 33 °C por la tarde (SMN). El pronóstico nacional del SMN no descarta chubascos aislados de 5 a 25 mm en el estado. En Ciudad del Carmen se espera un día soleado con máxima de 29 °C.",
-    "carmen_max": 29,
-    "carmen_min": 25,
+    "texto": "Jueves despejado y sin lluvia en la capital, con mínima de 20 °C y máxima de 33 °C (SMN). En Ciudad del Carmen, Protección Civil prevé máxima de 33 °C y mínima de 22 °C, con baja probabilidad de lluvia. Para el viernes, el SMN pronostica lluvias fuertes de 25 a 50 mm en el oriente del estado.",
+    "carmen_max": 33,
+    "carmen_min": 22,
     "filas": [
       {
-        "nombre": "Lluvia",
-        "valor": "Capital: sin lluvia prevista (SMN vía La Silla Rota). Pronóstico estatal del SMN: posibles chubascos de 5 a 25 mm",
+        "nombre": "Lluvia hoy",
+        "valor": "Capital: probabilidad nula (SMN vía La Silla Rota). Carmen: baja (Protección Civil)",
         "nivel": "ok"
       },
       {
+        "nombre": "Viernes 4",
+        "valor": "Lluvias fuertes de 25 a 50 mm en el oriente de Campeche por una vaguada en altura; chubascos el fin de semana (SMN)",
+        "nivel": "warn"
+      },
+      {
         "nombre": "Viento",
-        "valor": "Del sureste en la capital; en Carmen, del sureste de 24 a 36 km/h (Meteored)",
+        "valor": "Del sureste en la capital; en Carmen, variable de 10 a 20 km/h con rachas en la costa",
         "nivel": "ok"
       },
       {
         "nombre": "Calor",
-        "valor": "Máximas de 30 a 35 °C en Campeche; Escárcega cerca de 35 °C",
+        "valor": "Máximas de 33 °C en la capital y Carmen; Escárcega hasta 35.5 °C",
         "nivel": "warn"
       },
       {
         "nombre": "Frente frío 11",
-        "valor": "Entra la noche del jueves por el noroeste del país; sin efectos previstos hoy en la Península (SMN)",
+        "valor": "Entra el viernes por el noroeste del país; sin efectos previstos en la Península (SMN)",
         "nivel": "ok"
       }
     ]
@@ -35,33 +40,33 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.64",
-      "nota": "Apertura del jueves 3 dic, +0.54% frente al cierre de 19.53 (Infobae, datos de Dow Jones)"
+      "valor": "$19.70",
+      "nota": "Cierre del jueves 3 dic, +0.88% frente a 19.53 (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.90",
-      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 2 dic)"
+      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, 3 dic)"
     },
     {
       "nombre": "Premium",
-      "valor": "$28.03",
+      "valor": "$27.95",
       "nota": "Promedio en Campeche, datos de la CRE"
     },
     {
       "nombre": "Diésel",
-      "valor": "$26.99",
+      "valor": "$27.02",
       "nota": "Promedio en Campeche, datos de la CRE"
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy, 19:00",
-      "texto": "Los Tripulantes del OVNI en la Plaza de la República; a las 20:00, Alas Incesantes en el Teatro Juan de la Cabada (FICH 2026)"
-    },
-    {
       "hora": "Vie 4 dic",
       "texto": "Audiencia en el tribunal laboral que decidirá si es válida la huelga del Cobacam"
+    },
+    {
+      "hora": "Vie 4 dic, 18:00",
+      "texto": "Encendido del árbol navideño del DIF Carmen en el parque Ignacio Zaragoza, Ciudad del Carmen"
     },
     {
       "hora": "Sáb 5 dic, 17:00",
