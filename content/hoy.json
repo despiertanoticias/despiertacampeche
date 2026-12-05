@@ -1,27 +1,27 @@
 {
-  "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "19:45 h",
+  "fecha": "Sábado 5 de diciembre de 2026",
+  "actualizado": "07:15 h",
   "clima": {
-    "ahora": 28,
-    "max": 33,
+    "ahora": "",
+    "max": 35,
     "min": 24,
-    "texto": "Tarde calurosa en la capital, con 28 °C a las 18:00 (sensación de 30 °C), máxima de 33 °C y mínima de 24 °C, con nubes y claros y viento del este de 18 a 29 km/h (Meteored). Para el sábado se esperan 32 a 34 °C y 50% de probabilidad de lluvia débil. En Ciudad del Carmen, entre 25 y 29 °C, con 30% de probabilidad de lluvia débil por la noche.",
-    "carmen_max": 29,
+    "texto": "Sábado caluroso en la capital, con máxima de 35 °C y mínima de 24 °C; el domingo llegaría a 36 °C (Conagua, CHR Mérida). El fin de semana solo habría lluvias aisladas en el sur del estado. Desde el lunes 7 aumentan las lluvias en gran parte de Campeche por una vaguada ligada a un nuevo frente frío. En Ciudad del Carmen, máximas de 33 a 34 °C.",
+    "carmen_max": 34,
     "carmen_min": 25,
     "filas": [
       {
         "nombre": "Lluvias",
-        "valor": "Débiles; 50% de probabilidad el sábado en la capital y 30% por la noche en Carmen (Meteored)",
+        "valor": "Aisladas en el sur el fin de semana; aumentan el lunes 7 por vaguada de un nuevo frente frío (Conagua)",
         "nivel": "ok"
       },
       {
-        "nombre": "Viento",
-        "valor": "Del este de 18 a 29 km/h hoy; del sureste de 20 a 39 km/h el sábado (Meteored)",
+        "nombre": "Calor",
+        "valor": "Máximas de 35 °C el sábado, 36 °C el domingo y 35 °C el lunes en la capital (Conagua)",
         "nivel": "warn"
       },
       {
-        "nombre": "Calor",
-        "valor": "Máxima de 33.6 °C prevista el sábado en la capital, cielo medio nublado (SMN)",
+        "nombre": "Viento",
+        "valor": "Posibles rachas de más de 50 km/h y descargas eléctricas el lunes (Conagua)",
         "nivel": "warn"
       }
     ]
@@ -59,12 +59,24 @@
       "texto": "Semifinal de vuelta Cruz Azul vs Toluca (Estadio Banorte)"
     },
     {
+      "hora": "Dom 6 dic, 19:00",
+      "texto": "FICH 2026: Voces del Golfo con Ángel Gabriel Gómez en el Parque Principal; 20:00 recital de música de videojuegos de Julio Hoil Lee en el Teatro Francisco de Paula Toro"
+    },
+    {
       "hora": "Dom 6 dic",
       "texto": "Marcha nacional \"Por un INE sin dueño\"; peregrinaciones y concierto mariano en el Santuario de Guadalupe"
     },
     {
       "hora": "Dom 6 dic, 20:07",
       "texto": "Semifinal de vuelta Chivas vs Monterrey (Estadio Akron)"
+    },
+    {
+      "hora": "Lun 7 dic",
+      "texto": "Arranca la prueba de ajuste de la ruta Polvorín del Ko'ox con cinco paraderos adicionales (ARTEC)"
+    },
+    {
+      "hora": "Lun 7 dic",
+      "texto": "El SAT publica la lista de ganadores del sorteo de El Buen Fin 2026"
     },
     {
       "hora": "Hasta 8 dic",
