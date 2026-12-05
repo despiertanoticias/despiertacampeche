@@ -1,0 +1,26 @@
+{
+  "titulo": "Fin de semana caluroso en Campeche: máximas de 32 a 34 °C y lluvia débil el sábado",
+  "seccion": "campeche",
+  "fecha": "2026-12-04T19:32",
+  "resumen": "El sábado 5 de diciembre se espera en la capital una máxima cercana a 33 °C y una mínima de 22 a 24 °C, con cielo medio nublado, según el SMN y Meteored. Meteored prevé 50% de probabilidad de lluvia débil y viento del sureste de 20 a 39 km/h.",
+  "cuerpo": "En Ciudad del Carmen el pronóstico para el sábado es de 29 °C de máxima y 25 °C de mínima, con nubes y claros y 30% de probabilidad de lluvia débil por la noche.",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Silla Rota (SMN)",
+      "enlace": "https://lasillarota.com/estados/2026/12/4/clima-en-campeche-hoy-calor-con-cielo-medio-nublado-540306.html"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/clima_Campeche-America+Norte-Mexico-Campeche-MMCP-1-22289.html"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/clima_Ciudad+Del+Carmen-America+Norte-Mexico-Campeche-MMCE-1-22296.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

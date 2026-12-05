@@ -1,33 +1,28 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "19:45 h",
   "clima": {
-    "ahora": "",
+    "ahora": 28,
     "max": 33,
     "min": 24,
-    "texto": "Viernes caluroso en la capital, con máxima de 33 °C y mínima de 24 °C. El SMN prevé chubascos con lluvias fuertes de 25 a 50 mm en el este de Campeche por una vaguada en altura, con rachas de viento de 30 a 50 km/h. En Ciudad del Carmen se esperan entre 25 y 29 °C y 30% de probabilidad de lluvia débil por la noche (Meteored).",
+    "texto": "Tarde calurosa en la capital, con 28 °C a las 18:00 (sensación de 30 °C), máxima de 33 °C y mínima de 24 °C, con nubes y claros y viento del este de 18 a 29 km/h (Meteored). Para el sábado se esperan 32 a 34 °C y 50% de probabilidad de lluvia débil. En Ciudad del Carmen, entre 25 y 29 °C, con 30% de probabilidad de lluvia débil por la noche.",
     "carmen_max": 29,
     "carmen_min": 25,
     "filas": [
       {
-        "nombre": "Lluvias hoy",
-        "valor": "Fuertes, de 25 a 50 mm, en el este de Campeche por una vaguada en altura (SMN)",
-        "nivel": "warn"
+        "nombre": "Lluvias",
+        "valor": "Débiles; 50% de probabilidad el sábado en la capital y 30% por la noche en Carmen (Meteored)",
+        "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "De 10 a 20 km/h con rachas de 30 a 50 km/h en la Península (SMN); en Carmen, del sureste",
+        "valor": "Del este de 18 a 29 km/h hoy; del sureste de 20 a 39 km/h el sábado (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Calor",
-        "valor": "Máximas de 35 a 40 °C en zonas de Campeche y Yucatán (SMN)",
+        "valor": "Máxima de 33.6 °C prevista el sábado en la capital, cielo medio nublado (SMN)",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Frentes fríos 10 y 11",
-        "valor": "Sin efecto directo en la Península; heladas en el norte del país (SMN)",
-        "nivel": "ok"
       }
     ]
   },
@@ -35,8 +30,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.85",
-      "nota": "Apertura del viernes 4 dic, +0.87% frente al cierre de 19.68 (Infobae, datos de Dow Jones)"
+      "valor": "$19.81",
+      "nota": "Cierre del viernes 4 dic, +0.66% frente a 19.68; +0.82% en la semana (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
@@ -56,28 +51,24 @@
   ],
   "agenda": [
     {
-      "hora": "Vie 4 dic",
-      "texto": "Se reanuda la negociación entre el Cobacam y su sindicato en huelga"
-    },
-    {
-      "hora": "Vie 4 dic, 12:00",
-      "texto": "Sorteo de El Buen Fin 2026 del SAT; resultados el 7 de diciembre en gob.mx/sorteoelbuenfin"
-    },
-    {
-      "hora": "Vie 4 dic, 18:00",
-      "texto": "Encendido del árbol navideño del DIF Carmen en el parque Ignacio Zaragoza, Ciudad del Carmen"
-    },
-    {
       "hora": "Sáb 5 dic, 17:00",
       "texto": "Carpa Rockera con Juum, Proyectil, Laboratoria y más (FICH 2026)"
+    },
+    {
+      "hora": "Sáb 5 dic, 21:00",
+      "texto": "Semifinal de vuelta Cruz Azul vs Toluca (Estadio Banorte)"
     },
     {
       "hora": "Dom 6 dic",
       "texto": "Marcha nacional \"Por un INE sin dueño\"; peregrinaciones y concierto mariano en el Santuario de Guadalupe"
     },
     {
+      "hora": "Dom 6 dic, 20:07",
+      "texto": "Semifinal de vuelta Chivas vs Monterrey (Estadio Akron)"
+    },
+    {
       "hora": "Hasta 8 dic",
-      "texto": "Fiesta de la Purísima Concepción y Expo Feria en Champotón"
+      "texto": "Fiesta de la Purísima Concepción, Expo Feria y Feria Ganadera en Champotón"
     },
     {
       "hora": "Mié 16 dic",

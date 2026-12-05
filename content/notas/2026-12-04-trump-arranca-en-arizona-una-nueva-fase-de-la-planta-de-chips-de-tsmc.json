@@ -1,0 +1,22 @@
+{
+  "titulo": "Trump arranca en Arizona una nueva fase de la planta de chips de TSMC",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-04T19:26",
+  "resumen": "Donald Trump encabezó este viernes el inicio de obras de la quinta fase del campus de TSMC en Arizona, cerca de Phoenix. La empresa taiwanesa ha comprometido 365 mil millones de dólares en inversiones en Estados Unidos, según Infobae.",
+  "cuerpo": "Al acto asistió el presidente de Apple, Tim Cook; el director de Nvidia, Jensen Huang, no acudió. Trump dijo que los chips son \"el ingrediente fundamental\" del mundo moderno. Huang compareció esta semana ante el Senado por el presunto desvío de chips de Nvidia a China.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/04/trump-inaugura-la-construccion-de-una-planta-de-chips-en-medio-de-la-crisis-de-nvidia/"
+    },
+    {
+      "medio": "CNBC",
+      "enlace": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
