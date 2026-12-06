@@ -1,6 +1,6 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "07:15 h",
+  "actualizado": "19:00 h",
   "clima": {
     "ahora": "",
     "max": 35,
@@ -31,29 +31,25 @@
     {
       "nombre": "Dólar",
       "valor": "$19.81",
-      "nota": "Cierre del viernes 4 dic, +0.66% frente a 19.68; +0.82% en la semana (Infobae, datos de Dow Jones)"
+      "nota": "Cierre del viernes 4 dic; sin operaciones el fin de semana (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
-      "valor": "$23.90",
-      "nota": "Promedio en Campeche, datos de la CRE (gasolinamexico.com.mx, último dato del 3 dic)"
+      "valor": "$23.72",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Premium",
-      "valor": "$27.95",
-      "nota": "Promedio en Campeche, datos de la CRE"
+      "valor": "$28.25",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Diésel",
-      "valor": "$27.02",
-      "nota": "Promedio en Campeche, datos de la CRE"
+      "valor": "$26.94",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
     }
   ],
   "agenda": [
-    {
-      "hora": "Sáb 5 dic, 17:00",
-      "texto": "Carpa Rockera con Juum, Proyectil, Laboratoria y más (FICH 2026)"
-    },
     {
       "hora": "Sáb 5 dic, 21:00",
       "texto": "Semifinal de vuelta Cruz Azul vs Toluca (Estadio Banorte)"
@@ -81,6 +77,10 @@
     {
       "hora": "Hasta 8 dic",
       "texto": "Fiesta de la Purísima Concepción, Expo Feria y Feria Ganadera en Champotón"
+    },
+    {
+      "hora": "Mié 9 y jue 10 dic",
+      "texto": "Jornada gratuita de esterilización de perros y gatos de la Alcaldía de Campeche en Hampolol; el 11 en San Francisco Kobén"
     },
     {
       "hora": "Mié 16 dic",

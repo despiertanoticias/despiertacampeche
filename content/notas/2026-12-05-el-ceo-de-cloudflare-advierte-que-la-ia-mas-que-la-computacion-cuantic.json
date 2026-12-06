@@ -1,0 +1,18 @@
+{
+  "titulo": "El CEO de Cloudflare advierte que la IA, más que la computación cuántica, amenaza la seguridad en internet",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-05T19:00",
+  "resumen": "Matthew Prince, director de Cloudflare, dijo a la revista Fortune que la inteligencia artificial podría romper algunos de los mecanismos matemáticos que protegen internet y que quizá el mundo deba prepararse para una \"criptografía post-IA\" en lugar de una poscuántica.",
+  "cuerpo": "Sus declaraciones llegan después de que la NSA, CISA y la oficina de ciberseguridad de la Casa Blanca informaran que empresas de IA detectaron hallazgos que afectan algunos sistemas criptográficos, aunque aclararon que no representan una amenaza inmediata. Cloudflare se sumó a Amazon, Anthropic, Apple, Google, Microsoft, OpenAI y Oracle en un llamado a migrar a nuevos estándares de cifrado.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/05/ceo-de-cloudflare-advierte-que-la-inteligencia-artificial-y-no-la-computacion-cuantica-es-la-mayor-amenaza-para-la-seguridad/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
