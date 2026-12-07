@@ -1,0 +1,22 @@
+{
+  "titulo": "La Bolsa de Taiwán se desploma más de 2 mil puntos por la crisis de Nvidia",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-07T07:00",
+  "resumen": "El índice Taiex cayó 2,057.81 puntos, alrededor de 5%, hasta 38,905.65 en la mañana de este lunes 7 de diciembre, y hacia las 10:47 hora local recortaba la pérdida a 4.06%. La caída llega después de que Nvidia retrasara su informe trimestral ante la SEC mientras su consejo investiga a su director, Jensen Huang, y revisa servidores de IA exportados desde Taiwán por posibles violaciones a los controles de exportación de Estados Unidos. Las acciones de TSMC bajaron más de 4% en la apertura.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Focus Taiwan",
+      "enlace": "https://focustaiwan.tw/business/202612070006"
+    },
+    {
+      "medio": "Bloomberg Línea",
+      "enlace": "https://www.bloomberglinea.com/mercados/nvidia-retrasara-la-presentacion-de-su-informe-ante-la-sec-tras-escandalo-de-jensen-huang/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
