@@ -1,27 +1,22 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "19:50 h",
   "clima": {
     "ahora": "",
     "max": 32,
     "min": 24,
-    "texto": "Lunes con lluvias por el frente frío 11 en la capital: máxima de 32 °C y mínima de 24 °C, con 80% de probabilidad de lluvia (Meteored). El SMN prevé lluvias muy fuertes de 50 a 75 mm en el norte y suroeste de Campeche, con descargas eléctricas y posible granizo. Martes y miércoles, lluvias aisladas. En Ciudad del Carmen, máxima de 28 °C y 90% de probabilidad de lluvia, sobre todo por la noche.",
+    "texto": "Lunes con lluvias por el frente frío 11 en la capital: máxima de 32 °C y mínima de 24 °C (Meteored). Para el martes 8, Meteored prevé en San Francisco de Campeche máxima de 30 °C y mínima de 23 °C, viento moderado del norte de 16 a 28 km/h y lluvia más probable por la tarde y noche. En Ciudad del Carmen, máxima de 28 °C, mínima de 25 °C y 90% de probabilidad de lluvia débil. Martes y miércoles, lluvias aisladas en el estado (Diario de Yucatán).",
     "carmen_max": 28,
     "carmen_min": 25,
     "filas": [
       {
         "nombre": "Lluvias",
-        "valor": "Hoy muy fuertes, de 50 a 75 mm, en el norte y suroeste del estado (SMN)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Tormentas",
-        "valor": "Posibles descargas eléctricas, viento fuerte y granizo este lunes (Diario de Yucatán)",
+        "valor": "Martes y miércoles, aisladas en Campeche tras las fuertes de este lunes (frente frío 11)",
         "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Rachas de 30 a 50 km/h; el martes gira al norte y noreste en el litoral",
+        "valor": "Martes, del norte y noreste en el litoral, con rachas de más de 30 km/h",
         "nivel": "warn"
       },
       {
@@ -31,49 +26,41 @@
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Escárcega–Xpujil",
+      "icono": "186",
+      "color": "#0b2255",
+      "estado": "Bloqueo de alumnos del Cobacam por un par de horas este lunes en Adolfo López Mateos",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.81",
-      "nota": "Cierre del viernes 4 dic; sin operaciones el fin de semana (Infobae, datos de Dow Jones)"
+      "valor": "$19.82",
+      "nota": "Cierre del lunes 7 dic, +0.24% (Infobae, datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
-      "valor": "$23.72",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
+      "valor": "$23.69",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Premium",
-      "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
+      "valor": "$28.21",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 5 dic (gasolinamexico.com.mx)"
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
     }
   ],
   "agenda": [
     {
-      "hora": "Lun 7 dic",
-      "texto": "Anuncio de las nominaciones a los Globos de Oro 2027"
-    },
-    {
-      "hora": "Lun 7 dic",
-      "texto": "Sheinbaum da a conocer el aumento al salario mínimo para 2027"
-    },
-    {
-      "hora": "Lun 7 y mar 8 dic",
-      "texto": "Unidad Médica Móvil de Pemex con consultas y medicamentos gratis en Checubul; del 9 al 11 en Sabancuy y del 14 al 18 en Isla Aguada"
-    },
-    {
-      "hora": "Lun 7 dic",
-      "texto": "Arranca la prueba de ajuste de la ruta Polvorín del Ko'ox con cinco paraderos adicionales (ARTEC)"
-    },
-    {
-      "hora": "Lun 7 dic",
-      "texto": "El SAT publica la lista de ganadores del sorteo de El Buen Fin 2026"
+      "hora": "Hasta 18 dic",
+      "texto": "Pemex: Unidad Médica Móvil en Checubul (7 y 8), Sabancuy (9 al 11) e Isla Aguada (14 al 18)"
     },
     {
       "hora": "Hasta 8 dic",
@@ -134,6 +121,14 @@
     {
       "hora": "Hasta 31 dic",
       "texto": "Renovación gratuita de las credenciales del INE que vencen en 2026; citas al 800 433 2000"
+    },
+    {
+      "hora": "1 ene 2027",
+      "texto": "Entran en vigor el salario mínimo de 348.12 pesos diarios y la jornada de 46 horas semanales"
+    },
+    {
+      "hora": "Dom 10 ene 2027",
+      "texto": "Gala de los Globos de Oro en Los Ángeles"
     }
   ]
 }
