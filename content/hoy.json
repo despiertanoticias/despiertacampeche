@@ -1,22 +1,22 @@
 {
-  "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "19:50 h",
+  "fecha": "Martes 8 de diciembre de 2026",
+  "actualizado": "07:13 h",
   "clima": {
     "ahora": "",
-    "max": 32,
+    "max": 30,
     "min": 24,
-    "texto": "Lunes con lluvias por el frente frío 11 en la capital: máxima de 32 °C y mínima de 24 °C (Meteored). Para el martes 8, Meteored prevé en San Francisco de Campeche máxima de 30 °C y mínima de 23 °C, viento moderado del norte de 16 a 28 km/h y lluvia más probable por la tarde y noche. En Ciudad del Carmen, máxima de 28 °C, mínima de 25 °C y 90% de probabilidad de lluvia débil. Martes y miércoles, lluvias aisladas en el estado (Diario de Yucatán).",
+    "texto": "Martes caluroso en San Francisco de Campeche: máxima de 30 °C, mínima de 24 °C, humedad de 87% y viento ligero (Panorama). Por el frente frío 11, el Centro Hidrometeorológico de Mérida prevé martes y miércoles lluvias aisladas en el estado, con máximas de 30 a 34 °C y mínimas de 21 a 25 °C (Diario de Yucatán). En Ciudad del Carmen, Meteored prevé máxima de 28 °C, mínima de 25 °C y alta probabilidad de lluvia débil.",
     "carmen_max": 28,
     "carmen_min": 25,
     "filas": [
       {
         "nombre": "Lluvias",
-        "valor": "Martes y miércoles, aisladas en Campeche tras las fuertes de este lunes (frente frío 11)",
+        "valor": "Aisladas martes y miércoles en Campeche, de 0.1 a 5 mm (frente frío 11)",
         "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Martes, del norte y noreste en el litoral, con rachas de más de 30 km/h",
+        "valor": "Del este, rolando al noreste y norte en el litoral, con rachas de más de 30 km/h",
         "nivel": "warn"
       },
       {
@@ -26,15 +26,7 @@
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Escárcega–Xpujil",
-      "icono": "186",
-      "color": "#0b2255",
-      "estado": "Bloqueo de alumnos del Cobacam por un par de horas este lunes en Adolfo López Mateos",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -59,6 +51,10 @@
   ],
   "agenda": [
     {
+      "hora": "Mar 8 al lun 14 dic",
+      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: hoy D–G, mié H–L, jue M–O, vie P–R, lun 14 S–Z"
+    },
+    {
       "hora": "Hasta 18 dic",
       "texto": "Pemex: Unidad Médica Móvil en Checubul (7 y 8), Sabancuy (9 al 11) e Isla Aguada (14 al 18)"
     },
@@ -67,12 +63,12 @@
       "texto": "Fiesta de la Purísima Concepción, Expo Feria y Feria Ganadera en Champotón"
     },
     {
-      "hora": "Mar 8 dic, 16:00",
-      "texto": "Carlos Rosado Ruelas acude al IEEC a manifestar su intención de candidatura independiente a la alcaldía de Campeche"
+      "hora": "Hasta vie 11 dic",
+      "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
     },
     {
-      "hora": "Lun 7 al vie 11 dic",
-      "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
+      "hora": "Mar 8 dic, 16:00",
+      "texto": "Carlos Rosado Ruelas acude al IEEC a manifestar su intención de candidatura independiente a la alcaldía de Campeche"
     },
     {
       "hora": "Mié 9 y jue 10 dic",
