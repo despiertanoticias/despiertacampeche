@@ -1,17 +1,17 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "19:15 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
     "ahora": "",
     "max": 30,
     "min": 23,
-    "texto": "Martes cálido en San Francisco de Campeche: Meteored prevé máxima de 30 °C, mínima de 23 °C y 30% de probabilidad de lluvia ligera; para el miércoles, máxima de 31 °C con cielo parcialmente nublado. El frente frío 11 quedará casi estacionario en el Golfo el miércoles y llegará a la Península la tarde y noche del jueves 10, con norte de rachas de 50 a 60 km/h en la costa, oleaje de 2 a 3 m, lluvias moderadas a fuertes y mínimas de 15 a 20 °C (Diario de Yucatán). En Ciudad del Carmen, Meteored prevé máxima de 28 °C y mínima de 25 °C.",
-    "carmen_max": 28,
-    "carmen_min": 25,
+    "texto": "Miércoles caluroso en San Francisco de Campeche: máxima de 30 °C, mínima de 23 °C y cielo mayormente despejado, con viento del noroeste por la tarde y del norte por la noche (Meteored / Panorama). El SMN prevé chubascos de 25 a 50 mm en la Península. El frente frío 11 llegará el jueves 10 con norte de 50 a 60 km/h en la costa, oleaje de 2 a 3 m y lluvias moderadas a fuertes. En Ciudad del Carmen, máxima de 27 °C, mínima de 24 °C y lluvia débil por la noche.",
+    "carmen_max": 27,
+    "carmen_min": 24,
     "filas": [
       {
         "nombre": "Frente frío 11",
-        "valor": "Llega jueves 10 por la tarde-noche: norte con rachas de 50 a 60 km/h en la costa",
+        "valor": "Llega el jueves 10: norte con rachas de 50 a 60 km/h en la costa",
         "nivel": "warn"
       },
       {
@@ -21,7 +21,12 @@
       },
       {
         "nombre": "Lluvias",
-        "valor": "Hoy 30% en la capital; moderadas a fuertes con el frente frío el jueves",
+        "valor": "SMN: chubascos de 25 a 50 mm en la Península hoy; en Carmen, 60% de lluvia débil hacia la noche",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento en Carmen",
+        "valor": "Norte de 16 a 29 km/h esta tarde; rachas de hasta 51 km/h el jueves por la noche",
         "nivel": "warn"
       },
       {
@@ -36,7 +41,7 @@
     {
       "nombre": "Dólar",
       "valor": "$19.88",
-      "nota": "Cierre del martes 8 dic, el peso cae 0.28% (Banxico, vía Potosí Noticias)"
+      "nota": "Apertura del miércoles 9 dic (19.8808); FIX de Banxico del 8 dic: 19.9158 (El Congresista)"
     },
     {
       "nombre": "Magna",
@@ -56,20 +61,12 @@
   ],
   "agenda": [
     {
-      "hora": "Mar 8 al lun 14 dic",
-      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: hoy D–G, mié H–L, jue M–O, vie P–R, lun 14 S–Z"
-    },
-    {
-      "hora": "Hasta 18 dic",
-      "texto": "Pemex: Unidad Médica Móvil en Checubul (7 y 8), Sabancuy (9 al 11) e Isla Aguada (14 al 18)"
+      "hora": "Hasta lun 14 dic",
+      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: hoy H–L, jue M–O, vie P–R, lun 14 S–Z"
     },
     {
       "hora": "Mié 9 al vie 11 dic",
       "texto": "Unidad médica móvil de Pemex en el parque central de Sabancuy: consultas y medicamentos gratuitos"
-    },
-    {
-      "hora": "Hasta 8 dic",
-      "texto": "Fiesta de la Purísima Concepción, Expo Feria y Feria Ganadera en Champotón"
     },
     {
       "hora": "Hasta vie 11 dic",
@@ -104,12 +101,20 @@
       "texto": "Entrega de cartillas del Servicio Militar en el Palacio Municipal de Hopelchén (también 19, 20, 26 y 27)"
     },
     {
+      "hora": "Lun 14 al vie 18 dic",
+      "texto": "Unidad médica móvil de Pemex en la cancha techada de Isla Aguada: consultas y medicamentos gratuitos"
+    },
+    {
       "hora": "Mié 16 dic",
       "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
     },
     {
       "hora": "Vie 18 dic",
       "texto": "Último día de clases en educación básica; regreso el jueves 7 de enero (SEP)"
+    },
+    {
+      "hora": "Vie 18 al dom 20 dic",
+      "texto": "Obra «Cero», de Errante Teatro, en el Teatro Campeche (18 a las 19:00; 19 y 20 a las 18:00)"
     },
     {
       "hora": "Sáb 19 dic, 20:00",
