@@ -1,22 +1,27 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "07:13 h",
+  "actualizado": "19:15 h",
   "clima": {
     "ahora": "",
     "max": 30,
-    "min": 24,
-    "texto": "Martes caluroso en San Francisco de Campeche: máxima de 30 °C, mínima de 24 °C, humedad de 87% y viento ligero (Panorama). Por el frente frío 11, el Centro Hidrometeorológico de Mérida prevé martes y miércoles lluvias aisladas en el estado, con máximas de 30 a 34 °C y mínimas de 21 a 25 °C (Diario de Yucatán). En Ciudad del Carmen, Meteored prevé máxima de 28 °C, mínima de 25 °C y alta probabilidad de lluvia débil.",
+    "min": 23,
+    "texto": "Martes cálido en San Francisco de Campeche: Meteored prevé máxima de 30 °C, mínima de 23 °C y 30% de probabilidad de lluvia ligera; para el miércoles, máxima de 31 °C con cielo parcialmente nublado. El frente frío 11 quedará casi estacionario en el Golfo el miércoles y llegará a la Península la tarde y noche del jueves 10, con norte de rachas de 50 a 60 km/h en la costa, oleaje de 2 a 3 m, lluvias moderadas a fuertes y mínimas de 15 a 20 °C (Diario de Yucatán). En Ciudad del Carmen, Meteored prevé máxima de 28 °C y mínima de 25 °C.",
     "carmen_max": 28,
     "carmen_min": 25,
     "filas": [
       {
-        "nombre": "Lluvias",
-        "valor": "Aisladas martes y miércoles en Campeche, de 0.1 a 5 mm (frente frío 11)",
+        "nombre": "Frente frío 11",
+        "valor": "Llega jueves 10 por la tarde-noche: norte con rachas de 50 a 60 km/h en la costa",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento",
-        "valor": "Del este, rolando al noreste y norte en el litoral, con rachas de más de 30 km/h",
+        "nombre": "Oleaje",
+        "valor": "De 2 a 3 m en la costa de la Península a partir del jueves",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Lluvias",
+        "valor": "Hoy 30% en la capital; moderadas a fuertes con el frente frío el jueves",
         "nivel": "warn"
       },
       {
@@ -30,8 +35,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.82",
-      "nota": "Cierre del lunes 7 dic, +0.24% (Infobae, datos de Dow Jones)"
+      "valor": "$19.88",
+      "nota": "Cierre del martes 8 dic, el peso cae 0.28% (Banxico, vía Potosí Noticias)"
     },
     {
       "nombre": "Magna",
@@ -59,6 +64,10 @@
       "texto": "Pemex: Unidad Médica Móvil en Checubul (7 y 8), Sabancuy (9 al 11) e Isla Aguada (14 al 18)"
     },
     {
+      "hora": "Mié 9 al vie 11 dic",
+      "texto": "Unidad médica móvil de Pemex en el parque central de Sabancuy: consultas y medicamentos gratuitos"
+    },
+    {
       "hora": "Hasta 8 dic",
       "texto": "Fiesta de la Purísima Concepción, Expo Feria y Feria Ganadera en Champotón"
     },
@@ -67,8 +76,8 @@
       "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
     },
     {
-      "hora": "Mar 8 dic, 16:00",
-      "texto": "Carlos Rosado Ruelas acude al IEEC a manifestar su intención de candidatura independiente a la alcaldía de Campeche"
+      "hora": "Jue 10 dic",
+      "texto": "Llega el frente frío 11 a la Península con norte y oleaje de 2 a 3 m"
     },
     {
       "hora": "Mié 9 y jue 10 dic",
