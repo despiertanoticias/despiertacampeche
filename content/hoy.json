@@ -1,11 +1,11 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "19:16 h",
   "clima": {
     "ahora": "",
     "max": 30,
     "min": 23,
-    "texto": "Miércoles caluroso en San Francisco de Campeche: máxima de 30 °C, mínima de 23 °C y cielo mayormente despejado, con viento del noroeste por la tarde y del norte por la noche (Meteored / Panorama). El SMN prevé chubascos de 25 a 50 mm en la Península. El frente frío 11 llegará el jueves 10 con norte de 50 a 60 km/h en la costa, oleaje de 2 a 3 m y lluvias moderadas a fuertes. En Ciudad del Carmen, máxima de 27 °C, mínima de 24 °C y lluvia débil por la noche.",
+    "texto": "Miércoles caluroso en San Francisco de Campeche, con máxima de 30 °C y mínima de 23 °C (Meteored / Panorama). Para el jueves 10, el SMN prevé lluvias muy fuertes en Campeche y Yucatán por el frente frío 11, que llega con norte de 50 a 60 km/h en la costa y oleaje de 2 a 3 m. En Ciudad del Carmen, máxima de 27 °C y mínima de 24 °C este miércoles.",
     "carmen_max": 27,
     "carmen_min": 24,
     "filas": [
@@ -21,12 +21,12 @@
       },
       {
         "nombre": "Lluvias",
-        "valor": "SMN: chubascos de 25 a 50 mm en la Península hoy; en Carmen, 60% de lluvia débil hacia la noche",
+        "valor": "SMN: lluvias muy fuertes en Campeche y Yucatán el jueves 10",
         "nivel": "warn"
       },
       {
         "nombre": "Viento en Carmen",
-        "valor": "Norte de 16 a 29 km/h esta tarde; rachas de hasta 51 km/h el jueves por la noche",
+        "valor": "Rachas de hasta 51 km/h el jueves por la noche",
         "nivel": "warn"
       },
       {
@@ -36,12 +36,27 @@
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Fed. 180 (tramo San Antonio)",
+      "icono": "180",
+      "color": "#c32c27",
+      "estado": "Un motociclista murió esta madrugada al chocar con un caballo; precaución por animales en la vía (Tribuna)",
+      "nivel": "warn"
+    },
+    {
+      "nombre": "Mérida–Campeche (Umán)",
+      "icono": "180",
+      "color": "#0b2255",
+      "estado": "Tráiler fuera del camino a la altura del puente de Poxilá; sin lesionados (Por Esto!)",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.88",
-      "nota": "Apertura del miércoles 9 dic (19.8808); FIX de Banxico del 8 dic: 19.9158 (El Congresista)"
+      "valor": "$19.76",
+      "nota": "FIX de Banxico del miércoles 9 dic: 19.7590 (Es Noticia MX)"
     },
     {
       "nombre": "Magna",
@@ -61,11 +76,15 @@
   ],
   "agenda": [
     {
-      "hora": "Hasta lun 14 dic",
-      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: hoy H–L, jue M–O, vie P–R, lun 14 S–Z"
+      "hora": "Jue 10 dic, 9:00",
+      "texto": "Audiencia en el Juzgado Laboral por la huelga del Cobacam; el sindicato propone que ahí se negocie"
     },
     {
-      "hora": "Mié 9 al vie 11 dic",
+      "hora": "Hasta lun 14 dic",
+      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: jue M–O, vie P–R, lun 14 S–Z"
+    },
+    {
+      "hora": "Hasta vie 11 dic",
       "texto": "Unidad médica móvil de Pemex en el parque central de Sabancuy: consultas y medicamentos gratuitos"
     },
     {
@@ -77,12 +96,12 @@
       "texto": "Llega el frente frío 11 a la Península con norte y oleaje de 2 a 3 m"
     },
     {
-      "hora": "Mié 9 y jue 10 dic",
-      "texto": "Jornada gratuita de esterilización de perros y gatos de la Alcaldía de Campeche en Hampolol; el 11 en San Francisco Kobén"
+      "hora": "Jue 10 dic",
+      "texto": "Jornada de esterilización de perros y gatos de la Alcaldía de Campeche en Hampolol; el 11 en San Francisco Kobén y el 15 y 16 en Alfredo V. Bonfil"
     },
     {
       "hora": "Jue 10 y dom 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida en el Estadio Banorte, vuelta en el Akron)"
+      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida el jueves a las 20:00 en el Estadio Banorte, vuelta en el Akron)"
     },
     {
       "hora": "Vie 11 dic, 21:00",

@@ -1,0 +1,22 @@
+{
+  "titulo": "La Fed sube su tasa a un rango de 4% a 4.25% por decisión unánime",
+  "seccion": "economia",
+  "fecha": "2026-12-09T19:13",
+  "resumen": "La Reserva Federal de Estados Unidos elevó este miércoles su tasa de referencia en 25 puntos base, a un rango de 4.00% a 4.25%, con los 12 votos a favor. Sus proyecciones apuntan a una tasa de 4.6% al cierre de 2027. La diferencia con la tasa de Banxico, que está en 6.25%, se redujo a 200 puntos base.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Expansión",
+      "enlace": "https://expansion.mx/mercados/2026/12/09/el-dolar-rebota-a-19-85-pesos-tras-decision-unanime-de-la-fed-en-el-alza-de-tasas"
+    },
+    {
+      "medio": "El Financiero",
+      "enlace": "https://www.elfinanciero.com.mx/economia/2026/12/09/tasa-de-la-fed-en-cuanto-quedo-hoy-9-de-diciembre/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
