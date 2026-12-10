@@ -1,32 +1,32 @@
 {
-  "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "19:16 h",
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "actualizado": "07:14 h",
   "clima": {
     "ahora": "",
     "max": 30,
-    "min": 23,
-    "texto": "Miércoles caluroso en San Francisco de Campeche, con máxima de 30 °C y mínima de 23 °C (Meteored / Panorama). Para el jueves 10, el SMN prevé lluvias muy fuertes en Campeche y Yucatán por el frente frío 11, que llega con norte de 50 a 60 km/h en la costa y oleaje de 2 a 3 m. En Ciudad del Carmen, máxima de 27 °C y mínima de 24 °C este miércoles.",
-    "carmen_max": 27,
+    "min": 24,
+    "texto": "Jueves con lluvia ligera al inicio del día en San Francisco de Campeche, máxima de 30 °C y mínima de 24 °C (Panorama). El SMN prevé lluvias fuertes en Campeche y Yucatán por el frente frío 11, con evento de norte y oleaje desde la tarde. En Ciudad del Carmen, máxima de 28 °C, mínima de 24 °C y 90% de probabilidad de lluvia (Meteored). El viernes la capital baja a 28 °C de máxima y 22 °C de mínima.",
+    "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Frente frío 11",
-        "valor": "Llega el jueves 10: norte con rachas de 50 a 60 km/h en la costa",
+        "valor": "Norte de 40 a 50 km/h con rachas de 60 a 70 en la costa, desde la tarde (Diario de Yucatán)",
         "nivel": "warn"
       },
       {
         "nombre": "Oleaje",
-        "valor": "De 2 a 3 m en la costa de la Península a partir del jueves",
+        "valor": "De 8 a 12 pies (2.4 a 3.7 m) en la costa norte de la Península",
         "nivel": "warn"
       },
       {
         "nombre": "Lluvias",
-        "valor": "SMN: lluvias muy fuertes en Campeche y Yucatán el jueves 10",
+        "valor": "SMN: lluvias fuertes en Campeche y Yucatán",
         "nivel": "warn"
       },
       {
         "nombre": "Viento en Carmen",
-        "valor": "Rachas de hasta 51 km/h el jueves por la noche",
+        "valor": "Del noreste, de 34 a 51 km/h; lluvia con 90% de probabilidad",
         "nivel": "warn"
       },
       {
@@ -36,48 +36,37 @@
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Fed. 180 (tramo San Antonio)",
-      "icono": "180",
-      "color": "#c32c27",
-      "estado": "Un motociclista murió esta madrugada al chocar con un caballo; precaución por animales en la vía (Tribuna)",
-      "nivel": "warn"
-    },
-    {
-      "nombre": "Mérida–Campeche (Umán)",
-      "icono": "180",
-      "color": "#0b2255",
-      "estado": "Tráiler fuera del camino a la altura del puente de Poxilá; sin lesionados (Por Esto!)",
-      "nivel": "warn"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.76",
-      "nota": "FIX de Banxico del miércoles 9 dic: 19.7590 (Es Noticia MX)"
+      "valor": "$19.81",
+      "nota": "Apertura del jueves 10 dic; cierre previo: 19.77 (Infobae)"
     },
     {
       "nombre": "Magna",
-      "valor": "$23.69",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
+      "valor": "$23.71",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 10 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Premium",
-      "valor": "$28.21",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
+      "valor": "$28.25",
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 10 dic (gasolinamexico.com.mx)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 7 dic (gasolinamexico.com.mx)"
+      "nota": "Promedio en el municipio de Campeche, datos de la CRE al 10 dic (gasolinamexico.com.mx)"
     }
   ],
   "agenda": [
     {
       "hora": "Jue 10 dic, 9:00",
       "texto": "Audiencia en el Juzgado Laboral por la huelga del Cobacam; el sindicato propone que ahí se negocie"
+    },
+    {
+      "hora": "Jue 10 dic",
+      "texto": "Continúan en el Congreso las comparecencias de los 13 municipios por sus leyes de ingresos 2027"
     },
     {
       "hora": "Hasta lun 14 dic",
@@ -90,10 +79,6 @@
     {
       "hora": "Hasta vie 11 dic",
       "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
-    },
-    {
-      "hora": "Jue 10 dic",
-      "texto": "Llega el frente frío 11 a la Península con norte y oleaje de 2 a 3 m"
     },
     {
       "hora": "Jue 10 dic",
