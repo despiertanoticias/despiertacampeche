@@ -1,33 +1,33 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "07:14 h",
+  "actualizado": "19:10 h",
   "clima": {
     "ahora": "",
-    "max": 30,
-    "min": 24,
-    "texto": "Jueves con lluvia ligera al inicio del día en San Francisco de Campeche, máxima de 30 °C y mínima de 24 °C (Panorama). El SMN prevé lluvias fuertes en Campeche y Yucatán por el frente frío 11, con evento de norte y oleaje desde la tarde. En Ciudad del Carmen, máxima de 28 °C, mínima de 24 °C y 90% de probabilidad de lluvia (Meteored). El viernes la capital baja a 28 °C de máxima y 22 °C de mínima.",
+    "max": 28,
+    "min": 22,
+    "texto": "El frente frío 11 entró a la Península esta tarde. En San Francisco de Campeche, Meteored prevé máxima de 28 °C, mínima de 22 °C y 90% de probabilidad de lluvia; el viernes repite 28 °C y 22 °C con menos lluvia. El SMN pronostica lluvias fuertes a puntuales muy fuertes en el sur del estado, norte de 30 a 40 km/h con rachas de más de 55 en la costa y oleaje de 2 a 3 metros. En Ciudad del Carmen, máxima de 28 °C y mínima de 24 °C.",
     "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Frente frío 11",
-        "valor": "Norte de 40 a 50 km/h con rachas de 60 a 70 en la costa, desde la tarde (Diario de Yucatán)",
+        "valor": "Norte de 30 a 40 km/h con rachas de más de 55 km/h en la costa (SMN vía Diario de Yucatán)",
         "nivel": "warn"
       },
       {
         "nombre": "Oleaje",
-        "valor": "De 8 a 12 pies (2.4 a 3.7 m) en la costa norte de la Península",
+        "valor": "De 2 a 3 metros en las costas de Campeche y Yucatán",
         "nivel": "warn"
       },
       {
         "nombre": "Lluvias",
-        "valor": "SMN: lluvias fuertes en Campeche y Yucatán",
+        "valor": "Fuertes a puntuales muy fuertes en el sur de Campeche; chubascos en centro y norte",
         "nivel": "warn"
       },
       {
-        "nombre": "Viento en Carmen",
-        "valor": "Del noreste, de 34 a 51 km/h; lluvia con 90% de probabilidad",
-        "nivel": "warn"
+        "nombre": "Navegación",
+        "valor": "Cerrada a embarcaciones menores en Ciudad del Carmen y otros puertos desde las 8:00 del jueves (Capitanía de Puerto)",
+        "nivel": "bad"
       },
       {
         "nombre": "Malecón",
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.81",
-      "nota": "Apertura del jueves 10 dic; cierre previo: 19.77 (Infobae)"
+      "valor": "$19.98",
+      "nota": "Cierre del jueves 10 dic, +1.09% frente a 19.77 (Infobae, Dow Jones)"
     },
     {
       "nombre": "Magna",
@@ -61,12 +61,8 @@
   ],
   "agenda": [
     {
-      "hora": "Jue 10 dic, 9:00",
-      "texto": "Audiencia en el Juzgado Laboral por la huelga del Cobacam; el sindicato propone que ahí se negocie"
-    },
-    {
-      "hora": "Jue 10 dic",
-      "texto": "Continúan en el Congreso las comparecencias de los 13 municipios por sus leyes de ingresos 2027"
+      "hora": "Jue 10 dic, 20:00",
+      "texto": "Final del Apertura 2026, ida: Cruz Azul vs. Chivas; la vuelta es el domingo 13 en el Akron"
     },
     {
       "hora": "Hasta lun 14 dic",
@@ -79,14 +75,6 @@
     {
       "hora": "Hasta vie 11 dic",
       "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
-    },
-    {
-      "hora": "Jue 10 dic",
-      "texto": "Jornada de esterilización de perros y gatos de la Alcaldía de Campeche en Hampolol; el 11 en San Francisco Kobén y el 15 y 16 en Alfredo V. Bonfil"
-    },
-    {
-      "hora": "Jue 10 y dom 13 dic",
-      "texto": "Final del Apertura 2026: Cruz Azul vs. Chivas (ida el jueves a las 20:00 en el Estadio Banorte, vuelta en el Akron)"
     },
     {
       "hora": "Vie 11 dic, 21:00",
