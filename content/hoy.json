@@ -1,33 +1,33 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:10 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "07:40 h",
   "clima": {
     "ahora": "",
     "max": 28,
     "min": 22,
-    "texto": "El frente frío 11 entró a la Península esta tarde. En San Francisco de Campeche, Meteored prevé máxima de 28 °C, mínima de 22 °C y 90% de probabilidad de lluvia; el viernes repite 28 °C y 22 °C con menos lluvia. El SMN pronostica lluvias fuertes a puntuales muy fuertes en el sur del estado, norte de 30 a 40 km/h con rachas de más de 55 en la costa y oleaje de 2 a 3 metros. En Ciudad del Carmen, máxima de 28 °C y mínima de 24 °C.",
+    "texto": "El frente frío 11 cruzó la Península durante la madrugada con lluvias muy fuertes y hoy se aleja hacia el Caribe. En San Francisco de Campeche, Meteored prevé máxima de 28 °C, mínima de 22 °C, cielo nublado con ratos de sol y viento del noreste de 20 a 38 km/h; el sábado sube a 31 °C. El SMN mantiene lluvias fuertes (25 a 50 mm) en el suroeste del estado. Para Ciudad del Carmen se conserva el último dato disponible.",
     "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Frente frío 11",
-        "valor": "Norte de 30 a 40 km/h con rachas de más de 55 km/h en la costa (SMN vía Diario de Yucatán)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Oleaje",
-        "valor": "De 2 a 3 metros en las costas de Campeche y Yucatán",
-        "nivel": "warn"
+        "valor": "Se desplaza al Caribe y deja de afectar al país al final del día (SMN vía Infobae)",
+        "nivel": "ok"
       },
       {
         "nombre": "Lluvias",
-        "valor": "Fuertes a puntuales muy fuertes en el sur de Campeche; chubascos en centro y norte",
+        "valor": "Fuertes, de 25 a 50 mm, en el suroeste de Campeche",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento",
+        "valor": "Del noreste, de 20 a 38 km/h en la capital (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Navegación",
-        "valor": "Cerrada a embarcaciones menores en Ciudad del Carmen y otros puertos desde las 8:00 del jueves (Capitanía de Puerto)",
-        "nivel": "bad"
+        "valor": "Cerrada a embarcaciones menores en Ciudad del Carmen desde el jueves; consulta a Capitanía de Puerto antes de salir",
+        "nivel": "warn"
       },
       {
         "nombre": "Malecón",
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.98",
-      "nota": "Cierre del jueves 10 dic, +1.09% frente a 19.77 (Infobae, Dow Jones)"
+      "valor": "$20.01",
+      "nota": "Cierre del jueves 10 dic (20.0148), -1.22% para el peso; peor nivel desde abril de 2025 (La Jornada, Banxico)"
     },
     {
       "nombre": "Magna",
@@ -61,12 +61,12 @@
   ],
   "agenda": [
     {
-      "hora": "Jue 10 dic, 20:00",
-      "texto": "Final del Apertura 2026, ida: Cruz Azul vs. Chivas; la vuelta es el domingo 13 en el Akron"
+      "hora": "Vie 11 dic",
+      "texto": "Desfile navideño de Ciudad del Carmen, reprogramado por el mal tiempo"
     },
     {
-      "hora": "Hasta lun 14 dic",
-      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro por apellido: jue M–O, vie P–R, lun 14 S–Z"
+      "hora": "Vie 11 dic",
+      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro: apellidos P–R (lun 14: S–Z)"
     },
     {
       "hora": "Hasta vie 11 dic",
@@ -87,6 +87,10 @@
     {
       "hora": "Sáb 12 y dom 13 dic",
       "texto": "MTB Xpujil Calakmul"
+    },
+    {
+      "hora": "Dom 13 dic",
+      "texto": "Final del Apertura 2026, vuelta: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1)"
     },
     {
       "hora": "Sáb 12 y dom 13 dic",
