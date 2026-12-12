@@ -1,33 +1,28 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
     "ahora": "",
-    "max": 28,
+    "max": 31,
     "min": 22,
-    "texto": "El frente frío 11, «Espita», mantiene lluvias en el suroeste del estado y puertos cerrados. En San Francisco de Campeche, Meteored prevé máxima de 28 °C y mínima de 22 °C, cielo parcialmente nublado y viento del noreste de 19 a 36 km/h; el sábado sube a 30 °C con mínima de 21 °C y viento del sureste. Para Ciudad del Carmen se conserva el último dato disponible.",
+    "texto": "Sábado caluroso en San Francisco de Campeche: máxima de 31 °C, mínima de 22 °C y nubes dispersas, sin lluvias importantes previstas (Panorama). El SMN, citado por Uno TV, espera chubascos aislados de 5 a 25 mm en Campeche y Yucatán, máximas de 30 a 35 °C y rachas de hasta 60 km/h. Para Ciudad del Carmen se conserva el último dato disponible.",
     "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
-        "nombre": "Frente frío 11 «Espita»",
-        "valor": "Temperaturas se recuperan poco a poco el sábado, con lluvias ligeras aisladas (Tribuna Campeche)",
-        "nivel": "ok"
+        "nombre": "Frente frío 12",
+        "valor": "Llega a la frontera norte esta noche; el domingo traerá lluvias al sureste (SMN vía Uno TV)",
+        "nivel": "warn"
       },
       {
         "nombre": "Lluvias",
-        "valor": "Muy fuertes, de 50 a 75 mm, en el suroeste de Campeche; moderadas a fuertes en el sur",
-        "nivel": "warn"
+        "valor": "Chubascos de 5 a 25 mm en Campeche y Yucatán",
+        "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "Del noreste con rachas de hasta 50 km/h; sábado del sureste, de 20 a 36 km/h en la capital",
+        "valor": "De 20 a 30 km/h con rachas de 40 a 60 km/h",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Puertos",
-        "valor": "Cerrados Isla del Carmen y Seybaplaya, y las terminales petroleras de Cayo Arcas y Yuum Kak Naab; consulta a la API antes de salir",
-        "nivel": "bad"
       },
       {
         "nombre": "Malecón",
@@ -61,24 +56,8 @@
   ],
   "agenda": [
     {
-      "hora": "Vie 11 dic",
-      "texto": "Desfile navideño de Ciudad del Carmen, reprogramado por el mal tiempo"
-    },
-    {
-      "hora": "Vie 11 dic",
-      "texto": "Pago de becas Benito Juárez, Gertrudis Bocanegra y Jóvenes Escribiendo el Futuro: apellidos P–R (lun 14: S–Z)"
-    },
-    {
-      "hora": "Hasta vie 11 dic",
-      "texto": "Unidad médica móvil de Pemex en el parque central de Sabancuy: consultas y medicamentos gratuitos"
-    },
-    {
-      "hora": "Hasta vie 11 dic",
-      "texto": "IEEC recibe intenciones de candidatura independiente para diputaciones, ayuntamientos y juntas municipales"
-    },
-    {
-      "hora": "Vie 11 dic, 21:00",
-      "texto": "Serenata a la Virgen de Guadalupe en su Santuario; misa solemne a las 23:00 y Mañanitas a medianoche"
+      "hora": "Sáb 12 dic",
+      "texto": "Día de la Virgen de Guadalupe: peregrinos llegan al Santuario del barrio de Guadalupe"
     },
     {
       "hora": "Sáb 12 dic, 17:00",
@@ -91,6 +70,10 @@
     {
       "hora": "Dom 13 dic, 20:07",
       "texto": "Final del Apertura 2026, vuelta: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1); también por Grupo Fórmula"
+    },
+    {
+      "hora": "Lun 14 y mar 15 dic",
+      "texto": "Cumbre de líderes del G20 en Miami; Sheinbaum viaja el domingo"
     },
     {
       "hora": "Sáb 12 y dom 13 dic",
