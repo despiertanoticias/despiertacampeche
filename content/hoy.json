@@ -1,33 +1,33 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "07:40 h",
+  "actualizado": "18:59 h",
   "clima": {
     "ahora": "",
     "max": 28,
     "min": 22,
-    "texto": "El frente frío 11 cruzó la Península durante la madrugada con lluvias muy fuertes y hoy se aleja hacia el Caribe. En San Francisco de Campeche, Meteored prevé máxima de 28 °C, mínima de 22 °C, cielo nublado con ratos de sol y viento del noreste de 20 a 38 km/h; el sábado sube a 31 °C. El SMN mantiene lluvias fuertes (25 a 50 mm) en el suroeste del estado. Para Ciudad del Carmen se conserva el último dato disponible.",
+    "texto": "El frente frío 11, «Espita», mantiene lluvias en el suroeste del estado y puertos cerrados. En San Francisco de Campeche, Meteored prevé máxima de 28 °C y mínima de 22 °C, cielo parcialmente nublado y viento del noreste de 19 a 36 km/h; el sábado sube a 30 °C con mínima de 21 °C y viento del sureste. Para Ciudad del Carmen se conserva el último dato disponible.",
     "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
-        "nombre": "Frente frío 11",
-        "valor": "Se desplaza al Caribe y deja de afectar al país al final del día (SMN vía Infobae)",
+        "nombre": "Frente frío 11 «Espita»",
+        "valor": "Temperaturas se recuperan poco a poco el sábado, con lluvias ligeras aisladas (Tribuna Campeche)",
         "nivel": "ok"
       },
       {
         "nombre": "Lluvias",
-        "valor": "Fuertes, de 25 a 50 mm, en el suroeste de Campeche",
+        "valor": "Muy fuertes, de 50 a 75 mm, en el suroeste de Campeche; moderadas a fuertes en el sur",
         "nivel": "warn"
       },
       {
         "nombre": "Viento",
-        "valor": "Del noreste, de 20 a 38 km/h en la capital (Meteored)",
+        "valor": "Del noreste con rachas de hasta 50 km/h; sábado del sureste, de 20 a 36 km/h en la capital",
         "nivel": "warn"
       },
       {
-        "nombre": "Navegación",
-        "valor": "Cerrada a embarcaciones menores en Ciudad del Carmen desde el jueves; consulta a Capitanía de Puerto antes de salir",
-        "nivel": "warn"
+        "nombre": "Puertos",
+        "valor": "Cerrados Isla del Carmen y Seybaplaya, y las terminales petroleras de Cayo Arcas y Yuum Kak Naab; consulta a la API antes de salir",
+        "nivel": "bad"
       },
       {
         "nombre": "Malecón",
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.01",
-      "nota": "Cierre del jueves 10 dic (20.0148), -1.22% para el peso; peor nivel desde abril de 2025 (La Jornada, Banxico)"
+      "valor": "$19.86",
+      "nota": "Cierre del viernes 11 dic (19.8611), +0.77% para el peso; FIX de Banxico 19.9222 (Heraldo Binario)"
     },
     {
       "nombre": "Magna",
@@ -89,8 +89,8 @@
       "texto": "MTB Xpujil Calakmul"
     },
     {
-      "hora": "Dom 13 dic",
-      "texto": "Final del Apertura 2026, vuelta: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1)"
+      "hora": "Dom 13 dic, 20:07",
+      "texto": "Final del Apertura 2026, vuelta: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1); también por Grupo Fórmula"
     },
     {
       "hora": "Sáb 12 y dom 13 dic",
