@@ -1,0 +1,18 @@
+{
+  "titulo": "Viena presenta Apollo, una inteligencia artificial para descifrar papiros en griego antiguo",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T19:00",
+  "resumen": "El Museo del Papiro de Viena, con la Academia Austríaca de Ciencias y las empresas SAIL Reply y Mistral, desarrolló Apollo, una herramienta de acceso libre que propone cómo completar fragmentos incompletos; se entrenó con unos 600 millones de palabras y acierta alrededor de 80% de las veces. El museo guarda unos 180 mil papiros y solo ha descifrado cerca de 10%; la investigadora Anna Dolganov calcula que con la IA podrían terminar en 10 a 15 años.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae / EFE",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/12/desarrollan-en-viena-una-ia-para-descifrar-papiros-escritos-en-griego-antiguo/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
