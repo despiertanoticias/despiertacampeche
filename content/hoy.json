@@ -1,13 +1,13 @@
 {
-  "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "19:20 h",
+  "fecha": "Domingo 13 de diciembre de 2026",
+  "actualizado": "07:30 h",
   "clima": {
     "ahora": "",
-    "max": 31,
-    "min": 22,
-    "texto": "Sábado caluroso en San Francisco de Campeche: máxima de 31 °C, mínima de 22 °C y nubes dispersas (Panorama). El frente frío 12 llega esta noche a la frontera norte y el lunes 14 traería lluvias fuertes y rachas de 60 a 80 km/h a Campeche, Yucatán y Quintana Roo (El Mañana). Para Ciudad del Carmen se conserva el último dato disponible.",
-    "carmen_max": 28,
-    "carmen_min": 24,
+    "max": 33,
+    "min": 24,
+    "texto": "Domingo caluroso y sin lluvias en San Francisco de Campeche: máxima de 33 °C, mínima de 24 °C y cielo mayormente despejado (Panorama). En Ciudad del Carmen, máxima de 30 °C, mínima de 25 °C y viento del sureste de 29 a 41 km/h (Meteored). El frente frío 12 traería lluvias fuertes y rachas a la península a partir del lunes 14.",
+    "carmen_max": 30,
+    "carmen_min": 25,
     "filas": [
       {
         "nombre": "Frente frío 12",
@@ -15,13 +15,13 @@
         "nivel": "warn"
       },
       {
-        "nombre": "Lluvias",
-        "valor": "Chubascos de 5 a 25 mm en Campeche y Yucatán",
+        "nombre": "Lluvia hoy",
+        "valor": "Sin lluvias previstas en la capital (0% por hora, Meteored)",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "De 20 a 30 km/h con rachas de 40 a 60 km/h",
+        "valor": "Sureste de 19 a 34 km/h en Campeche y de 29 a 41 km/h en Carmen",
         "nivel": "warn"
       },
       {
@@ -56,7 +56,7 @@
   ],
   "agenda": [
     {
-      "hora": "Sáb 12 y dom 13 dic",
+      "hora": "Hoy dom 13 dic",
       "texto": "MTB Xpujil Calakmul"
     },
     {
@@ -64,15 +64,15 @@
       "texto": "Renovación de tarjetas Ko'ox en el Instituto Campechano y la oficina de ARTEC (Las Flores)"
     },
     {
-      "hora": "Dom 13 dic, 20:07",
-      "texto": "Final del Apertura 2026, vuelta: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1); también por Grupo Fórmula"
+      "hora": "Hoy dom 13 dic, 20:07",
+      "texto": "Final de vuelta del Apertura 2026: Chivas vs. Cruz Azul en el estadio Akron (ida: Cruz Azul 2-1)"
     },
     {
       "hora": "Lun 14 y mar 15 dic",
       "texto": "Cumbre de líderes del G20 en Miami; Sheinbaum viaja el domingo"
     },
     {
-      "hora": "Sáb 12 y dom 13 dic",
+      "hora": "Hoy dom 13 dic",
       "texto": "Entrega de cartillas del Servicio Militar en el Palacio Municipal de Hopelchén (también 19, 20, 26 y 27)"
     },
     {

@@ -1,0 +1,22 @@
+{
+  "titulo": "OpenAI lanza GPT-6.3 Astra, que procesa audio y video de forma nativa y puede trabajar solo por más de 24 horas",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-13T07:07",
+  "resumen": "OpenAI presentó GPT-6.3 Astra, su nuevo modelo principal, unas tres semanas después de la versión 6.2. Procesa audio y video directamente, ofrece un modo «Persistent» para trabajar de forma autónoma durante horas en Codex y la API, y es 25% más rápido en los modos estándar y rápido. Se despliega en ChatGPT Plus, Pro, Business, Edu y Enterprise; en la API cuesta 8 dólares por millón de tokens de entrada y 40 por millón de salida.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "VentureBeat",
+      "enlace": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "medio": "OpenAI",
+      "enlace": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
