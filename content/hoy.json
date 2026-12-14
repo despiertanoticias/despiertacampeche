@@ -1,27 +1,27 @@
 {
   "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "07:30 h",
+  "actualizado": "19:10 h",
   "clima": {
     "ahora": "",
     "max": 33,
-    "min": 24,
-    "texto": "Domingo caluroso y sin lluvias en San Francisco de Campeche: máxima de 33 °C, mínima de 24 °C y cielo mayormente despejado (Panorama). En Ciudad del Carmen, máxima de 30 °C, mínima de 25 °C y viento del sureste de 29 a 41 km/h (Meteored). El frente frío 12 traería lluvias fuertes y rachas a la península a partir del lunes 14.",
+    "min": 23,
+    "texto": "Domingo caluroso y sin lluvias en San Francisco de Campeche: máxima de 33 °C y mínima de 23 °C, con 31 °C a media mañana (Meteored). Para el lunes 14 se esperan 32 °C de máxima y 24 °C de mínima; la mayor probabilidad de lluvia, de 90%, llegaría el martes 15. En Ciudad del Carmen, máxima de 30 °C y mínima de 25 °C hoy, y 29/25 °C el lunes.",
     "carmen_max": 30,
     "carmen_min": 25,
     "filas": [
       {
         "nombre": "Frente frío 12",
-        "valor": "Lunes 14: lluvias fuertes en la península y rachas de 60 a 80 km/h (El Mañana)",
+        "valor": "Meteored prevé la lluvia más fuerte el martes 15 (90% de probabilidad) en la capital",
         "nivel": "warn"
       },
       {
-        "nombre": "Lluvia hoy",
-        "valor": "Sin lluvias previstas en la capital (0% por hora, Meteored)",
+        "nombre": "Lluvia hoy y lunes",
+        "valor": "Sin lluvias previstas en la capital ni en Carmen (Meteored)",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "Sureste de 19 a 34 km/h en Campeche y de 29 a 41 km/h en Carmen",
+        "valor": "Sureste de 23 a 43 km/h hoy en Campeche y de 29 a 41 km/h en Carmen",
         "nivel": "warn"
       },
       {
@@ -56,8 +56,8 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy dom 13 dic",
-      "texto": "MTB Xpujil Calakmul"
+      "hora": "Lun 14 dic, 7:00",
+      "texto": "Reabren los 38 planteles del Cobacam tras 21 días de huelga; regreso a clases"
     },
     {
       "hora": "Hasta vie 19 dic, 9:00 a 15:00",
@@ -69,15 +69,15 @@
     },
     {
       "hora": "Lun 14 y mar 15 dic",
-      "texto": "Cumbre de líderes del G20 en Miami; Sheinbaum viaja el domingo"
-    },
-    {
-      "hora": "Hoy dom 13 dic",
-      "texto": "Entrega de cartillas del Servicio Militar en el Palacio Municipal de Hopelchén (también 19, 20, 26 y 27)"
+      "texto": "Cumbre de líderes del G20 en Miami; Sheinbaum regresa el martes 15"
     },
     {
       "hora": "Lun 14 al vie 18 dic",
       "texto": "Unidad médica móvil de Pemex en la cancha techada de Isla Aguada: consultas y medicamentos gratuitos"
+    },
+    {
+      "hora": "Jue 17 dic",
+      "texto": "Decisión de política monetaria de Banxico"
     },
     {
       "hora": "Mié 16 dic",

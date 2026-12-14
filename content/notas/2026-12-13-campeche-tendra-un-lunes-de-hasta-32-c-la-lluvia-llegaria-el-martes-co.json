@@ -1,0 +1,22 @@
+{
+  "titulo": "Campeche tendrá un lunes de hasta 32 °C; la lluvia llegaría el martes, con 90% de probabilidad",
+  "seccion": "campeche",
+  "fecha": "2026-12-13T18:50",
+  "resumen": "Meteored prevé para San Francisco de Campeche una máxima de 32 °C y mínima de 24 °C el lunes 14, con viento del sureste de 19 a 37 km/h, y ubica la mayor probabilidad de lluvia, de 90%, el martes 15. En Ciudad del Carmen se esperan 29 °C de máxima y 25 °C de mínima el lunes, sin lluvia en el pronóstico por horas. Este domingo la capital registró 31 °C a media mañana.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Meteored (Campeche)",
+      "enlace": "https://www.meteored.mx/clima_Campeche-America+Norte-Mexico-Campeche-MMCP-1-22289.html"
+    },
+    {
+      "medio": "Meteored (Ciudad del Carmen)",
+      "enlace": "https://www.meteored.mx/clima_Ciudad+Del+Carmen-America+Norte-Mexico-Campeche-MMCE-1-22296.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
