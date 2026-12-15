@@ -1,0 +1,22 @@
+{
+  "titulo": "Sismo de magnitud 5.8 en la provincia china de Gansu deja más de 60 muertos y un centenar de heridos",
+  "seccion": "internacional",
+  "fecha": "2026-12-15T07:25",
+  "resumen": "Un sismo de magnitud 5.8 sacudió la madrugada del lunes el condado de Huining, en Gansu, noroeste de China, a 10 km de profundidad. Uno TV reporta al menos 62 muertos y 124 heridos (otros medios cuentan 61), la mayoría en Gansu y dos fallecidos en Ningxia. Xi Jinping ordenó un rescate total; los bomberos desplegaron 921 elementos y el gobierno asignó 140 millones de yuanes para atender a los damnificados en medio de nieve y bajas temperaturas.",
+  "cuerpo": "",
+  "imagen_tema": "zocalo",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/internacional/terremoto-gansu-china-muertos/"
+    },
+    {
+      "medio": "Excélsior",
+      "enlace": "https://www.excelsior.com.mx/internacional/terremoto-china-gansu"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
