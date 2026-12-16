@@ -1,38 +1,28 @@
 {
-  "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "19:30 h",
+  "fecha": "Miércoles 16 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
-    "ahora": "",
-    "max": 26,
-    "min": 22,
-    "texto": "El frente frío 12 «Hopelchén» trajo este martes lluvias y evento de Norte. En San Francisco de Campeche, máxima de 26 °C, mínima de 22 °C, 90% de probabilidad de lluvia y viento del norte de 38 a 65 km/h (Meteored); hubo aguacero con rachas fuertes en la Costera. Protección Civil prevé rachas de más de 60 km/h en la costa y oleaje de 1.5 a 2.5 m. En Ciudad del Carmen, 27/23 °C, lluvia ligera y 25 °C al caer la tarde, con norte de 48 a 67 km/h; el puerto sigue cerrado. El miércoles 16 sigue fresco: 25/20 °C en la capital y 26/22 °C en Carmen.",
-    "carmen_max": 27,
-    "carmen_min": 23,
+    "ahora": 21,
+    "max": 25,
+    "min": 21,
+    "texto": "El frente frío 12 cruzó la península durante la noche y se aleja hacia el Caribe, pero el miércoles sigue fresco y nublado. En San Francisco de Campeche, 21 °C a primera hora, máxima de 25 °C y mínima de 21 °C, 60% de probabilidad de lluvia débil y viento del noreste de 20 a 38 km/h (Meteored). En Ciudad del Carmen, 26/22 °C, 90% de probabilidad de lluvia y norte de 32 a 46 km/h. El SMN aún prevé rachas de 60 a 80 km/h en la península.",
+    "carmen_max": 26,
+    "carmen_min": 22,
     "filas": [
       {
-        "nombre": "Frente frío 12 «Hopelchén»",
-        "valor": "Lluvias fuertes en el suroeste de Campeche, rachas de 60 a 80 km/h y oleaje de 2 a 3 m en la costa (SMN vía Uno TV)",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Puertos",
-        "valor": "Capitanía cerró el Puerto Isla del Carmen desde el lunes a las 20:00; Semar cerró Seybaplaya y el puerto de Campeche por evento de Norte",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Hoy en Carmen",
-        "valor": "90% de probabilidad de lluvia (24 mm) y norte de 48 a 67 km/h (Meteored)",
+        "nombre": "Frente frío 12",
+        "valor": "Se desplaza al Caribe; SMN prevé aún lluvias intensas y rachas de 60 a 80 km/h en Campeche, Yucatán y Quintana Roo (Infobae)",
         "nivel": "warn"
       },
       {
-        "nombre": "Miércoles 16",
-        "valor": "Capital: 25/20 °C, norte de 21 a 35 km/h. Carmen: 26/22 °C, 90% de lluvia y norte de 32 a 46 km/h",
+        "nombre": "Hoy en Carmen",
+        "valor": "90% de probabilidad de lluvia (9.7 mm) y norte de 32 a 46 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Jueves 17",
-        "valor": "Capital: 26/20 °C, parcialmente nublado, viento del noreste de 16 a 30 km/h",
-        "nivel": "ok"
+        "valor": "Capital: 24/21 °C, 80% de lluvia débil, noreste de 19 a 31 km/h. Carmen: 26/24 °C, noreste de 29 a 41 km/h (Meteored)",
+        "nivel": "warn"
       },
       {
         "nombre": "Malecón",
@@ -41,38 +31,38 @@
       }
     ]
   },
-  "carreteras": [
-    {
-      "nombre": "Escárcega-Macuspana, km 64 (Agua Blanca)",
-      "icono": "ESC",
-      "color": "#b42318",
-      "estado": "Accidente con al menos dos muertos; precaución",
-      "nivel": "bad"
-    }
-  ],
+  "carreteras": [],
   "indicadores": [
     {
       "nombre": "Dólar",
       "valor": "$19.89",
-      "nota": "Cierre del martes 15 dic (Dow Jones vía Infobae); +0.43% vs 19.81"
+      "nota": "Apertura del miércoles 16 dic (Dow Jones vía Infobae); cierre previo 19.90"
     },
     {
       "nombre": "Magna",
       "valor": "$23.71",
-      "nota": "Promedio en el municipio de Campeche al 14 dic (gasolinamexico.com.mx); Carmen $24.06"
+      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 14 dic (gasolinamexico.com.mx); Carmen $29.26"
+      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 14 dic (gasolinamexico.com.mx); Carmen $27.00"
+      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
+    {
+      "hora": "Hoy mié 16 dic",
+      "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
+    },
+    {
+      "hora": "Hoy mié 16 dic, 19:00",
+      "texto": "«¡Feliz Navitrouppe!» en el Teatro Toro"
+    },
     {
       "hora": "Hasta vie 19 dic, 9:00-15:00",
       "texto": "Renovación de vigencia de tarjetas Ko´ox en el Instituto Campechano y oficinas de ARTEC"
@@ -82,24 +72,12 @@
       "texto": "Unidad médica móvil de Pemex en la cancha techada de Isla Aguada: consultas y medicamentos gratuitos"
     },
     {
-      "hora": "Hoy mar 15 dic, 20:00",
-      "texto": "«Sonocromía: movimiento que le da color al sonido» en el Teatro Francisco de Paula Toro"
-    },
-    {
-      "hora": "Mié 16 dic",
-      "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
-    },
-    {
-      "hora": "Mié 16 dic, 19:00",
-      "texto": "«¡Feliz Navitrouppe!» en el Teatro Toro"
-    },
-    {
       "hora": "Vie 18 dic, 20:00",
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
     },
     {
-      "hora": "Jue 17 dic",
-      "texto": "Decisión de política monetaria de Banxico"
+      "hora": "Jue 17 dic, 13:00",
+      "texto": "Decisión de política monetaria de Banxico (analistas esperan tasa sin cambio en 6.25%)"
     },
     {
       "hora": "Jue 17 dic, 18:00",
