@@ -1,38 +1,38 @@
 {
   "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "07:25 h",
+  "actualizado": "19:30 h",
   "clima": {
     "ahora": "",
     "max": 26,
     "min": 22,
-    "texto": "El frente frío 12 «Hopelchén» llega este martes con lluvias y evento de Norte. En San Francisco de Campeche se esperan máxima de 26 °C, mínima de 22 °C, 90% de probabilidad de lluvia y viento del norte de 38 a 65 km/h (Meteored). En el suroeste del estado podrían acumularse de 75 a 100 mm, con rachas de hasta 80 km/h y oleaje de hasta 3 m en la costa. En Ciudad del Carmen, 27/23 °C, 90% de lluvia y norte de 44 a 62 km/h. El miércoles 16 sigue fresco: 25/20 °C en la capital.",
+    "texto": "El frente frío 12 «Hopelchén» trajo este martes lluvias y evento de Norte. En San Francisco de Campeche, máxima de 26 °C, mínima de 22 °C, 90% de probabilidad de lluvia y viento del norte de 38 a 65 km/h (Meteored); hubo aguacero con rachas fuertes en la Costera. Protección Civil prevé rachas de más de 60 km/h en la costa y oleaje de 1.5 a 2.5 m. En Ciudad del Carmen, 27/23 °C, lluvia ligera y 25 °C al caer la tarde, con norte de 48 a 67 km/h; el puerto sigue cerrado. El miércoles 16 sigue fresco: 25/20 °C en la capital y 26/22 °C en Carmen.",
     "carmen_max": 27,
     "carmen_min": 23,
     "filas": [
       {
         "nombre": "Frente frío 12 «Hopelchén»",
-        "valor": "Lluvias de 75 a 100 mm en el suroeste de Campeche, rachas de hasta 80 km/h y oleaje de hasta 3 m (Meteored)",
+        "valor": "Lluvias fuertes en el suroeste de Campeche, rachas de 60 a 80 km/h y oleaje de 2 a 3 m en la costa (SMN vía Uno TV)",
         "nivel": "bad"
       },
       {
         "nombre": "Puertos",
-        "valor": "Semar cerró Seybaplaya a la navegación menor y el puerto de Campeche a embarcaciones mayores y menores por evento de Norte",
+        "valor": "Capitanía cerró el Puerto Isla del Carmen desde el lunes a las 20:00; Semar cerró Seybaplaya y el puerto de Campeche por evento de Norte",
         "nivel": "bad"
       },
       {
-        "nombre": "Hoy en la capital",
-        "valor": "90% de probabilidad de lluvia y viento del norte de 38 a 65 km/h (Meteored)",
-        "nivel": "warn"
-      },
-      {
         "nombre": "Hoy en Carmen",
-        "valor": "90% de probabilidad de lluvia y viento del norte de 44 a 62 km/h (Meteored)",
+        "valor": "90% de probabilidad de lluvia (24 mm) y norte de 48 a 67 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Miércoles 16",
-        "valor": "Máxima de 25 °C y mínima de 20 °C en la capital; norte moderado de 21 a 35 km/h",
+        "valor": "Capital: 25/20 °C, norte de 21 a 35 km/h. Carmen: 26/22 °C, 90% de lluvia y norte de 32 a 46 km/h",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Jueves 17",
+        "valor": "Capital: 26/20 °C, parcialmente nublado, viento del noreste de 16 a 30 km/h",
+        "nivel": "ok"
       },
       {
         "nombre": "Malecón",
@@ -41,12 +41,20 @@
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Escárcega-Macuspana, km 64 (Agua Blanca)",
+      "icono": "ESC",
+      "color": "#b42318",
+      "estado": "Accidente con al menos dos muertos; precaución",
+      "nivel": "bad"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.80",
-      "nota": "Apertura del martes 15 dic (Dow Jones vía Infobae); cierre previo 19.81"
+      "valor": "$19.89",
+      "nota": "Cierre del martes 15 dic (Dow Jones vía Infobae); +0.43% vs 19.81"
     },
     {
       "nombre": "Magna",
@@ -66,12 +74,8 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy mar 15 dic",
-      "texto": "Lluvias y norte por el frente frío 12; puertos de Campeche y Seybaplaya cerrados a la navegación"
-    },
-    {
-      "hora": "Hoy mar 15 dic",
-      "texto": "Último día de la cumbre del G20 en Miami (cierra a las 15:00, hora local); Sheinbaum regresa a México"
+      "hora": "Hasta vie 19 dic, 9:00-15:00",
+      "texto": "Renovación de vigencia de tarjetas Ko´ox en el Instituto Campechano y oficinas de ARTEC"
     },
     {
       "hora": "Lun 14 al vie 18 dic",
@@ -88,6 +92,10 @@
     {
       "hora": "Mié 16 dic, 19:00",
       "texto": "«¡Feliz Navitrouppe!» en el Teatro Toro"
+    },
+    {
+      "hora": "Vie 18 dic, 20:00",
+      "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
     },
     {
       "hora": "Jue 17 dic",
