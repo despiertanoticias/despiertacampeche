@@ -1,27 +1,27 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "19:25 h",
   "clima": {
-    "ahora": 21,
-    "max": 25,
+    "ahora": 24,
+    "max": 26,
     "min": 21,
-    "texto": "El frente frío 12 cruzó la península durante la noche y se aleja hacia el Caribe, pero el miércoles sigue fresco y nublado. En San Francisco de Campeche, 21 °C a primera hora, máxima de 25 °C y mínima de 21 °C, 60% de probabilidad de lluvia débil y viento del noreste de 20 a 38 km/h (Meteored). En Ciudad del Carmen, 26/22 °C, 90% de probabilidad de lluvia y norte de 32 a 46 km/h. El SMN aún prevé rachas de 60 a 80 km/h en la península.",
-    "carmen_max": 26,
+    "texto": "Tarde fresca y parcialmente nublada en San Francisco de Campeche: 24 °C a las 18:00, con máxima de 26 °C, mínima de 21 °C y viento del noreste de 22 a 40 km/h (Meteored). En Ciudad del Carmen, 25/22 °C, 90% de probabilidad de lluvia débil y norte de 31 a 45 km/h. Para el jueves se espera lluvia débil en ambas ciudades mientras se acerca el frente frío 13.",
+    "carmen_max": 25,
     "carmen_min": 22,
     "filas": [
       {
-        "nombre": "Frente frío 12",
-        "valor": "Se desplaza al Caribe; SMN prevé aún lluvias intensas y rachas de 60 a 80 km/h en Campeche, Yucatán y Quintana Roo (Infobae)",
-        "nivel": "warn"
+        "nombre": "Navegación a plataformas",
+        "valor": "Capitanía de Puerto mantiene suspendidos los traslados a 19 instalaciones costa afuera; se reanudarían el jueves 17 si mejora el tiempo (Tribuna Campeche)",
+        "nivel": "bad"
       },
       {
-        "nombre": "Hoy en Carmen",
-        "valor": "90% de probabilidad de lluvia (9.7 mm) y norte de 32 a 46 km/h (Meteored)",
+        "nombre": "Frente frío 13",
+        "valor": "Se aproxima al país; podría complicar de nuevo la navegación en la Sonda de Campeche",
         "nivel": "warn"
       },
       {
         "nombre": "Jueves 17",
-        "valor": "Capital: 24/21 °C, 80% de lluvia débil, noreste de 19 a 31 km/h. Carmen: 26/24 °C, noreste de 29 a 41 km/h (Meteored)",
+        "valor": "Capital: 25/21 °C, 80% de lluvia débil, norte de 19 a 33 km/h. Carmen: 25/23 °C, 90% de lluvia débil, noreste de 34 a 46 km/h (Meteored)",
         "nivel": "warn"
       },
       {
@@ -35,8 +35,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.89",
-      "nota": "Apertura del miércoles 16 dic (Dow Jones vía Infobae); cierre previo 19.90"
+      "valor": "$19.99",
+      "nota": "Cierre del miércoles 16 dic, +0.46% (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
@@ -56,12 +56,16 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy mié 16 dic",
+      "hora": "Desde mié 16 dic",
       "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
     },
     {
       "hora": "Hoy mié 16 dic, 19:00",
       "texto": "«¡Feliz Navitrouppe!» en el Teatro Toro"
+    },
+    {
+      "hora": "Hasta vie 18 dic",
+      "texto": "Registro a la Beca Escolar Seduc 2026-2027 (2 mil pesos) en el sitio de la Fundación Pablo García"
     },
     {
       "hora": "Hasta vie 19 dic, 9:00-15:00",
