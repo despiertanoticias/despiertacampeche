@@ -1,28 +1,28 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "19:25 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "07:15 h",
   "clima": {
-    "ahora": 24,
-    "max": 26,
-    "min": 21,
-    "texto": "Tarde fresca y parcialmente nublada en San Francisco de Campeche: 24 °C a las 18:00, con máxima de 26 °C, mínima de 21 °C y viento del noreste de 22 a 40 km/h (Meteored). En Ciudad del Carmen, 25/22 °C, 90% de probabilidad de lluvia débil y norte de 31 a 45 km/h. Para el jueves se espera lluvia débil en ambas ciudades mientras se acerca el frente frío 13.",
+    "ahora": "",
+    "max": 25,
+    "min": 22,
+    "texto": "Jueves nublado y fresco en San Francisco de Campeche, con máxima de 25 °C y mínima de 22 °C. El frente frío 13 deja chubascos con lluvias fuertes de 25 a 50 mm en el este y suroeste del estado y norte de 20 a 30 km/h con rachas de 40 a 60 km/h (SMN vía La Silla Rota). En Ciudad del Carmen, 25/23 °C, 90% de probabilidad de lluvia y viento del noreste de 33 a 46 km/h (Meteored).",
     "carmen_max": 25,
-    "carmen_min": 22,
+    "carmen_min": 23,
     "filas": [
       {
-        "nombre": "Navegación a plataformas",
-        "valor": "Capitanía de Puerto mantiene suspendidos los traslados a 19 instalaciones costa afuera; se reanudarían el jueves 17 si mejora el tiempo (Tribuna Campeche)",
+        "nombre": "Frente frío 13",
+        "valor": "Lluvias fuertes de 25 a 50 mm en el este y suroeste de Campeche; rachas de norte de 40 a 60 km/h que pueden derribar árboles y anuncios",
         "nivel": "bad"
       },
       {
-        "nombre": "Frente frío 13",
-        "valor": "Se aproxima al país; podría complicar de nuevo la navegación en la Sonda de Campeche",
+        "nombre": "Carmen hoy",
+        "valor": "25/23 °C, 90% de lluvia (unos 16 mm) y noreste de 33 a 46 km/h (Meteored)",
         "nivel": "warn"
       },
       {
-        "nombre": "Jueves 17",
-        "valor": "Capital: 25/21 °C, 80% de lluvia débil, norte de 19 a 33 km/h. Carmen: 25/23 °C, 90% de lluvia débil, noreste de 34 a 46 km/h (Meteored)",
-        "nivel": "warn"
+        "nombre": "Viernes 18",
+        "valor": "Capital: 27/21 °C, cielo despejado (Panorama). Carmen: 26/23 °C, 60% de lluvia, noreste de 26 a 38 km/h (Meteored)",
+        "nivel": "ok"
       },
       {
         "nombre": "Malecón",
@@ -35,33 +35,33 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.99",
-      "nota": "Cierre del miércoles 16 dic, +0.46% (Dow Jones vía Infobae)"
+      "valor": "$19.88",
+      "nota": "Apertura del jueves 17 dic, -0.58% frente al cierre de 20.00 (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.71",
-      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 16 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
     {
-      "hora": "Desde mié 16 dic",
-      "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
+      "hora": "Fiestas decembrinas",
+      "texto": "Nacimiento con motivos campechanos en la parroquia de Las Mercedes, Champotón (abierto al público)"
     },
     {
-      "hora": "Hoy mié 16 dic, 19:00",
-      "texto": "«¡Feliz Navitrouppe!» en el Teatro Toro"
+      "hora": "Desde mié 16 dic",
+      "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
     },
     {
       "hora": "Hasta vie 18 dic",
@@ -80,11 +80,11 @@
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
     },
     {
-      "hora": "Jue 17 dic, 13:00",
+      "hora": "Hoy jue 17 dic, 13:00",
       "texto": "Decisión de política monetaria de Banxico (analistas esperan tasa sin cambio en 6.25%)"
     },
     {
-      "hora": "Jue 17 dic, 18:00",
+      "hora": "Hoy jue 17 dic, 18:00",
       "texto": "Festival Navideño Infantil 2026 en el Centro de Cultura Infantil y Juvenil La Chácara"
     },
     {
