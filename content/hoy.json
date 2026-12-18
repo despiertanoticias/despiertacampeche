@@ -1,38 +1,28 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "19:20 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "07:40 h",
   "clima": {
     "ahora": "",
-    "max": 25,
+    "max": 27,
     "min": 22,
-    "texto": "Jueves nublado y fresco en San Francisco de Campeche, con máxima de 25 °C y mínima de 22 °C. El frente frío 13 deja chubascos con lluvias fuertes de 25 a 50 mm en el este y suroeste del estado y norte de 20 a 30 km/h con rachas de 40 a 60 km/h (SMN vía La Silla Rota). En Ciudad del Carmen, 25/23 °C, 90% de probabilidad de lluvia y viento del noreste de 33 a 46 km/h (Meteored).",
-    "carmen_max": 25,
+    "texto": "Viernes con cielo mayormente despejado en San Francisco de Campeche, máxima de 27 °C y mínima de 22 °C (Panorama). El SMN prevé que el frente frío 13, en el oriente del Golfo e interactuando con una vaguada, deje chubascos y norte de fuerte a muy fuerte en la Península; el sábado pasará al Caribe (N+). En Ciudad del Carmen, 26/23 °C, 70% de probabilidad de lluvia y viento del noreste de 26 a 38 km/h (Meteored).",
+    "carmen_max": 26,
     "carmen_min": 23,
     "filas": [
       {
         "nombre": "Frente frío 13",
-        "valor": "Lluvias fuertes de 25 a 50 mm en el este y suroeste de Campeche; rachas de norte de 40 a 60 km/h que pueden derribar árboles y anuncios",
-        "nivel": "bad"
+        "valor": "Chubascos y viento del norte de fuerte a muy fuerte en la Península de Yucatán; el sábado se desplaza al Caribe occidental (SMN vía N+)",
+        "nivel": "warn"
       },
       {
         "nombre": "Puerto de Carmen",
-        "valor": "Cerrado desde las 12:00 a embarcaciones menores de 500 UAB y terminales de Cayo Arcas y Yuum K'ak' Náab; noreste de 46 km/h con rachas de 50 km/h y olas de 5 a 7 pies (Capitanía de Puerto)",
+        "valor": "Sin reporte de reapertura: cerrado desde las 12:00 del jueves a embarcaciones menores de 500 UAB y terminales de Cayo Arcas y Yuum K'ak' Náab (Capitanía de Puerto)",
         "nivel": "bad"
       },
       {
-        "nombre": "Agua en la capital",
-        "valor": "Sin servicio en 11 colonias por fuga en el cárcamo de Prosercam (San Caralampio, Emiliano Zapata, Sotavento, Buenos Aires, entre otras); SMAPAC no dio hora de restablecimiento",
-        "nivel": "warn"
-      },
-      {
         "nombre": "Carmen hoy",
-        "valor": "25/23 °C, 90% de lluvia (unos 16 mm) y noreste de 33 a 46 km/h (Meteored)",
+        "valor": "26/23 °C, 70% de lluvia y noreste de 26 a 38 km/h (Meteored)",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Viernes 18",
-        "valor": "Capital: 27/21 °C, cielo despejado (Panorama). Carmen: 26/23 °C, 60% de lluvia, noreste de 26 a 38 km/h (Meteored)",
-        "nivel": "ok"
       },
       {
         "nombre": "Malecón",
@@ -45,30 +35,26 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.93",
-      "nota": "Cierre del jueves 17 dic, -0.33% frente al día anterior (Dow Jones vía Infobae)"
+      "valor": "$19.92",
+      "nota": "Apertura del viernes 18 dic, -0.06% frente al cierre de 19.93 (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.71",
-      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 18 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 18 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 17 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 18 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy jue 17 dic",
-      "texto": "Última libranza programada de la CFE en la subestación Atasta: cortes en diez colonias de Carmen (Guadalupe, Centro, Manigua, Limonar, entre otras)"
-    },
     {
       "hora": "Fiestas decembrinas",
       "texto": "Nacimiento con motivos campechanos en la parroquia de Las Mercedes, Champotón (abierto al público)"
@@ -78,7 +64,7 @@
       "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
     },
     {
-      "hora": "Hasta vie 18 dic",
+      "hora": "Hoy vie 18 dic (último día)",
       "texto": "Registro a la Beca Escolar Seduc 2026-2027 (2 mil pesos) en el sitio de la Fundación Pablo García"
     },
     {
@@ -86,19 +72,19 @@
       "texto": "Renovación de vigencia de tarjetas Ko´ox en el Instituto Campechano y oficinas de ARTEC"
     },
     {
-      "hora": "Lun 14 al vie 18 dic",
+      "hora": "Hasta hoy vie 18 dic",
       "texto": "Unidad médica móvil de Pemex en la cancha techada de Isla Aguada: consultas y medicamentos gratuitos"
     },
     {
-      "hora": "Vie 18 dic, 20:00",
+      "hora": "Hoy vie 18 dic, 20:00",
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
     },
     {
-      "hora": "Vie 18 dic",
+      "hora": "Hoy vie 18 dic",
       "texto": "Último día de clases en educación básica; regreso el jueves 7 de enero (SEP)"
     },
     {
-      "hora": "Vie 18 dic, 20:00",
+      "hora": "Hoy vie 18 dic, 20:00",
       "texto": "Di Blasio, «El Piano de América», en el Circo Teatro Renacimiento"
     },
     {
@@ -114,8 +100,16 @@
       "texto": "Magno Concierto de Navidad con Fernando de la Mora y la Orquesta Sinfónica de Campeche en el atrio de la Catedral"
     },
     {
+      "hora": "Dom 20 al mar 22 dic",
+      "texto": "Copa Tigres Navideña 2026 en el Club Corsarios de Imí: unos 70 equipos Sub-13, Sub-15 y Sub-18"
+    },
+    {
       "hora": "Hasta 26 dic",
       "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras"
+    },
+    {
+      "hora": "Hasta 24 dic, 8:00-22:30",
+      "texto": "Tianguis navideño del Ranchito Malibrán en Ciudad del Carmen (Periférica Norte esq. calle 35)"
     },
     {
       "hora": "Hasta 6 jun 2027",
