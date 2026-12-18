@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "07:15 h",
+  "actualizado": "19:20 h",
   "clima": {
     "ahora": "",
     "max": 25,
@@ -13,6 +13,16 @@
         "nombre": "Frente frío 13",
         "valor": "Lluvias fuertes de 25 a 50 mm en el este y suroeste de Campeche; rachas de norte de 40 a 60 km/h que pueden derribar árboles y anuncios",
         "nivel": "bad"
+      },
+      {
+        "nombre": "Puerto de Carmen",
+        "valor": "Cerrado desde las 12:00 a embarcaciones menores de 500 UAB y terminales de Cayo Arcas y Yuum K'ak' Náab; noreste de 46 km/h con rachas de 50 km/h y olas de 5 a 7 pies (Capitanía de Puerto)",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Agua en la capital",
+        "valor": "Sin servicio en 11 colonias por fuga en el cárcamo de Prosercam (San Caralampio, Emiliano Zapata, Sotavento, Buenos Aires, entre otras); SMAPAC no dio hora de restablecimiento",
+        "nivel": "warn"
       },
       {
         "nombre": "Carmen hoy",
@@ -35,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.88",
-      "nota": "Apertura del jueves 17 dic, -0.58% frente al cierre de 20.00 (Dow Jones vía Infobae)"
+      "valor": "$19.93",
+      "nota": "Cierre del jueves 17 dic, -0.33% frente al día anterior (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
@@ -55,6 +65,10 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Hoy jue 17 dic",
+      "texto": "Última libranza programada de la CFE en la subestación Atasta: cortes en diez colonias de Carmen (Guadalupe, Centro, Manigua, Limonar, entre otras)"
+    },
     {
       "hora": "Fiestas decembrinas",
       "texto": "Nacimiento con motivos campechanos en la parroquia de Las Mercedes, Champotón (abierto al público)"
@@ -78,14 +92,6 @@
     {
       "hora": "Vie 18 dic, 20:00",
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
-    },
-    {
-      "hora": "Hoy jue 17 dic, 13:00",
-      "texto": "Decisión de política monetaria de Banxico (analistas esperan tasa sin cambio en 6.25%)"
-    },
-    {
-      "hora": "Hoy jue 17 dic, 18:00",
-      "texto": "Festival Navideño Infantil 2026 en el Centro de Cultura Infantil y Juvenil La Chácara"
     },
     {
       "hora": "Vie 18 dic",
@@ -118,6 +124,14 @@
     {
       "hora": "1 ene 2027",
       "texto": "Entran en vigor el salario mínimo de 348.12 pesos diarios y la jornada de 46 horas semanales"
+    },
+    {
+      "hora": "2 al 9 feb 2027",
+      "texto": "Carnaval de Hopelchén; ya se presentaron sus reyes"
+    },
+    {
+      "hora": "Enero 2027",
+      "texto": "Inician los pagos a los 1,031 nuevos pensionados del Bienestar de Campeche, Seybaplaya y Tenabo"
     }
   ]
 }
