@@ -1,33 +1,33 @@
 {
-  "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "19:15 h",
+  "fecha": "Sábado 19 de diciembre de 2026",
+  "actualizado": "07:45 h",
   "clima": {
-    "ahora": "",
+    "ahora": 22,
     "max": 27,
     "min": 22,
-    "texto": "Viernes con máxima de 27 °C y mínima de 22 °C en San Francisco de Campeche (Panorama). Meteorología Yucatán prevé lluvias ligeras en el sur y oriente del estado y un descenso de temperatura esta noche y la madrugada del sábado, con mínimas de 15 a 22 °C en Campeche y viento del noreste de 10 a 40 km/h. En Ciudad del Carmen, 26/23 °C y 70% de probabilidad de lluvia (Meteored).",
-    "carmen_max": 26,
-    "carmen_min": 23,
+    "texto": "Sábado con máxima de 27 °C y mínima de 22 °C en San Francisco de Campeche, nubes dispersas y baja probabilidad de lluvia (Panorama); a las 6:00 se registraban 22 °C con viento del noreste de 18 a 31 km/h (Meteored). En Ciudad del Carmen, 27/24 °C, 80% de probabilidad de lluvia ligera y noreste de 30 a 41 km/h (Meteored).",
+    "carmen_max": 27,
+    "carmen_min": 24,
     "filas": [
       {
-        "nombre": "Noche fresca",
-        "valor": "Mínimas de 15 a 22 °C esta noche y el sábado; abrígate y maneja con precaución por pavimento mojado (Meteorología Yucatán vía Tribuna)",
+        "nombre": "Mañana fresca",
+        "valor": "Mínimas de 15 a 22 °C en el estado esta madrugada; abrígate y maneja con precaución por pavimento mojado (Meteorología Yucatán vía Tribuna)",
         "nivel": "warn"
       },
       {
-        "nombre": "Frente frío 13",
-        "valor": "Chubascos y viento del norte de fuerte a muy fuerte en la Península de Yucatán; el sábado se desplaza al Caribe occidental (SMN vía N+)",
+        "nombre": "Carmen hoy",
+        "valor": "27/24 °C, 80% de lluvia (unos 7 mm) y noreste de 30 a 41 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Puerto de Carmen",
-        "valor": "Sin reporte de reapertura: cerrado desde las 12:00 del jueves a embarcaciones menores de 500 UAB y terminales de Cayo Arcas y Yuum K'ak' Náab (Capitanía de Puerto)",
+        "valor": "Sin reporte de reapertura tras el cierre del jueves a embarcaciones menores de 500 UAB y terminales de Cayo Arcas y Yuum K'ak' Náab (Capitanía de Puerto)",
         "nivel": "bad"
       },
       {
-        "nombre": "Carmen hoy",
-        "valor": "26/23 °C, 70% de lluvia y noreste de 26 a 38 km/h (Meteored)",
-        "nivel": "warn"
+        "nombre": "Playas de Carmen",
+        "valor": "Operación Salvavidas Invierno de la Marina hasta el 6 de enero; respeta las banderas. Emergencias: 938 381 4777",
+        "nivel": "ok"
       },
       {
         "nombre": "Malecón",
@@ -41,7 +41,7 @@
     {
       "nombre": "Dólar",
       "valor": "$20.14",
-      "nota": "Cierre del viernes 18 dic: 20.1365, peor cierre del año para el peso; máximo de 20.1579 en el día (Banxico vía El Mañana)"
+      "nota": "Cierre del viernes 18 dic: 20.1365, peor cierre del año para el peso; sin operaciones en fin de semana (Banxico vía El Mañana)"
     },
     {
       "nombre": "Magna",
@@ -61,6 +61,10 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy sáb 19 dic, 16:00",
+      "texto": "Marcha de madres buscadoras, EZLN y CNTE de la estación Zapata a Coyoacán, CDMX"
+    },
+    {
       "hora": "Mié 24 y jue 25 dic",
       "texto": "No habrá mañanera de la presidenta Sheinbaum por Navidad"
     },
@@ -73,31 +77,11 @@
       "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
     },
     {
-      "hora": "Hoy vie 18 dic (último día)",
-      "texto": "Registro a la Beca Escolar Seduc 2026-2027 (2 mil pesos) en el sitio de la Fundación Pablo García"
+      "hora": "Sáb 19 y dom 20 dic, 18:00",
+      "texto": "Obra «Cero», de Errante Teatro, en el Teatro Campeche"
     },
     {
-      "hora": "Hasta vie 19 dic, 9:00-15:00",
-      "texto": "Renovación de vigencia de tarjetas Ko´ox en el Instituto Campechano y oficinas de ARTEC"
-    },
-    {
-      "hora": "Hasta hoy vie 18 dic",
-      "texto": "Unidad médica móvil de Pemex en la cancha techada de Isla Aguada: consultas y medicamentos gratuitos"
-    },
-    {
-      "hora": "Hoy vie 18 dic, 20:00",
-      "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
-    },
-    {
-      "hora": "Hoy vie 18 dic, 20:00",
-      "texto": "Di Blasio, «El Piano de América», en el Circo Teatro Renacimiento"
-    },
-    {
-      "hora": "Vie 18 al dom 20 dic",
-      "texto": "Obra «Cero», de Errante Teatro, en el Teatro Campeche (18 a las 19:00; 19 y 20 a las 18:00)"
-    },
-    {
-      "hora": "Sáb 19 dic, 20:00",
+      "hora": "Hoy sáb 19 dic, 20:00",
       "texto": "Ballet Folklórico de México de Amalia Hernández en el atrio de la Catedral (gratuito)"
     },
     {
@@ -131,6 +115,18 @@
     {
       "hora": "Enero 2027",
       "texto": "Inician los pagos a los 1,031 nuevos pensionados del Bienestar de Campeche, Seybaplaya y Tenabo"
+    },
+    {
+      "hora": "Estos días",
+      "texto": "Feria Decembrina de Hopelchén: bailes y puestos en las canchas del complejo 20 de Noviembre"
+    },
+    {
+      "hora": "Mar 22 dic, 20:00",
+      "texto": "Final de vuelta de la Liga MX Femenil: América (4) vs. Rayadas (2)"
+    },
+    {
+      "hora": "Jue 7 ene 2027",
+      "texto": "Regreso a clases de 252,286 alumnos en Campeche (Seduc)"
     }
   ]
 }
