@@ -1,14 +1,19 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "07:40 h",
+  "actualizado": "19:15 h",
   "clima": {
     "ahora": "",
     "max": 27,
     "min": 22,
-    "texto": "Viernes con cielo mayormente despejado en San Francisco de Campeche, máxima de 27 °C y mínima de 22 °C (Panorama). El SMN prevé que el frente frío 13, en el oriente del Golfo e interactuando con una vaguada, deje chubascos y norte de fuerte a muy fuerte en la Península; el sábado pasará al Caribe (N+). En Ciudad del Carmen, 26/23 °C, 70% de probabilidad de lluvia y viento del noreste de 26 a 38 km/h (Meteored).",
+    "texto": "Viernes con máxima de 27 °C y mínima de 22 °C en San Francisco de Campeche (Panorama). Meteorología Yucatán prevé lluvias ligeras en el sur y oriente del estado y un descenso de temperatura esta noche y la madrugada del sábado, con mínimas de 15 a 22 °C en Campeche y viento del noreste de 10 a 40 km/h. En Ciudad del Carmen, 26/23 °C y 70% de probabilidad de lluvia (Meteored).",
     "carmen_max": 26,
     "carmen_min": 23,
     "filas": [
+      {
+        "nombre": "Noche fresca",
+        "valor": "Mínimas de 15 a 22 °C esta noche y el sábado; abrígate y maneja con precaución por pavimento mojado (Meteorología Yucatán vía Tribuna)",
+        "nivel": "warn"
+      },
       {
         "nombre": "Frente frío 13",
         "valor": "Chubascos y viento del norte de fuerte a muy fuerte en la Península de Yucatán; el sábado se desplaza al Caribe occidental (SMN vía N+)",
@@ -35,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.92",
-      "nota": "Apertura del viernes 18 dic, -0.06% frente al cierre de 19.93 (Dow Jones vía Infobae)"
+      "valor": "$20.14",
+      "nota": "Cierre del viernes 18 dic: 20.1365, peor cierre del año para el peso; máximo de 20.1579 en el día (Banxico vía El Mañana)"
     },
     {
       "nombre": "Magna",
@@ -55,6 +60,10 @@
     }
   ],
   "agenda": [
+    {
+      "hora": "Mié 24 y jue 25 dic",
+      "texto": "No habrá mañanera de la presidenta Sheinbaum por Navidad"
+    },
     {
       "hora": "Fiestas decembrinas",
       "texto": "Nacimiento con motivos campechanos en la parroquia de Las Mercedes, Champotón (abierto al público)"
@@ -78,10 +87,6 @@
     {
       "hora": "Hoy vie 18 dic, 20:00",
       "texto": "Final de ida de la Liga MX Femenil: Rayadas vs. América en el Estadio BBVA (vuelta el mar 22)"
-    },
-    {
-      "hora": "Hoy vie 18 dic",
-      "texto": "Último día de clases en educación básica; regreso el jueves 7 de enero (SEP)"
     },
     {
       "hora": "Hoy vie 18 dic, 20:00",
