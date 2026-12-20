@@ -1,22 +1,27 @@
 {
   "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "07:45 h",
+  "actualizado": "19:40 h",
   "clima": {
-    "ahora": 22,
-    "max": 27,
-    "min": 22,
-    "texto": "Sábado con máxima de 27 °C y mínima de 22 °C en San Francisco de Campeche, nubes dispersas y baja probabilidad de lluvia (Panorama); a las 6:00 se registraban 22 °C con viento del noreste de 18 a 31 km/h (Meteored). En Ciudad del Carmen, 27/24 °C, 80% de probabilidad de lluvia ligera y noreste de 30 a 41 km/h (Meteored).",
+    "ahora": "",
+    "max": 28,
+    "min": 21,
+    "texto": "Sábado con máxima de 28 °C y mínima de 21 °C en San Francisco de Campeche, viento de 18 a 31 km/h (Meteored); el domingo, 30/20 °C, viento del este y sin lluvia prevista. El frente frío 13 deja nublados y lluvias en el sur, suroeste y oriente del estado, con madrugadas que podrían bajar hasta unos 10 °C (Por Esto). En Ciudad del Carmen, 27/24 °C con lluvia ligera y noreste (Meteored).",
     "carmen_max": 27,
     "carmen_min": 24,
     "filas": [
       {
-        "nombre": "Mañana fresca",
-        "valor": "Mínimas de 15 a 22 °C en el estado esta madrugada; abrígate y maneja con precaución por pavimento mojado (Meteorología Yucatán vía Tribuna)",
+        "nombre": "Madrugadas frías",
+        "valor": "Por el frente frío 13, mínimas de hasta unos 10 °C; abrígate (Por Esto)",
         "nivel": "warn"
       },
       {
-        "nombre": "Carmen hoy",
-        "valor": "27/24 °C, 80% de lluvia (unos 7 mm) y noreste de 30 a 41 km/h (Meteored)",
+        "nombre": "Domingo 20",
+        "valor": "Capital 30/20 °C, viento del este de 15 a 27 km/h y 0% de lluvia (Meteored)",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Península hoy",
+        "valor": "Chubascos intermitentes y viento del norte en Campeche, Yucatán y Quintana Roo (SMN vía El Informador)",
         "nivel": "warn"
       },
       {
@@ -28,15 +33,18 @@
         "nombre": "Playas de Carmen",
         "valor": "Operación Salvavidas Invierno de la Marina hasta el 6 de enero; respeta las banderas. Emergencias: 938 381 4777",
         "nivel": "ok"
-      },
-      {
-        "nombre": "Malecón",
-        "valor": "Evita los cuatro socavones detectados por Sedumop (Torres de Cristal, Obelisco, Telesur, asta bandera)",
-        "nivel": "bad"
       }
     ]
   },
-  "carreteras": [],
+  "carreteras": [
+    {
+      "nombre": "Campeche–Champotón (salida de Champotón)",
+      "icono": "180",
+      "color": "#0b2255",
+      "estado": "Choque de tráileres en la mañana; un solo carril por momentos",
+      "nivel": "warn"
+    }
+  ],
   "indicadores": [
     {
       "nombre": "Dólar",
@@ -60,10 +68,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy sáb 19 dic, 16:00",
-      "texto": "Marcha de madres buscadoras, EZLN y CNTE de la estación Zapata a Coyoacán, CDMX"
-    },
     {
       "hora": "Mié 24 y jue 25 dic",
       "texto": "No habrá mañanera de la presidenta Sheinbaum por Navidad"
