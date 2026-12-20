@@ -1,0 +1,26 @@
+{
+  "titulo": "Domingo caluroso en Campeche, con máximas de 30 grados y viento del este; el lunes podría llover",
+  "seccion": "campeche",
+  "fecha": "2026-12-20T06:56",
+  "resumen": "Para este domingo se pronostica en San Francisco de Campeche una máxima de 30 °C y una mínima de 20 °C, con viento del este de 15 a 27 km/h. El SMN prevé para el estado lluvias aisladas, máximas de 30 a 35 °C y rachas de 30 a 50 km/h, mientras el frente frío 14 entra al país por el noroeste.",
+  "cuerpo": "En Ciudad del Carmen se esperan 26 °C de máxima y 23 °C de mínima, con cielo soleado. Para el lunes, la capital bajaría a 26 °C de máxima, con 30% de probabilidad de lluvia.",
+  "imagen_tema": "malecon",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV (SMN)",
+      "enlace": "https://www.unotv.com/clima/pronostico-tiempo-domingo-20-diciembre/"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/clima_campeche-america+norte-mexico-campeche-mmcp-1-22289.html"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/clima_Ciudad+Del+Carmen-America+Norte-Mexico-Campeche-MMCE-1-22296.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
