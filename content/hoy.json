@@ -1,37 +1,37 @@
 {
   "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "07:05 h",
+  "actualizado": "19:03 h",
   "clima": {
     "ahora": "",
-    "max": 30,
+    "max": 29,
     "min": 20,
-    "texto": "Domingo soleado en San Francisco de Campeche, con máxima de 30 °C, mínima de 20 °C y viento del este de 15 a 27 km/h (Meteored). El SMN prevé para el estado lluvias aisladas, máximas de 30 a 35 °C y rachas de 30 a 50 km/h; el frente frío 14 entra al país por el noroeste. En Ciudad del Carmen, 26/23 °C, cielo soleado y viento del este de 24 a 35 km/h (Meteored).",
+    "texto": "Domingo parcialmente nublado en San Francisco de Campeche, con máxima de 29 °C, mínima de 20 °C y viento del este de 15 a 26 km/h (Meteored). Para el lunes 21 se esperan 27/21 °C con lluvia débil y para el martes 22, 32/21 °C. En Ciudad del Carmen, 26/23 °C y viento del este de 24 a 35 km/h. El frente frío 14 llegaría a la península entre la tarde del jueves 24 y las primeras horas del viernes 25 (Diario de Yucatán).",
     "carmen_max": 26,
     "carmen_min": 23,
     "filas": [
       {
-        "nombre": "Viento",
-        "valor": "Rachas de 30 a 50 km/h en Campeche, Yucatán y Quintana Roo (SMN vía Uno TV)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Lluvia",
-        "valor": "Lluvias aisladas en el estado (0.1 a 5 mm), según el SMN",
-        "nivel": "ok"
+        "nombre": "Playas de Carmen",
+        "valor": "Bandera roja: prohibido nadar por fuerte oleaje y viento (Protección Civil de Carmen). Emergencias: 911",
+        "nivel": "bad"
       },
       {
         "nombre": "Lunes 21",
-        "valor": "Capital 26/21 °C con 30% de probabilidad de lluvia (Meteored)",
-        "nivel": "ok"
+        "valor": "Capital 27/21 °C con 50% de probabilidad de lluvia débil; Carmen 27/24 °C (Meteored)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento",
+        "valor": "Rachas de hasta 40 km/h en la península el lunes y el martes (Diario de Yucatán)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Frente frío 14",
+        "valor": "Llegaría a la península entre la tarde del 24 y las primeras horas del 25 de diciembre",
+        "nivel": "warn"
       },
       {
         "nombre": "Puerto de Carmen",
         "valor": "Abierto a embarcaciones mayores y menores desde la noche del 16 de diciembre (Capitanía de Puerto)",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Playas de Carmen",
-        "valor": "Operación Salvavidas Invierno de la Marina hasta el 6 de enero; respeta las banderas. Emergencias: 938 381 4777",
         "nivel": "ok"
       }
     ]
@@ -65,12 +65,8 @@
       "texto": "Magno Concierto de Navidad con Fernando de la Mora, Rosy Arango, Mariachi Gama 1000 y la Orquesta Sinfónica de Campeche en el atrio de la Catedral (gratuito)"
     },
     {
-      "hora": "Hoy dom 20 dic, 18:00",
-      "texto": "Obra «Cero», de Errante Teatro, en el Teatro Campeche"
-    },
-    {
-      "hora": "Hoy dom 20 dic, 15:00",
-      "texto": "SpaceX lanza el vuelo 16 de Starship desde Texas (transmisión en vivo)"
+      "hora": "Lun 21 dic, 15:00",
+      "texto": "Nuevo intento de lanzamiento del vuelo 16 de Starship, suspendido el domingo por una fuga (SpaceX)"
     },
     {
       "hora": "Lun 21 dic",

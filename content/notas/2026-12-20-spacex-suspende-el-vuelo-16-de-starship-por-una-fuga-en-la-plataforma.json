@@ -1,0 +1,18 @@
+{
+  "titulo": "SpaceX suspende el vuelo 16 de Starship por una fuga en la plataforma; lo intentará el lunes",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-20T18:46",
+  "resumen": "SpaceX canceló el lanzamiento previsto para este domingo desde Starbase, Texas, al detectar una fuga en el sistema de propelente de tierra durante la carga. La falla estaba en la infraestructura de la plataforma, no en el cohete.",
+  "cuerpo": "El próximo intento es el lunes 21 de diciembre, con una ventana de 75 minutos que abre a las 15:00, hora de Texas. Hay otra fecha el martes 22; si tampoco se logra, habría una pausa hasta el 4 de enero. La misión busca recuperar por primera vez las dos etapas del cohete en un mismo vuelo.",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/america/ciencia-america/2026/12/20/que-dijo-spacex-sobre-la-suspension-del-vuelo-de-starship-la-proxima-prueba-y-el-desafio-de-recuperar-todo-el-cohete/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
