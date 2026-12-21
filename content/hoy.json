@@ -1,38 +1,38 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "19:03 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:58 h",
   "clima": {
     "ahora": "",
-    "max": 29,
-    "min": 20,
-    "texto": "Domingo parcialmente nublado en San Francisco de Campeche, con máxima de 29 °C, mínima de 20 °C y viento del este de 15 a 26 km/h (Meteored). Para el lunes 21 se esperan 27/21 °C con lluvia débil y para el martes 22, 32/21 °C. En Ciudad del Carmen, 26/23 °C y viento del este de 24 a 35 km/h. El frente frío 14 llegaría a la península entre la tarde del jueves 24 y las primeras horas del viernes 25 (Diario de Yucatán).",
-    "carmen_max": 26,
-    "carmen_min": 23,
+    "max": 27,
+    "min": 21,
+    "texto": "Lunes con lluvia débil en San Francisco de Campeche: máxima de 27 °C, mínima de 21 °C, 50% de probabilidad de lluvia y viento del este de 12 a 21 km/h (Meteored). El martes 22 subiría a 32 °C y el miércoles 23 a 33 °C. En Ciudad del Carmen, 27/24 °C con nubes y claros. El frente frío 14 llegaría a la península entre la tarde del jueves 24 y la madrugada del viernes 25 (Diario de Yucatán).",
+    "carmen_max": 27,
+    "carmen_min": 24,
     "filas": [
       {
+        "nombre": "Lluvia hoy",
+        "valor": "50% de probabilidad en la capital (Meteored); chubascos en el sur del estado (Diario de Yucatán)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Viento en Carmen",
+        "valor": "Moderado del este, de 20 a 28 km/h (Meteored)",
+        "nivel": "ok"
+      },
+      {
         "nombre": "Playas de Carmen",
-        "valor": "Bandera roja: prohibido nadar por fuerte oleaje y viento (Protección Civil de Carmen). Emergencias: 911",
+        "valor": "Bandera roja activada el domingo 20 por fuerte oleaje (Protección Civil de Carmen). Emergencias: 911",
         "nivel": "bad"
       },
       {
-        "nombre": "Lunes 21",
-        "valor": "Capital 27/21 °C con 50% de probabilidad de lluvia débil; Carmen 27/24 °C (Meteored)",
-        "nivel": "warn"
+        "nombre": "Norte del jueves 24",
+        "valor": "Rachas de 70 a 90 km/h y lluvias de 25 a 50 mm en Campeche (SMN vía Uno TV)",
+        "nivel": "bad"
       },
       {
-        "nombre": "Viento",
-        "valor": "Rachas de hasta 40 km/h en la península el lunes y el martes (Diario de Yucatán)",
+        "nombre": "Navidad, viernes 25",
+        "valor": "Capital 23/18 °C; Carmen 25/22 °C con lluvia débil y norte fuerte (Meteored)",
         "nivel": "warn"
-      },
-      {
-        "nombre": "Frente frío 14",
-        "valor": "Llegaría a la península entre la tarde del 24 y las primeras horas del 25 de diciembre",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Puerto de Carmen",
-        "valor": "Abierto a embarcaciones mayores y menores desde la noche del 16 de diciembre (Capitanía de Puerto)",
-        "nivel": "ok"
       }
     ]
   },
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.14",
-      "nota": "Cierre del viernes 18 dic: 20.1365, peor cierre del año para el peso; sin operaciones en fin de semana (Banxico vía El Mañana)"
+      "valor": "$20.01",
+      "nota": "Apertura del lunes 21 dic; cierre anterior: 20.12 (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
@@ -61,15 +61,11 @@
   ],
   "agenda": [
     {
-      "hora": "Hoy dom 20 dic, 20:00",
-      "texto": "Magno Concierto de Navidad con Fernando de la Mora, Rosy Arango, Mariachi Gama 1000 y la Orquesta Sinfónica de Campeche en el atrio de la Catedral (gratuito)"
-    },
-    {
-      "hora": "Lun 21 dic, 15:00",
+      "hora": "Hoy lun 21 dic, 15:00",
       "texto": "Nuevo intento de lanzamiento del vuelo 16 de Starship, suspendido el domingo por una fuga (SpaceX)"
     },
     {
-      "hora": "Lun 21 dic",
+      "hora": "Hoy lun 21 dic",
       "texto": "Fecha prevista por el Sutunacar para el pago del aguinaldo a jubilados de la Unacar"
     },
     {
@@ -83,6 +79,10 @@
     {
       "hora": "Fiestas decembrinas",
       "texto": "Nacimiento con motivos campechanos en la parroquia de Las Mercedes, Champotón (abierto al público)"
+    },
+    {
+      "hora": "Jue 24 dic, noche",
+      "texto": "Encendido de la vela blanca de Adviento en la parroquia de San Antonio de Padua, Hopelchén"
     },
     {
       "hora": "Desde mié 16 dic",
