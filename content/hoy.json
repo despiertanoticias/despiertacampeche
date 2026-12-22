@@ -1,47 +1,42 @@
 {
-  "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Martes 22 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
     "ahora": "",
-    "max": 27,
-    "min": 21,
-    "texto": "Lunes con nubes y lluvia débil en San Francisco de Campeche: máxima de 27 °C y mínima de 21 °C (Meteored). El martes 22 subiría a 32 °C. En Ciudad del Carmen, 27/24 °C; el martes 29/24 °C con viento del sureste de 30 a 45 km/h. El frente frío 14 traería norte, lluvias y tormentas a las costas de Campeche desde el mediodía del jueves 24, con rachas de 60 a 80 km/h (Tribuna Campeche).",
-    "carmen_max": 27,
+    "max": 32,
+    "min": 22,
+    "texto": "Martes caluroso y mayormente despejado en San Francisco de Campeche: máxima de 32 °C y mínima de 22 °C, con viento del sureste de 18 a 33 km/h (Meteored); el SMN prevé máximas de 35 a 40 °C en el estado y lluvias aisladas. En Ciudad del Carmen, 29/24 °C con nubes y claros. El frente frío 14 traería norte y lluvias desde el jueves 24.",
+    "carmen_max": 29,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "50% de probabilidad en la capital (Meteored); chubascos en el sur del estado (Diario de Yucatán)",
-        "nivel": "warn"
-      },
-      {
-        "nombre": "Viento en Carmen",
-        "valor": "Moderado del este, de 20 a 28 km/h (Meteored)",
+        "valor": "0 a 20% en la capital (Meteored); lluvias aisladas en el estado (SMN vía Uno TV)",
         "nivel": "ok"
       },
       {
-        "nombre": "Martes 22",
-        "valor": "Capital 32/21 °C; Carmen 29/24 °C con viento del sureste de 30 a 45 km/h (Meteored)",
+        "nombre": "Viento",
+        "valor": "Del sureste: 18 a 33 km/h en la capital y 23 a 34 km/h en Carmen (Meteored); rachas de 30 a 50 km/h en el estado (SMN)",
         "nivel": "ok"
       },
       {
-        "nombre": "Playas de Carmen",
-        "valor": "Bandera roja activada el domingo 20 por fuerte oleaje (Protección Civil de Carmen). Emergencias: 911",
-        "nivel": "bad"
+        "nombre": "Miércoles 23",
+        "valor": "Capital 33/24 °C soleado; Carmen 29/24 °C (Meteored)",
+        "nivel": "ok"
       },
       {
         "nombre": "Norte del jueves 24",
-        "valor": "Rachas de 60 a 90 km/h, lluvias y tormentas en la costa desde el mediodía (SMN vía Uno TV; Tribuna Campeche)",
+        "valor": "Capital: lluvia 80% y norte de 36 a 64 km/h; Carmen: lluvia 90% y norte de 54 a 76 km/h (Meteored). El SMN prevé chubascos fuertes en Campeche",
         "nivel": "bad"
       },
       {
         "nombre": "Navidad, viernes 25",
-        "valor": "Capital 23/18 °C; Carmen 25/22 °C con lluvia débil y norte fuerte (Meteored)",
+        "valor": "Capital 23/19 °C con norte de 27 a 48 km/h; Carmen 24/22 °C con norte de 38 a 58 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Fin de semana 26-27",
-        "valor": "Masa de aire polar: mínimas de 13 a 15 °C en algunas zonas del estado (Tribuna Campeche)",
+        "valor": "Mínimas de 17 a 18 °C en la capital (Meteored)",
         "nivel": "warn"
       }
     ]
@@ -50,8 +45,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.94",
-      "nota": "Cierre del lunes 21 dic; cierre anterior: 20.12 (Dow Jones vía Infobae)"
+      "valor": "$19.98",
+      "nota": "Apertura del martes 22 dic; cierre anterior: 19.96 (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
@@ -71,6 +66,10 @@
   ],
   "agenda": [
     {
+      "hora": "Hoy, 9:00 (Campeche)",
+      "texto": "Veredicto del juicio por la muerte de Diego Maradona en San Isidro, Argentina"
+    },
+    {
       "hora": "Pendiente",
       "texto": "158 jubilados de la Unacar siguen a la espera de su aguinaldo; el sindicato había fijado el lunes 21 como fecha tentativa"
     },
@@ -79,7 +78,7 @@
       "texto": "Escárcega condona 100% de multas y recargos municipales y da descuentos de hasta cinco años en adeudos de agua"
     },
     {
-      "hora": "Hasta mar 22 dic",
+      "hora": "Hoy, último día",
       "texto": "Copa Tigres Navideña 2026 en el Club Corsarios de Imí: unos 70 equipos Sub-13, Sub-15 y Sub-18"
     },
     {
@@ -127,8 +126,8 @@
       "texto": "Feria Decembrina de Hopelchén: bailes y puestos en las canchas del complejo 20 de Noviembre"
     },
     {
-      "hora": "Mar 22 dic, 20:00",
-      "texto": "Final de vuelta de la Liga MX Femenil: América (4) vs. Rayadas (2)"
+      "hora": "Hoy, 20:00",
+      "texto": "Final de vuelta de la Liga MX Femenil en el Estadio Banorte: América vs. Rayadas"
     },
     {
       "hora": "Jue 7 ene 2027",
