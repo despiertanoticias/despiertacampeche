@@ -1,11 +1,11 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:58 h",
+  "actualizado": "18:50 h",
   "clima": {
     "ahora": "",
     "max": 27,
     "min": 21,
-    "texto": "Lunes con lluvia débil en San Francisco de Campeche: máxima de 27 °C, mínima de 21 °C, 50% de probabilidad de lluvia y viento del este de 12 a 21 km/h (Meteored). El martes 22 subiría a 32 °C y el miércoles 23 a 33 °C. En Ciudad del Carmen, 27/24 °C con nubes y claros. El frente frío 14 llegaría a la península entre la tarde del jueves 24 y la madrugada del viernes 25 (Diario de Yucatán).",
+    "texto": "Lunes con nubes y lluvia débil en San Francisco de Campeche: máxima de 27 °C y mínima de 21 °C (Meteored). El martes 22 subiría a 32 °C. En Ciudad del Carmen, 27/24 °C; el martes 29/24 °C con viento del sureste de 30 a 45 km/h. El frente frío 14 traería norte, lluvias y tormentas a las costas de Campeche desde el mediodía del jueves 24, con rachas de 60 a 80 km/h (Tribuna Campeche).",
     "carmen_max": 27,
     "carmen_min": 24,
     "filas": [
@@ -20,18 +20,28 @@
         "nivel": "ok"
       },
       {
+        "nombre": "Martes 22",
+        "valor": "Capital 32/21 °C; Carmen 29/24 °C con viento del sureste de 30 a 45 km/h (Meteored)",
+        "nivel": "ok"
+      },
+      {
         "nombre": "Playas de Carmen",
         "valor": "Bandera roja activada el domingo 20 por fuerte oleaje (Protección Civil de Carmen). Emergencias: 911",
         "nivel": "bad"
       },
       {
         "nombre": "Norte del jueves 24",
-        "valor": "Rachas de 70 a 90 km/h y lluvias de 25 a 50 mm en Campeche (SMN vía Uno TV)",
+        "valor": "Rachas de 60 a 90 km/h, lluvias y tormentas en la costa desde el mediodía (SMN vía Uno TV; Tribuna Campeche)",
         "nivel": "bad"
       },
       {
         "nombre": "Navidad, viernes 25",
         "valor": "Capital 23/18 °C; Carmen 25/22 °C con lluvia débil y norte fuerte (Meteored)",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Fin de semana 26-27",
+        "valor": "Masa de aire polar: mínimas de 13 a 15 °C en algunas zonas del estado (Tribuna Campeche)",
         "nivel": "warn"
       }
     ]
@@ -40,33 +50,33 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.01",
-      "nota": "Apertura del lunes 21 dic; cierre anterior: 20.12 (Dow Jones vía Infobae)"
+      "valor": "$19.94",
+      "nota": "Cierre del lunes 21 dic; cierre anterior: 20.12 (Dow Jones vía Infobae)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.76",
-      "nota": "Promedio en el municipio de Campeche al 20 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 20 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 20 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy lun 21 dic, 15:00",
-      "texto": "Nuevo intento de lanzamiento del vuelo 16 de Starship, suspendido el domingo por una fuga (SpaceX)"
+      "hora": "Pendiente",
+      "texto": "158 jubilados de la Unacar siguen a la espera de su aguinaldo; el sindicato había fijado el lunes 21 como fecha tentativa"
     },
     {
-      "hora": "Hoy lun 21 dic",
-      "texto": "Fecha prevista por el Sutunacar para el pago del aguinaldo a jubilados de la Unacar"
+      "hora": "Diciembre",
+      "texto": "Escárcega condona 100% de multas y recargos municipales y da descuentos de hasta cinco años en adeudos de agua"
     },
     {
       "hora": "Hasta mar 22 dic",
