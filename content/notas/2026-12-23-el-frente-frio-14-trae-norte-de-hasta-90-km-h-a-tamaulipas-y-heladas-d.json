@@ -1,0 +1,26 @@
+{
+  "titulo": "El frente frío 14 trae norte de hasta 90 km/h a Tamaulipas y heladas de -15 °C en la sierra; Campeche espera calor antes del norte",
+  "seccion": "nacional",
+  "fecha": "2026-12-23T06:50",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este miércoles nieve o aguanieve en las sierras de Sonora, Chihuahua y Durango, con temperaturas de -15 a -10 °C, y viento del norte de 30 a 50 km/h en el Golfo y la península de Yucatán, incluido Campeche.",
+  "cuerpo": "En la capital campechana el pronóstico de Meteored marca 32 °C de máxima y 23 °C de mínima para hoy, con viento del sureste; el norte llegaría el jueves 24, con rachas de 37 a 63 km/h y 60% de probabilidad de lluvia. En Ciudad del Carmen se esperan 28/24 °C hoy y viento del norte de 53 a 77 km/h el jueves.",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "SinEmbargo",
+      "enlace": "https://www.sinembargo.mx/4925485/frente-frio-14-golpea-al-pais-con-nieve-evento-de-norte-y-temperaturas-de-15-grados/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/23/en-vivo-clima-mexico-hoy-miercoles-23-de-diciembre-frente-frio-14-y-tormenta-invernal-provocaran-heladas-y-fuertes-vientos/"
+    },
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.tiempo.com/campeche.htm"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

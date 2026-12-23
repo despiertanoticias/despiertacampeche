@@ -1,43 +1,38 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "07:05 h",
   "clima": {
-    "ahora": 27,
+    "ahora": 24,
     "max": 32,
-    "min": 22,
-    "texto": "Tarde despejada en San Francisco de Campeche: 27 °C a las 18:00 (sensación de 30 °C), con máxima de 32 °C y mínima de 22 °C y viento del sureste de 16 a 31 km/h (Meteored). En Ciudad del Carmen, 29/24 °C. El miércoles seguirá el calor y el frente frío 14 traerá norte y lluvias desde el jueves 24.",
-    "carmen_max": 29,
+    "min": 23,
+    "texto": "Mañana soleada en San Francisco de Campeche: 24 °C a las 6:00 (sensación de 25 °C), con máxima de 32 °C, mínima de 23 °C y viento del sureste de 19 a 34 km/h (Meteored). En Ciudad del Carmen, 28/24 °C. El norte del frente frío 14 llega el jueves 24 con viento fuerte y lluvias.",
+    "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "Lluvias aisladas de 5 a 25 mm en el oriente del estado (Meteorología Yucatán vía Tribuna)",
+        "valor": "Sin lluvia prevista en la capital ni en Carmen (Meteored); el SMN prevé lluvias aisladas en Campeche",
         "nivel": "ok"
       },
       {
         "nombre": "Viento",
-        "valor": "Del sureste: 16 a 31 km/h en la capital y 23 a 34 km/h en Carmen (Meteored)",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Miércoles 23",
-        "valor": "Capital 33/23 °C soleado, viento del sureste de 21 a 36 km/h; Carmen 29/24 °C (Meteored)",
+        "valor": "Del sureste: 19 a 34 km/h en la capital y 24 a 33 km/h en Carmen (Meteored)",
         "nivel": "ok"
       },
       {
         "nombre": "Norte del jueves 24",
-        "valor": "Capital: lluvia 50% y norte de 36 a 61 km/h; Carmen: lluvia 90% y norte de 54 a 76 km/h (Meteored). El SMN prevé chubascos fuertes en Campeche",
+        "valor": "Capital 29/22 °C, lluvia 60% y norte de 37 a 63 km/h; Carmen 28/24 °C, lluvia 90% y norte de 53 a 77 km/h (Meteored)",
         "nivel": "bad"
       },
       {
         "nombre": "Navidad, viernes 25",
-        "valor": "Capital 25/19 °C con norte de 28 a 48 km/h; Carmen 24/22 °C con norte de 38 a 58 km/h (Meteored)",
+        "valor": "Capital 24/19 °C con norte de 30 a 49 km/h; Carmen 25/22 °C, lluvia 90% y norte de 50 a 69 km/h (Meteored)",
         "nivel": "warn"
       },
       {
-        "nombre": "Fin de semana 26-27",
-        "valor": "Mínimas de 18 a 20 °C en la capital y viento del norte y noroeste (Meteored)",
-        "nivel": "warn"
+        "nombre": "Sábado 26",
+        "valor": "Capital 27/18 °C y Carmen 25/22 °C, con viento del noreste más débil (Meteored)",
+        "nivel": "ok"
       }
     ]
   },
@@ -45,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.95",
-      "nota": "Cierre del martes 22 dic: 19.9491 (Banxico vía El Mañana); cierre anterior 19.9640"
+      "valor": "$20.00",
+      "nota": "Apertura del miércoles 23 dic, promedio de alrededor de 20 pesos (Dow Jones vía Infobae); cierre anterior 19.96"
     },
     {
       "nombre": "Magna",
@@ -132,10 +127,6 @@
     {
       "hora": "Estos días",
       "texto": "Feria Decembrina de Hopelchén: bailes y puestos en las canchas del complejo 20 de Noviembre"
-    },
-    {
-      "hora": "Hoy, 20:00 (CDMX)",
-      "texto": "Final de vuelta de la Liga MX Femenil en el Estadio Banorte: América vs. Rayadas"
     },
     {
       "hora": "Jue 7 ene 2027",
