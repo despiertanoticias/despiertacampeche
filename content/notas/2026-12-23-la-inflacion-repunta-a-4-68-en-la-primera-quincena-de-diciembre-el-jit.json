@@ -1,0 +1,22 @@
+{
+  "titulo": "La inflación repunta a 4.68% en la primera quincena de diciembre; el jitomate sube 58% en dos semanas",
+  "seccion": "economia",
+  "fecha": "2026-12-23T19:01",
+  "resumen": "Los precios al consumidor subieron 1.02% en la primera quincena de diciembre y la inflación anual llegó a 4.68%, informó el INEGI. Frutas y verduras encarecieron 13.49% en la quincena, con el jitomate a la cabeza.",
+  "cuerpo": "La inflación subyacente, que excluye los productos más volátiles, se ubicó en 3.77% anual, con alzas quincenales de 0.38% en mercancías y 0.52% en servicios. La no subyacente avanzó 2.91% en la quincena y llegó a 7.76% anual. Frutas y verduras acumulan 33.48% de aumento en un año.",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/negocios/2026/12/23/inflacion-en-mexico-llega-a-468-anual-en-la-primera-quincena-de-diciembre-inegi/"
+    },
+    {
+      "medio": "INEGI",
+      "enlace": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_12.pdf"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

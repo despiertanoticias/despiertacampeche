@@ -1,37 +1,37 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "07:05 h",
+  "actualizado": "19:10 h",
   "clima": {
-    "ahora": 24,
+    "ahora": 26,
     "max": 32,
     "min": 23,
-    "texto": "Mañana soleada en San Francisco de Campeche: 24 °C a las 6:00 (sensación de 25 °C), con máxima de 32 °C, mínima de 23 °C y viento del sureste de 19 a 34 km/h (Meteored). En Ciudad del Carmen, 28/24 °C. El norte del frente frío 14 llega el jueves 24 con viento fuerte y lluvias.",
+    "texto": "Tarde despejada en San Francisco de Campeche: 26 °C a las 18:00 (sensación de 30 °C), tras una máxima de 32 °C y viento del sureste de 20 a 36 km/h (Meteored). En Ciudad del Carmen, 28/24 °C. El norte del frente frío 14 llega en Nochebuena con viento fuerte, lluvia y oleaje de 3.5 a 4.5 m en la costa.",
     "carmen_max": 28,
     "carmen_min": 24,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "Sin lluvia prevista en la capital ni en Carmen (Meteored); el SMN prevé lluvias aisladas en Campeche",
+        "valor": "Sin lluvia prevista en la capital ni en Carmen el resto del día (Meteored)",
         "nivel": "ok"
       },
       {
-        "nombre": "Viento",
-        "valor": "Del sureste: 19 a 34 km/h en la capital y 24 a 33 km/h en Carmen (Meteored)",
-        "nivel": "ok"
-      },
-      {
-        "nombre": "Norte del jueves 24",
-        "valor": "Capital 29/22 °C, lluvia 60% y norte de 37 a 63 km/h; Carmen 28/24 °C, lluvia 90% y norte de 53 a 77 km/h (Meteored)",
+        "nombre": "Norte de Nochebuena, jue 24",
+        "valor": "Capital 28/22 °C, lluvia 60% y norte de 40 a 70 km/h; Carmen 28/24 °C, lluvia 90% y norte de 53 a 77 km/h (Meteored)",
         "nivel": "bad"
       },
       {
-        "nombre": "Navidad, viernes 25",
-        "valor": "Capital 24/19 °C con norte de 30 a 49 km/h; Carmen 25/22 °C, lluvia 90% y norte de 50 a 69 km/h (Meteored)",
+        "nombre": "Oleaje",
+        "valor": "Rachas de 70 a 90 km/h y olas de 3.5 a 4.5 m en las costas de Campeche (SMN vía Expansión)",
+        "nivel": "bad"
+      },
+      {
+        "nombre": "Navidad, vie 25",
+        "valor": "Capital 23/19 °C con viento del noreste de 26 a 44 km/h; Carmen 25/22 °C, lluvia 90% y norte de 50 a 69 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Sábado 26",
-        "valor": "Capital 27/18 °C y Carmen 25/22 °C, con viento del noreste más débil (Meteored)",
+        "valor": "Capital 27/18 °C y Carmen 25/22 °C, con viento más débil (Meteored)",
         "nivel": "ok"
       }
     ]
@@ -40,23 +40,23 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$20.00",
-      "nota": "Apertura del miércoles 23 dic, promedio de alrededor de 20 pesos (Dow Jones vía Infobae); cierre anterior 19.96"
+      "valor": "$19.88",
+      "nota": "Cierre del miércoles 23 dic, promedio (Dow Jones vía Infobae); baja de 0.43% frente a 19.96"
     },
     {
       "nombre": "Magna",
       "valor": "$23.76",
-      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 21 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
@@ -67,6 +67,26 @@
     {
       "hora": "Jue 24 dic, 20:00",
       "texto": "Misa de Nochebuena en la Catedral de Campeche, presidida por el obispo José Alberto González Juárez"
+    },
+    {
+      "hora": "Jue 24 y vie 25 dic",
+      "texto": "No habrá mañanera de la presidenta Sheinbaum por Navidad"
+    },
+    {
+      "hora": "Sáb 26 dic",
+      "texto": "Inician los procesos internos de los partidos para la gubernatura (hasta el 23 de febrero), según el calendario del IEEC"
+    },
+    {
+      "hora": "Dom 27 dic, 19:00",
+      "texto": "Concierto gratuito de Kumbia Kings en la Plaza de la República, San Francisco de Campeche"
+    },
+    {
+      "hora": "4 ene 2027",
+      "texto": "Arrancan las precampañas a la gubernatura (hasta el 12 de febrero) y vence el plazo para solicitar coaliciones (IEEC)"
+    },
+    {
+      "hora": "20 feb 2027",
+      "texto": "Entra en vigor la nueva Ley General de Bienestar Animal; prohíbe vender mascotas en tianguis y vía pública"
     },
     {
       "hora": "Temporada decembrina",
@@ -83,10 +103,6 @@
     {
       "hora": "Diciembre",
       "texto": "Escárcega condona 100% de multas y recargos municipales y da descuentos de hasta cinco años en adeudos de agua"
-    },
-    {
-      "hora": "Mié 24 y jue 25 dic",
-      "texto": "No habrá mañanera de la presidenta Sheinbaum por Navidad"
     },
     {
       "hora": "Fiestas decembrinas",
