@@ -1,0 +1,22 @@
+{
+  "titulo": "Astronautas salen hoy a una caminata espacial para reparar el sistema de enfriamiento de la Estación Espacial",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-24T07:04",
+  "resumen": "Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, tenían programada su salida este jueves a las 7:00 hora del Este (6:00 en Campeche) para preparar el cambio de la bomba del circuito de enfriamiento B, que se apagó el lunes 21.",
+  "cuerpo": "La NASA afirma que la tripulación está a salvo y la estación estable: el circuito A funciona y asumió parte de la carga, y se apagaron equipos no esenciales. Una segunda caminata, el sábado 26, servirá para retirar la bomba dañada e instalar la de repuesto; una tercera, el martes 29, se hará solo si es necesaria, según El Tiempo Latino.",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Tiempo Latino",
+      "enlace": "https://eltiempolatino.com/2026/12/23/ciencia/caminata-espacial-en-nochebuena-como-ver-la-reparacion-de-la-estacion/"
+    },
+    {
+      "medio": "EFE vía Infobae",
+      "enlace": "https://infobae.com/america/agencias/2026/12/24/temas-del-dia-de-efe-internacional-del-jueves-24-de-diciembre-1200-gmt"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

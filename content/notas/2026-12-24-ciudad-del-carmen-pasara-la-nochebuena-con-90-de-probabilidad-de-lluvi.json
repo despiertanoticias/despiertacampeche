@@ -1,0 +1,22 @@
+{
+  "titulo": "Ciudad del Carmen pasará la Nochebuena con 90% de probabilidad de lluvia y norte de 53 a 74 km/h",
+  "seccion": "carmen",
+  "fecha": "2026-12-24T07:17",
+  "resumen": "El pronóstico para este jueves 24 en la isla marca una máxima de 28 °C y una mínima de 23 °C, con lluvia probable durante la tarde y viento del norte de 53 a 74 km/h, según Meteored. El SMN prevé en las costas de Campeche oleaje de 3.5 a 4.5 metros.",
+  "cuerpo": "Las horas con más probabilidad de lluvia, de alrededor de 90%, se concentran entre las 14:00 y las 17:00, y las rachas más fuertes, cercanas a 73 km/h, llegarían por la noche. Con el frente frío 14, el SMN prevé rachas de 70 a 90 km/h en el litoral de Veracruz, Tabasco, Campeche, Yucatán y Quintana Roo. En eventos de Norte anteriores la Capitanía de Puerto ha cerrado la navegación a embarcaciones menores en Carmen, Isla Aguada, Sabancuy y Atasta, por lo que se recomienda a pescadores y prestadores de servicios atender los avisos oficiales antes de salir al mar.",
+  "imagen_tema": "carmen",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Meteored",
+      "enlace": "https://www.meteored.mx/ciudad-del-carmen/hoy"
+    },
+    {
+      "medio": "Expansión Política",
+      "enlace": "https://politica.expansion.mx/estados/2026/12/23/clima-nochebuena-lluvias-24-diciembre-varias-regiones-mexico"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
