@@ -1,6 +1,6 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "07:25 h",
+  "actualizado": "19:20 h",
   "clima": {
     "ahora": "",
     "max": 28,
@@ -40,8 +40,8 @@
   "indicadores": [
     {
       "nombre": "Dólar",
-      "valor": "$19.93",
-      "nota": "Apertura del jueves 24 dic en tiempo real, +0.17%; FIX Banxico 19.9072 (ABC Noticias)"
+      "valor": "$19.84",
+      "nota": "Cierre del jueves 24 dic, -0.37%; FIX Banxico 19.8510 (Infobae con datos de Banxico)"
     },
     {
       "nombre": "Magna",
@@ -61,8 +61,8 @@
   ],
   "agenda": [
     {
-      "hora": "Jue 24 dic, 15:00",
-      "texto": "Misa de Nochebuena del papa León XIV en San Pedro (22:00 en Roma); el viernes 25, bendición Urbi et Orbi al mediodía de Roma"
+      "hora": "Vie 25 dic, 5:00",
+      "texto": "Bendición Urbi et Orbi del papa León XIV desde el balcón de San Pedro (mediodía en Roma)"
     },
     {
       "hora": "24 dic al 3 ene",
@@ -71,10 +71,6 @@
     {
       "hora": "24 y 25 dic; 31 dic y 1 ene",
       "texto": "Sin mañanera de la presidenta Sheinbaum; regresa el lunes 28 de diciembre"
-    },
-    {
-      "hora": "Jue 24 dic, 20:00",
-      "texto": "Misa de Nochebuena en la Catedral de Campeche, presidida por el obispo José Alberto González Juárez"
     },
     {
       "hora": "Sáb 26 dic",
@@ -119,10 +115,6 @@
     {
       "hora": "Hasta 26 dic",
       "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras"
-    },
-    {
-      "hora": "Hasta 24 dic, 8:00-22:30",
-      "texto": "Tianguis navideño del Ranchito Malibrán en Ciudad del Carmen (Periférica Norte esq. calle 35)"
     },
     {
       "hora": "Hasta 6 jun 2027",
