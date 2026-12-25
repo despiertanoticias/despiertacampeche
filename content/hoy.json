@@ -1,37 +1,37 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "19:20 h",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "07:35 h",
   "clima": {
     "ahora": "",
-    "max": 28,
-    "min": 22,
-    "texto": "Nochebuena con norte en San Francisco de Campeche: máxima de 28 °C, mínima de 22 °C, 60% de probabilidad de lluvia y viento del norte de 40 a 70 km/h (Meteored). En Ciudad del Carmen, 28/23 °C con 90% de probabilidad de lluvia. El SMN prevé lluvias fuertes, rachas de 70 a 90 km/h y oleaje de 3.5 a 4.5 m en la costa de Campeche por el frente frío 14.",
-    "carmen_max": 28,
-    "carmen_min": 23,
+    "max": 23,
+    "min": 19,
+    "texto": "Navidad con norte en San Francisco de Campeche: máxima de 23 °C y mínima de 19 °C, con viento del noreste de 26 a 44 km/h (Meteored). El SMN prevé chubascos de 5 a 25 mm en el estado, rachas de 40 a 60 km/h que irán bajando en el día y oleaje de 2 a 3 m en la costa por el frente frío 14. En Ciudad del Carmen, 25/22 °C con 90% de probabilidad de lluvia.",
+    "carmen_max": 25,
+    "carmen_min": 22,
     "filas": [
       {
         "nombre": "Lluvia hoy",
-        "valor": "Capital 60%; Carmen 90%, sobre todo entre las 14:00 y las 17:00 (Meteored). SMN: lluvias fuertes en Campeche",
+        "valor": "Chubascos en intervalos de 5 a 25 mm en Campeche (SMN); Carmen 90% de probabilidad (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Norte",
-        "valor": "Capital 40 a 70 km/h; Carmen 53 a 74 km/h, con rachas más fuertes por la noche (Meteored). Rachas de 70 a 90 km/h en la costa (SMN)",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Oleaje",
-        "valor": "Olas de 3.5 a 4.5 m en las costas de Campeche (SMN vía Expansión). Atiende los avisos de Capitanía de Puerto antes de navegar",
-        "nivel": "bad"
-      },
-      {
-        "nombre": "Navidad, vie 25",
-        "valor": "Capital 23/19 °C con viento del noreste de 26 a 44 km/h; chubascos en el estado (Meteored, SMN)",
+        "valor": "Viento de 20 a 30 km/h con rachas de 40 a 60 km/h que disminuirán durante el día (SMN). Carmen: del norte, 50 a 69 km/h (Meteored)",
         "nivel": "warn"
       },
       {
-        "nombre": "Sáb 26 y dom 27",
-        "valor": "Sábado 27/18 °C con viento débil; domingo 25/21 °C y 80% de lluvia en la capital (Meteored)",
+        "nombre": "Oleaje",
+        "valor": "Olas de 2 a 3 m en las costas de Campeche (SMN vía Uno TV). Atiende los avisos de Capitanía de Puerto antes de navegar",
+        "nivel": "warn"
+      },
+      {
+        "nombre": "Sáb 26",
+        "valor": "Capital 27/18 °C con viento del noroeste de 14 a 25 km/h. El frente 14 se aleja y entra el frente frío 15 por el norte del país",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Dom 27",
+        "valor": "Capital 25/21 °C, 80% de probabilidad de lluvia y viento del norte de 23 a 44 km/h (Meteored)",
         "nivel": "warn"
       }
     ]
@@ -41,7 +41,7 @@
     {
       "nombre": "Dólar",
       "valor": "$19.84",
-      "nota": "Cierre del jueves 24 dic, -0.37%; FIX Banxico 19.8510 (Infobae con datos de Banxico)"
+      "nota": "Cierre del jueves 24 dic, -0.37%; FIX Banxico 19.8510 (Infobae con datos de Banxico). Mercados cerrados por Navidad"
     },
     {
       "nombre": "Magna",
@@ -61,16 +61,28 @@
   ],
   "agenda": [
     {
-      "hora": "Vie 25 dic, 5:00",
-      "texto": "Bendición Urbi et Orbi del papa León XIV desde el balcón de San Pedro (mediodía en Roma)"
+      "hora": "Vie 25, 24, 31 dic y 1 ene",
+      "texto": "Recolección de basura normal en la capital, con rutas y horarios habituales; saca las bolsas solo en el horario de tu sector"
+    },
+    {
+      "hora": "Hasta el vie 26 dic (noche)",
+      "texto": "Tregua navideña de 48 horas entre Rusia y Ucrania; habrá otras dos en Año Nuevo y la Navidad ortodoxa"
+    },
+    {
+      "hora": "Dom 27 dic, 13:00",
+      "texto": "Marcha de apoyo a Cuba del Monumento a la Revolución al Zócalo (CDMX); campamento en el Zócalo hasta el 4 de enero"
+    },
+    {
+      "hora": "Desde vie 25 dic",
+      "texto": "Ya están en HBO Max los dos primeros episodios de la serie de Harry Potter; el tercero sale el 3 de enero"
+    },
+    {
+      "hora": "Lun 28 dic",
+      "texto": "Regresa la mañanera de la presidenta Sheinbaum (no habrá el 31 de diciembre ni el 1 de enero)"
     },
     {
       "hora": "24 dic al 3 ene",
       "texto": "Cierran los módulos del INE en Campeche; reabren el lunes 4 de enero. El 25 de enero vence el plazo para cambios en el padrón"
-    },
-    {
-      "hora": "24 y 25 dic; 31 dic y 1 ene",
-      "texto": "Sin mañanera de la presidenta Sheinbaum; regresa el lunes 28 de diciembre"
     },
     {
       "hora": "Sáb 26 dic",
@@ -91,10 +103,6 @@
     {
       "hora": "Temporada decembrina",
       "texto": "Calle 53 del Centro Histórico cerrada a los autos por las compras navideñas"
-    },
-    {
-      "hora": "Vie 25 dic",
-      "texto": "Estreno de la serie de Harry Potter en HBO Max (dos episodios)"
     },
     {
       "hora": "Pendiente",
