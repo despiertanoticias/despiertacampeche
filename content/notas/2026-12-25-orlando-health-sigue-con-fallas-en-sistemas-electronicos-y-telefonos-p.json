@@ -1,0 +1,22 @@
+{
+  "titulo": "Orlando Health sigue con fallas en sistemas electrónicos y teléfonos por un ciberataque en Florida, Alabama y Puerto Rico",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-25T18:31",
+  "resumen": "La red hospitalaria estadounidense Orlando Health confirmó el 21 de diciembre un incidente cibernético que afecta varios de sus sistemas electrónicos y líneas telefónicas en hospitales, salas de urgencias y centros especializados de Florida, Alabama y Puerto Rico. Infobae reporta que la afectación ya suma cinco días.",
+  "cuerpo": "La empresa pidió a los pacientes con citas acudir como estaba previsto salvo aviso en contrario, sin dar un plazo para restablecer los servicios. No se han informado la causa, el alcance total ni si hubo robo de datos de pacientes.",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Intelligent CIO",
+      "enlace": "https://www.intelligentcio.com/north-america/2026/12/23/orlando-health-confirms-cyber-incident-disrupting-electronic-systems-and-telephone-services/"
+    },
+    {
+      "medio": "Infobae México",
+      "enlace": "https://www.infobae.com/mexico/2026/12/25/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-viernes-25-de-diciembre/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

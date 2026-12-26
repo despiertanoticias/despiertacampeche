@@ -1,38 +1,38 @@
 {
   "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "07:35 h",
+  "actualizado": "18:55 h",
   "clima": {
-    "ahora": "",
-    "max": 23,
-    "min": 19,
-    "texto": "Navidad con norte en San Francisco de Campeche: máxima de 23 °C y mínima de 19 °C, con viento del noreste de 26 a 44 km/h (Meteored). El SMN prevé chubascos de 5 a 25 mm en el estado, rachas de 40 a 60 km/h que irán bajando en el día y oleaje de 2 a 3 m en la costa por el frente frío 14. En Ciudad del Carmen, 25/22 °C con 90% de probabilidad de lluvia.",
+    "ahora": 21,
+    "max": 24,
+    "min": 18,
+    "texto": "Tarde de Navidad fresca y con norte en San Francisco de Campeche: 21 °C hacia las 18:00, máxima de 24 °C y mínima de 18 °C, con viento moderado del norte de 28 a 46 km/h (Meteored). El sábado el viento gira al noroeste y baja de intensidad; el domingo vuelve la probabilidad de lluvia. En Ciudad del Carmen se mantiene el pronóstico de 25/22 °C.",
     "carmen_max": 25,
     "carmen_min": 22,
     "filas": [
       {
-        "nombre": "Lluvia hoy",
-        "valor": "Chubascos en intervalos de 5 a 25 mm en Campeche (SMN); Carmen 90% de probabilidad (Meteored)",
-        "nivel": "warn"
-      },
-      {
         "nombre": "Norte",
-        "valor": "Viento de 20 a 30 km/h con rachas de 40 a 60 km/h que disminuirán durante el día (SMN). Carmen: del norte, 50 a 69 km/h (Meteored)",
+        "valor": "Viento moderado del norte de 28 a 46 km/h en la capital este viernes (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Oleaje",
-        "valor": "Olas de 2 a 3 m en las costas de Campeche (SMN vía Uno TV). Atiende los avisos de Capitanía de Puerto antes de navegar",
+        "valor": "El SMN previó olas de 2 a 3 m en las costas de Campeche este viernes por el frente frío 14. Atiende los avisos de Capitanía de Puerto antes de navegar",
         "nivel": "warn"
       },
       {
         "nombre": "Sáb 26",
-        "valor": "Capital 27/18 °C con viento del noroeste de 14 a 25 km/h. El frente 14 se aleja y entra el frente frío 15 por el norte del país",
+        "valor": "Capital 26/18 °C, viento del noroeste de 16 a 31 km/h. Carmen 25/22 °C, sin lluvia y viento del este de 20 a 29 km/h (Meteored)",
         "nivel": "ok"
       },
       {
         "nombre": "Dom 27",
-        "valor": "Capital 25/21 °C, 80% de probabilidad de lluvia y viento del norte de 23 a 44 km/h (Meteored)",
+        "valor": "Capital 26/20 °C, 70% de probabilidad de lluvia ligera y viento del norte de 22 a 39 km/h. Carmen 25/23 °C, 90% de probabilidad de chubascos y viento del noreste de 33 a 47 km/h (Meteored)",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Lun 28",
+        "valor": "Capital 26/20 °C con viento del norte de 21 a 39 km/h (Meteored)",
+        "nivel": "ok"
       }
     ]
   },
@@ -65,8 +65,8 @@
       "texto": "Recolección de basura normal en la capital, con rutas y horarios habituales; saca las bolsas solo en el horario de tu sector"
     },
     {
-      "hora": "Hasta el vie 26 dic (noche)",
-      "texto": "Tregua navideña de 48 horas entre Rusia y Ucrania; habrá otras dos en Año Nuevo y la Navidad ortodoxa"
+      "hora": "Hasta la noche del vie 25 dic",
+      "texto": "Termina la tregua navideña de 48 horas entre Rusia y Ucrania; habrá otras pausas del 31 dic al 2 ene y del 6 al 8 ene"
     },
     {
       "hora": "Dom 27 dic, 13:00",
