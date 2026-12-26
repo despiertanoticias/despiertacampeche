@@ -1,37 +1,42 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "clima": {
-    "ahora": 21,
-    "max": 24,
+    "ahora": "",
+    "max": 26,
     "min": 18,
-    "texto": "Tarde de Navidad fresca y con norte en San Francisco de Campeche: 21 °C hacia las 18:00, máxima de 24 °C y mínima de 18 °C, con viento moderado del norte de 28 a 46 km/h (Meteored). El sábado el viento gira al noroeste y baja de intensidad; el domingo vuelve la probabilidad de lluvia. En Ciudad del Carmen se mantiene el pronóstico de 25/22 °C.",
+    "texto": "Sábado fresco en San Francisco de Campeche: máxima de 26 °C y mínima de 18 °C, con viento del noroeste de 16 a 31 km/h (Meteored). El SMN prevé lluvias puntuales fuertes de 25 a 50 mm en el estado por una vaguada y, para el domingo, la entrada del frente frío 15 con un Norte de fuerte a intenso en la península. En Ciudad del Carmen, 25/22 °C, sin lluvia hoy y 22 °C a primera hora.",
     "carmen_max": 25,
     "carmen_min": 22,
     "filas": [
       {
-        "nombre": "Norte",
-        "valor": "Viento moderado del norte de 28 a 46 km/h en la capital este viernes (Meteored)",
+        "nombre": "Lluvia",
+        "valor": "El SMN prevé lluvias puntuales fuertes de 25 a 50 mm en Campeche este sábado, con rachas de 30 a 50 km/h",
         "nivel": "warn"
       },
       {
         "nombre": "Oleaje",
-        "valor": "El SMN previó olas de 2 a 3 m en las costas de Campeche este viernes por el frente frío 14. Atiende los avisos de Capitanía de Puerto antes de navegar",
+        "valor": "Olas de 2 a 3 m en la costa de la península este sábado (SMN). Atiende los avisos de Capitanía de Puerto antes de navegar",
         "nivel": "warn"
       },
       {
-        "nombre": "Sáb 26",
-        "valor": "Capital 26/18 °C, viento del noroeste de 16 a 31 km/h. Carmen 25/22 °C, sin lluvia y viento del este de 20 a 29 km/h (Meteored)",
-        "nivel": "ok"
+        "nombre": "Frente frío 15",
+        "valor": "Cruzará el Golfo el domingo con lluvias fuertes a muy fuertes en el sureste y un evento de Norte de fuerte a intenso en la península (SMN)",
+        "nivel": "bad"
       },
       {
         "nombre": "Dom 27",
-        "valor": "Capital 26/20 °C, 70% de probabilidad de lluvia ligera y viento del norte de 22 a 39 km/h. Carmen 25/23 °C, 90% de probabilidad de chubascos y viento del noreste de 33 a 47 km/h (Meteored)",
+        "valor": "Capital 26/20 °C, 70% de probabilidad de lluvia ligera, viento del norte de 22 a 39 km/h. Carmen 25/22 °C, 90% de probabilidad de lluvia (unos 13 mm) y viento del noreste de 27 a 38 km/h (Meteored)",
         "nivel": "warn"
       },
       {
         "nombre": "Lun 28",
-        "valor": "Capital 26/20 °C con viento del norte de 21 a 39 km/h (Meteored)",
+        "valor": "Capital 26/20 °C con viento del norte de 21 a 39 km/h. Carmen 24/21 °C con 70% de probabilidad de lluvia ligera (Meteored)",
+        "nivel": "ok"
+      },
+      {
+        "nombre": "Mar 29",
+        "valor": "Capital 25/19 °C, soleado, viento del norte de 22 a 42 km/h (Meteored)",
         "nivel": "ok"
       }
     ]
@@ -41,32 +46,56 @@
     {
       "nombre": "Dólar",
       "valor": "$19.84",
-      "nota": "Cierre del jueves 24 dic, -0.37%; FIX Banxico 19.8510 (Infobae con datos de Banxico). Mercados cerrados por Navidad"
+      "nota": "Cierre del viernes 25 dic, -0.02%; -1.37% en la semana (Infobae con datos de Dow Jones)"
     },
     {
       "nombre": "Magna",
       "valor": "$23.76",
-      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 26 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Premium",
       "valor": "$28.25",
-      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 26 dic (gasolinamexico.com.mx, datos CRE)"
     },
     {
       "nombre": "Diésel",
       "valor": "$26.94",
-      "nota": "Promedio en el municipio de Campeche al 23 dic (gasolinamexico.com.mx, datos CRE)"
+      "nota": "Promedio en el municipio de Campeche al 26 dic (gasolinamexico.com.mx, datos CRE)"
     }
   ],
   "agenda": [
     {
-      "hora": "Vie 25, 24, 31 dic y 1 ene",
-      "texto": "Recolección de basura normal en la capital, con rutas y horarios habituales; saca las bolsas solo en el horario de tu sector"
+      "hora": "Hoy, sáb 26 dic",
+      "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras; último día previsto"
     },
     {
-      "hora": "Hasta la noche del vie 25 dic",
-      "texto": "Termina la tregua navideña de 48 horas entre Rusia y Ucrania; habrá otras pausas del 31 dic al 2 ene y del 6 al 8 ene"
+      "hora": "Desde hoy, sáb 26 dic",
+      "texto": "Inician los procesos internos de los partidos para la gubernatura (hasta el 23 de febrero), según el calendario del IEEC"
+    },
+    {
+      "hora": "Dom 27 dic, 8:00",
+      "texto": "Abren los museos de la capital: Pinacoteca del Baluarte de Santa Rosa (gratis), Arquitectura Maya en el Baluarte de la Soledad ($75), Arqueología Maya en el Fuerte de San Miguel ($70) y Arqueología Subacuática en San José El Alto ($75)"
+    },
+    {
+      "hora": "Dom 27 dic, 19:30",
+      "texto": "Espectáculo de Puerta de Tierra, San Francisco de Campeche"
+    },
+    {
+      "hora": "Dom 27 dic, 6:30",
+      "texto": "Segunda caminata espacial en la Estación Espacial Internacional; NASA+ transmite desde las 5:00 (hora del centro)"
+    },
+    {
+      "hora": "Hoy y dom 27 dic",
+      "texto": "Boxing Day: 7 partidos de la Premier League este sábado desde las 6:30 y 3 el domingo"
+    },
+    {
+      "hora": "5 ene 2027",
+      "texto": "Lula da Silva inicia su cuarto mandato en Brasil"
+    },
+    {
+      "hora": "31 dic y 1 ene",
+      "texto": "Recolección de basura normal en la capital, con rutas y horarios habituales; saca las bolsas solo en el horario de tu sector"
     },
     {
       "hora": "Dom 27 dic, 13:00",
@@ -83,10 +112,6 @@
     {
       "hora": "24 dic al 3 ene",
       "texto": "Cierran los módulos del INE en Campeche; reabren el lunes 4 de enero. El 25 de enero vence el plazo para cambios en el padrón"
-    },
-    {
-      "hora": "Sáb 26 dic",
-      "texto": "Inician los procesos internos de los partidos para la gubernatura (hasta el 23 de febrero), según el calendario del IEEC"
     },
     {
       "hora": "Dom 27 dic, 19:00",
@@ -119,10 +144,6 @@
     {
       "hora": "Desde mié 16 dic",
       "texto": "Inicia la veda del pulpo en Campeche, Yucatán y Quintana Roo (hasta el 31 de julio de 2027)"
-    },
-    {
-      "hora": "Hasta 26 dic",
-      "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras"
     },
     {
       "hora": "Hasta 6 jun 2027",
