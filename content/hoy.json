@@ -1,23 +1,28 @@
 {
   "fecha": "Sábado 26 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:50 h",
   "clima": {
     "ahora": "",
     "max": 26,
     "min": 18,
-    "texto": "Sábado fresco en San Francisco de Campeche: máxima de 26 °C y mínima de 18 °C, con viento del noroeste de 16 a 31 km/h (Meteored). El SMN prevé lluvias puntuales fuertes de 25 a 50 mm en el estado por una vaguada y, para el domingo, la entrada del frente frío 15 con un Norte de fuerte a intenso en la península. En Ciudad del Carmen, 25/22 °C, sin lluvia hoy y 22 °C a primera hora.",
+    "texto": "Sábado fresco en San Francisco de Campeche: máxima de 26 °C y mínima de 18 °C (Meteored). Protección Civil prevé lluvias moderadas de 5 a 25 mm, sobre todo en el centro y sur del estado, viento del noreste de 10 a 40 km/h y mínimas de 15 a 22 °C para el amanecer del domingo. El SMN anticipa para el domingo la entrada del frente frío 15 con un Norte de fuerte a intenso en la península. En Ciudad del Carmen, 25/22 °C y 22 °C por la tarde, con viento del noreste de 16 a 24 km/h.",
     "carmen_max": 25,
     "carmen_min": 22,
     "filas": [
       {
         "nombre": "Lluvia",
-        "valor": "El SMN prevé lluvias puntuales fuertes de 25 a 50 mm en Campeche este sábado, con rachas de 30 a 50 km/h",
+        "valor": "Lluvias moderadas de 5 a 25 mm en el centro y sur de Campeche este sábado, con viento del noreste de 10 a 40 km/h (Tribuna con datos de Protección Civil)",
         "nivel": "warn"
       },
       {
         "nombre": "Oleaje",
         "valor": "Olas de 2 a 3 m en la costa de la península este sábado (SMN). Atiende los avisos de Capitanía de Puerto antes de navegar",
         "nivel": "warn"
+      },
+      {
+        "nombre": "Puerto de Carmen",
+        "valor": "Desde las 10:00 del sábado, la Capitanía de Puerto reabrió la navegación a embarcaciones mayores de 500 UAB y las terminales de Cayo Arcas y Yuum K'ak'náab",
+        "nivel": "ok"
       },
       {
         "nombre": "Frente frío 15",
@@ -65,10 +70,6 @@
     }
   ],
   "agenda": [
-    {
-      "hora": "Hoy, sáb 26 dic",
-      "texto": "Cierre de un carril del Puente El Zacatal (Carmen→Atasta) de 7:00 a 18:00 por obras; último día previsto"
-    },
     {
       "hora": "Desde hoy, sáb 26 dic",
       "texto": "Inician los procesos internos de los partidos para la gubernatura (hasta el 23 de febrero), según el calendario del IEEC"
